@@ -1,0 +1,3160 @@
+{
+  "patchVersion": "客户端 7023（7.42b · 暗黑狂欢第二幕）",
+  "achievementTargetCount": 22,
+  "achievementPoolCount": 26,
+  "baseItems": [
+    {
+      "id": "desolator",
+      "name": "黯灭",
+      "enName": "Desolator",
+      "image": "./assets/equipment/item_desolator.webp",
+      "category": "Upgraded",
+      "goldCost": 3500
+    },
+    {
+      "id": "crimson_guard",
+      "name": "赤红甲",
+      "enName": "Crimson Guard",
+      "image": "./assets/equipment/item_crimson_guard.webp",
+      "category": "Upgraded",
+      "goldCost": 3725
+    },
+    {
+      "id": "dagon_5",
+      "name": "达贡之神力",
+      "enName": "Dagon",
+      "image": "./assets/equipment/item_dagon_5.webp",
+      "category": "Upgraded",
+      "goldCost": 7400
+    },
+    {
+      "id": "claymore",
+      "name": "大剑",
+      "enName": "Claymore",
+      "image": "./assets/equipment/item_claymore.webp",
+      "category": "Weapon",
+      "goldCost": 1350
+    },
+    {
+      "id": "power_treads",
+      "name": "动力鞋",
+      "enName": "Power Treads",
+      "image": "./assets/equipment/item_power_treads.webp",
+      "category": "Mobility",
+      "goldCost": 1400
+    },
+    {
+      "id": "pipe_of_insight",
+      "name": "洞察烟斗",
+      "enName": "Pipe of Insight",
+      "image": "./assets/equipment/item_pipe.webp",
+      "category": "Upgraded",
+      "goldCost": 3725
+    },
+    {
+      "id": "demon_edge",
+      "name": "恶魔刀锋",
+      "enName": "Demon Edge",
+      "image": "./assets/equipment/item_demon_edge.webp",
+      "category": "Weapon",
+      "goldCost": 2200
+    },
+    {
+      "id": "mage_slayer",
+      "name": "法师克星",
+      "enName": "Mage Slayer",
+      "image": "./assets/equipment/item_mage_slayer.webp",
+      "category": "Upgraded",
+      "goldCost": 3100
+    },
+    {
+      "id": "wind_lace",
+      "name": "风灵之纹",
+      "enName": "Wind Lace",
+      "image": "./assets/equipment/item_wind_lace.webp",
+      "category": "Mobility",
+      "goldCost": 225
+    },
+    {
+      "id": "mask_of_madness",
+      "name": "疯狂面具",
+      "enName": "Mask of Madness",
+      "image": "./assets/equipment/item_mask_of_madness.webp",
+      "category": "Upgraded",
+      "goldCost": 1800
+    },
+    {
+      "id": "vladmirs_offering",
+      "name": "弗拉迪米尔的祭品",
+      "enName": "Vladmir's Offering",
+      "image": "./assets/equipment/item_vladmir.webp",
+      "category": "Upgraded",
+      "goldCost": 2200
+    },
+    {
+      "id": "blades_of_attack",
+      "name": "攻击之爪",
+      "enName": "Blades of Attack",
+      "image": "./assets/equipment/item_blades_of_attack.webp",
+      "category": "Weapon",
+      "goldCost": 450
+    },
+    {
+      "id": "bracer",
+      "name": "护腕",
+      "enName": "Bracer",
+      "image": "./assets/equipment/item_bracer.webp",
+      "category": "Attribute",
+      "goldCost": 505
+    },
+    {
+      "id": "radiance",
+      "name": "辉耀",
+      "enName": "Radiance",
+      "image": "./assets/equipment/item_radiance.webp",
+      "category": "Upgraded",
+      "goldCost": 4700
+    },
+    {
+      "id": "kaya",
+      "name": "慧光",
+      "enName": "Kaya",
+      "image": "./assets/equipment/item_kaya.webp",
+      "category": "Upgraded",
+      "goldCost": 2000
+    },
+    {
+      "id": "yasha_and_kaya",
+      "name": "慧夜对剑",
+      "enName": "Yasha and Kaya",
+      "image": "./assets/equipment/item_yasha_and_kaya.webp",
+      "category": "Upgraded",
+      "goldCost": 4000
+    },
+    {
+      "id": "ultimate_orb",
+      "name": "极限法球",
+      "enName": "Ultimate Orb",
+      "image": "./assets/equipment/item_ultimate_orb.webp",
+      "category": "Attribute",
+      "goldCost": 2800
+    },
+    {
+      "id": "perseverance",
+      "name": "坚韧球",
+      "enName": "Perseverance",
+      "image": "./assets/equipment/item_pers.webp",
+      "category": "Regen",
+      "goldCost": 1400
+    },
+    {
+      "id": "band_of_elvenskin",
+      "name": "精灵布带",
+      "enName": "Band of Elvenskin",
+      "image": "./assets/equipment/item_boots_of_elves.webp",
+      "category": "Attribute",
+      "goldCost": 450
+    },
+    {
+      "id": "point_booster",
+      "name": "精气之球",
+      "enName": "Point Booster",
+      "image": "./assets/equipment/item_point_booster.webp",
+      "category": "Attribute",
+      "goldCost": 1200
+    },
+    {
+      "id": "null_talisman",
+      "name": "空灵挂件",
+      "enName": "Null Talisman",
+      "image": "./assets/equipment/item_null_talisman.webp",
+      "category": "Attribute",
+      "goldCost": 505
+    },
+    {
+      "id": "broadsword",
+      "name": "阔剑",
+      "enName": "Broadsword",
+      "image": "./assets/equipment/item_broadsword.webp",
+      "category": "Weapon",
+      "goldCost": 1000
+    },
+    {
+      "id": "belt_of_strength",
+      "name": "力量腰带",
+      "enName": "Belt of Strength",
+      "image": "./assets/equipment/item_belt_of_strength.webp",
+      "category": "Attribute",
+      "goldCost": 450
+    },
+    {
+      "id": "falcon_blade",
+      "name": "猎鹰战刃",
+      "enName": "Falcon Blade",
+      "image": "./assets/equipment/item_falcon_blade.webp",
+      "category": "Upgraded",
+      "goldCost": 1125
+    },
+    {
+      "id": "chasm_stone",
+      "name": "裂隙之石",
+      "enName": "Chasm Stone",
+      "image": "./assets/equipment/item_chasm_stone.webp",
+      "category": "Upgraded",
+      "goldCost": 900
+    },
+    {
+      "id": "phylactery",
+      "name": "灵匣",
+      "enName": "Phylactery",
+      "image": "./assets/equipment/item_phylactery.webp",
+      "category": "Upgraded",
+      "goldCost": 2600
+    },
+    {
+      "id": "reaver",
+      "name": "掠夺者之斧",
+      "enName": "Reaver",
+      "image": "./assets/equipment/item_reaver.webp",
+      "category": "Attribute",
+      "goldCost": 2800
+    },
+    {
+      "id": "fluffy_hat",
+      "name": "毛毛帽",
+      "enName": "Fluffy Hat",
+      "image": "./assets/equipment/item_fluffy_hat.webp",
+      "category": "Regen",
+      "goldCost": 250
+    },
+    {
+      "id": "mithril_hammer",
+      "name": "秘银锤",
+      "enName": "Mithril Hammer",
+      "image": "./assets/equipment/item_mithril_hammer.webp",
+      "category": "Weapon",
+      "goldCost": 1600
+    },
+    {
+      "id": "staff_of_wizardry",
+      "name": "魔力法杖",
+      "enName": "Staff of Wizardry",
+      "image": "./assets/equipment/item_staff_of_wizardry.webp",
+      "category": "Caster",
+      "goldCost": 1000
+    },
+    {
+      "id": "dragon_lance",
+      "name": "魔龙枪",
+      "enName": "Dragon Lance",
+      "image": "./assets/equipment/item_dragon_lance.webp",
+      "category": "Upgraded",
+      "goldCost": 2000
+    },
+    {
+      "id": "sange",
+      "name": "散华",
+      "enName": "Sange",
+      "image": "./assets/equipment/item_sange.webp",
+      "category": "Upgraded",
+      "goldCost": 2000
+    },
+    {
+      "id": "kaya_and_sange",
+      "name": "散慧对剑",
+      "enName": "Kaya and Sange",
+      "image": "./assets/equipment/item_kaya_and_sange.webp",
+      "category": "Upgraded",
+      "goldCost": 4000
+    },
+    {
+      "id": "sange_and_yasha",
+      "name": "散夜对剑",
+      "enName": "Sange and Yasha",
+      "image": "./assets/equipment/item_sange_and_yasha.webp",
+      "category": "Upgraded",
+      "goldCost": 4000
+    },
+    {
+      "id": "talisman_of_evasion",
+      "name": "闪避护符",
+      "enName": "Talisman of Evasion",
+      "image": "./assets/equipment/item_talisman_of_evasion.webp",
+      "category": "Armor",
+      "goldCost": 1300
+    },
+    {
+      "id": "blitz_knuckles",
+      "name": "闪电指套",
+      "enName": "Blitz Knuckles",
+      "image": "./assets/equipment/item_blitz_knuckles.webp",
+      "category": "Weapon",
+      "goldCost": 1000
+    },
+    {
+      "id": "mystic_staff",
+      "name": "神秘法杖",
+      "enName": "Mystic Staff",
+      "image": "./assets/equipment/item_mystic_staff.webp",
+      "category": "Caster",
+      "goldCost": 2800
+    },
+    {
+      "id": "consecrated_wraps",
+      "name": "圣化护服",
+      "enName": "Consecrated Wraps",
+      "image": "./assets/equipment/item_consecrated_wraps.webp",
+      "category": "Armor",
+      "goldCost": 2600
+    },
+    {
+      "id": "sacred_relic",
+      "name": "圣者遗物",
+      "enName": "Sacred Relic",
+      "image": "./assets/equipment/item_relic.webp",
+      "category": "Weapon",
+      "goldCost": 3400
+    },
+    {
+      "id": "ogre_axe",
+      "name": "食人魔之斧",
+      "enName": "Ogre Axe",
+      "image": "./assets/equipment/item_ogre_axe.webp",
+      "category": "Attribute",
+      "goldCost": 1000
+    },
+    {
+      "id": "ring_of_protection",
+      "name": "守护指环",
+      "enName": "Ring of Protection",
+      "image": "./assets/equipment/item_ring_of_protection.webp",
+      "category": "Armor",
+      "goldCost": 175
+    },
+    {
+      "id": "crystalys",
+      "name": "水晶剑",
+      "enName": "Crystalys",
+      "image": "./assets/equipment/item_lesser_crit.webp",
+      "category": "Upgraded",
+      "goldCost": 2000
+    },
+    {
+      "id": "boots_of_speed",
+      "name": "速度之靴",
+      "enName": "Boots of Speed",
+      "image": "./assets/equipment/item_boots.webp",
+      "category": "Mobility",
+      "goldCost": 500
+    },
+    {
+      "id": "helm_of_iron_will",
+      "name": "铁意头盔",
+      "enName": "Helm of Iron Will",
+      "image": "./assets/equipment/item_helm_of_iron_will.webp",
+      "category": "Armor",
+      "goldCost": 975
+    },
+    {
+      "id": "glimmer_cape",
+      "name": "微光披风",
+      "enName": "Glimmer Cape",
+      "image": "./assets/equipment/item_glimmer_cape.webp",
+      "category": "Upgraded",
+      "goldCost": 2150
+    },
+    {
+      "id": "voodoo_mask",
+      "name": "巫毒面具",
+      "enName": "Voodoo Mask",
+      "image": "./assets/equipment/item_voodoo_mask.webp",
+      "category": "Regen",
+      "goldCost": 650
+    },
+    {
+      "id": "morbid_mask",
+      "name": "吸血面具",
+      "enName": "Morbid Mask",
+      "image": "./assets/equipment/item_lifesteal.webp",
+      "category": "Regen",
+      "goldCost": 900
+    },
+    {
+      "id": "vanguard",
+      "name": "先锋盾",
+      "enName": "Vanguard",
+      "image": "./assets/equipment/item_vanguard.webp",
+      "category": "Upgraded",
+      "goldCost": 1700
+    },
+    {
+      "id": "sages_mask",
+      "name": "贤者面罩",
+      "enName": "Sage's Mask",
+      "image": "./assets/equipment/item_sobi_mask.webp",
+      "category": "Caster",
+      "goldCost": 175
+    },
+    {
+      "id": "phase_boots",
+      "name": "相位鞋",
+      "enName": "Phase Boots",
+      "image": "./assets/equipment/item_phase_boots.webp",
+      "category": "Mobility",
+      "goldCost": 1450
+    },
+    {
+      "id": "buckler",
+      "name": "玄冥盾牌",
+      "enName": "Buckler",
+      "image": "./assets/equipment/item_buckler.webp",
+      "category": "Armor",
+      "goldCost": 425
+    },
+    {
+      "id": "quelling_blade",
+      "name": "压制之刃",
+      "enName": "Quelling Blade",
+      "image": "./assets/equipment/item_quelling_blade.webp",
+      "category": "Weapon",
+      "goldCost": 100
+    },
+    {
+      "id": "solar_crest",
+      "name": "炎阳纹章",
+      "enName": "Solar Crest",
+      "image": "./assets/equipment/item_solar_crest.webp",
+      "category": "Upgraded",
+      "goldCost": 2575
+    },
+    {
+      "id": "yasha",
+      "name": "夜叉",
+      "enName": "Yasha",
+      "image": "./assets/equipment/item_yasha.webp",
+      "category": "Upgraded",
+      "goldCost": 2000
+    },
+    {
+      "id": "aether_lens",
+      "name": "以太透镜",
+      "enName": "Aether Lens",
+      "image": "./assets/equipment/item_aether_lens.webp",
+      "category": "Caster",
+      "goldCost": 2100
+    },
+    {
+      "id": "eaglesong",
+      "name": "鹰歌弓",
+      "enName": "Eaglesong",
+      "image": "./assets/equipment/item_eagle.webp",
+      "category": "Attribute",
+      "goldCost": 2800
+    },
+    {
+      "id": "force_staff",
+      "name": "原力法杖",
+      "enName": "Force Staff",
+      "image": "./assets/equipment/item_force_staff.webp",
+      "category": "Upgraded",
+      "goldCost": 2200
+    },
+    {
+      "id": "wraith_band",
+      "name": "怨灵系带",
+      "enName": "Wraith Band",
+      "image": "./assets/equipment/item_wraith_band.webp",
+      "category": "Attribute",
+      "goldCost": 505
+    },
+    {
+      "id": "hyperstone",
+      "name": "振奋宝石",
+      "enName": "Hyperstone",
+      "image": "./assets/equipment/item_hyperstone.webp",
+      "category": "Weapon",
+      "goldCost": 2000
+    },
+    {
+      "id": "ring_of_health",
+      "name": "治疗指环",
+      "enName": "Ring of Health",
+      "image": "./assets/equipment/item_ring_of_health.webp",
+      "category": "Regen",
+      "goldCost": 700
+    },
+    {
+      "id": "mantle_of_intelligence",
+      "name": "智力斗篷",
+      "enName": "Mantle of Intelligence",
+      "image": "./assets/equipment/item_mantle.webp",
+      "category": "Attribute",
+      "goldCost": 140
+    }
+  ],
+  "antiques": [
+    {
+      "id": "broom_handle",
+      "name": "扫帚柄",
+      "enName": "Broom Handle",
+      "image": "./assets/equipment/item_broom_handle.webp",
+      "rarity": "Uncommon",
+      "stage": "Intermediate",
+      "countsForAchievement": false,
+      "totalCost": 600,
+      "recipeCost": 325,
+      "requiresRecipeScroll": true,
+      "stats": [
+        "攻击距离（仅近战） 50",
+        "攻击力 10",
+        "护甲 4"
+      ],
+      "effects": [
+        {
+          "name": "古董特效",
+          "type": "Passive",
+          "description": "攻击距离（仅近战） 50；攻击力 10；护甲 4"
+        }
+      ],
+      "components": [
+        "ring_of_protection",
+        "quelling_blade"
+      ],
+      "recipes": [
+        {
+          "ingredients": [
+            "ring_of_protection",
+            "quelling_blade"
+          ],
+          "scrollCost": 325
+        }
+      ],
+      "eligibleHeroIds": [],
+      "poolBias": "过渡古董（可由基础散件直接合成并继续进阶）",
+      "recommendedFor": [
+        "kunkka",
+        "legion_commander",
+        "troll_warlord",
+        "ursa",
+        "kez"
+      ],
+      "tags": [
+        "近战",
+        "攻击距离",
+        "过渡",
+        "护甲",
+        "broom handle",
+        "扫帚柄",
+        "额外古董"
+      ]
+    },
+    {
+      "id": "apex",
+      "name": "极",
+      "enName": "Apex",
+      "image": "./assets/equipment/item_dc_apex.webp",
+      "rarity": "Legendary",
+      "stage": "Final",
+      "countsForAchievement": true,
+      "isNew": true,
+      "totalCost": 7800,
+      "recipeCost": 3000,
+      "requiresRecipeScroll": true,
+      "stats": [
+        "主属性 75"
+      ],
+      "effects": [
+        {
+          "name": "主动 / 特效",
+          "type": "Active",
+          "description": "主动切换力量、敏捷或智力。选定属性 +15，其余 +10，并按所选属性提供生命和回复、护甲和攻速，或魔法上限和回魔。被动令主属性 +75，全才英雄改为全属性 +40。"
+        }
+      ],
+      "components": [
+        "vambrace",
+        "reaver"
+      ],
+      "recipes": [
+        {
+          "ingredients": [
+            "vambrace",
+            "reaver"
+          ],
+          "scrollCost": 3000
+        },
+        {
+          "ingredients": [
+            "vambrace",
+            "mystic_staff"
+          ],
+          "scrollCost": 3000
+        },
+        {
+          "ingredients": [
+            "vambrace",
+            "eaglesong"
+          ],
+          "scrollCost": 3000
+        }
+      ],
+      "eligibleHeroIds": [
+        "arc_warden",
+        "axe",
+        "bex_and_bogg",
+        "crystal_maiden",
+        "dark_seer",
+        "dawnbreaker",
+        "dazzle",
+        "gyrocopter",
+        "hoodwink",
+        "invoker",
+        "keeper_of_the_light",
+        "kez",
+        "kunkka",
+        "largo",
+        "legion_commander",
+        "lina",
+        "marci",
+        "mars",
+        "mirana",
+        "muerta",
+        "oracle",
+        "snapfire",
+        "sniper",
+        "spirit_breaker",
+        "techies",
+        "timbersaw",
+        "troll_warlord",
+        "ursa",
+        "venomancer",
+        "void_spirit",
+        "windranger"
+      ],
+      "poolBias": "全 31 名英雄古董池通用",
+      "recommendedFor": [
+        "arc_warden",
+        "axe",
+        "bex_and_bogg",
+        "crystal_maiden",
+        "dark_seer",
+        "dawnbreaker"
+      ],
+      "tags": [
+        "极",
+        "apex",
+        "成就古董"
+      ]
+    },
+    {
+      "id": "arcanists_armor",
+      "name": "秘术师铠甲",
+      "enName": "Arcanist's Armor",
+      "image": "./assets/equipment/item_dc_arcanists_armor.webp",
+      "rarity": "Legendary",
+      "stage": "Final",
+      "countsForAchievement": true,
+      "isNew": true,
+      "totalCost": 8250,
+      "recipeCost": 1500,
+      "requiresRecipeScroll": true,
+      "stats": [
+        "持续时间 5"
+      ],
+      "effects": [
+        {
+          "name": "主动 / 特效",
+          "type": "Active",
+          "description": "主动为附近友军提供抵挡 425 纯粹伤害的护盾并反弹 25% 所受伤害。被动光环提供护甲与魔抗。受伤消耗所有蓄积层提供屏障，每层抵挡 120 伤害，脱离伤害后逐层恢复并暂时提高移速。"
+        }
+      ],
+      "components": [
+        "consecrated_wraps",
+        "pipe_of_insight",
+        "buckler"
+      ],
+      "recipes": [
+        {
+          "ingredients": [
+            "consecrated_wraps",
+            "pipe_of_insight",
+            "buckler"
+          ],
+          "scrollCost": 1500
+        }
+      ],
+      "eligibleHeroIds": [
+        "axe",
+        "bex_and_bogg",
+        "crystal_maiden",
+        "dark_seer",
+        "dawnbreaker",
+        "dazzle",
+        "keeper_of_the_light",
+        "largo",
+        "legion_commander",
+        "marci",
+        "mars",
+        "oracle",
+        "spirit_breaker",
+        "techies",
+        "timbersaw"
+      ],
+      "poolBias": "列入 15 名英雄的专属古董池",
+      "recommendedFor": [
+        "axe",
+        "bex_and_bogg",
+        "crystal_maiden",
+        "dark_seer",
+        "dawnbreaker",
+        "dazzle"
+      ],
+      "tags": [
+        "秘术师铠甲",
+        "arcanist's armor",
+        "成就古董"
+      ]
+    },
+    {
+      "id": "ballista",
+      "name": "弩炮",
+      "enName": "Ballista",
+      "image": "./assets/equipment/item_dc_ballista.webp",
+      "rarity": "Legendary",
+      "stage": "Final",
+      "countsForAchievement": true,
+      "totalCost": 6500,
+      "recipeCost": 1800,
+      "requiresRecipeScroll": true,
+      "stats": [
+        "攻击力 15",
+        "敏捷 15",
+        "力量 10",
+        "智力 10",
+        "攻击距离（仅远程） 400"
+      ],
+      "effects": [
+        {
+          "name": "古董特效",
+          "type": "Passive",
+          "description": "被动：必然打击\n下一次攻击造成250点额外魔法伤害和克敌机先。远程攻击者攻击时+350额外距离。\n\n被动：攻城射击\n攻击会击退目标50距离并造成65点魔法伤害。"
+        }
+      ],
+      "components": [
+        "enchanted_quiver",
+        "dragon_lance"
+      ],
+      "recipes": [
+        {
+          "ingredients": [
+            "enchanted_quiver",
+            "dragon_lance"
+          ],
+          "scrollCost": 1800
+        }
+      ],
+      "eligibleHeroIds": [
+        "arc_warden",
+        "gyrocopter",
+        "hoodwink",
+        "invoker",
+        "lina",
+        "mirana",
+        "muerta",
+        "snapfire",
+        "sniper",
+        "troll_warlord",
+        "venomancer",
+        "windranger"
+      ],
+      "poolBias": "列入 12 名英雄的专属古董池",
+      "recommendedFor": [
+        "sniper",
+        "gyrocopter",
+        "hoodwink",
+        "muerta",
+        "lina",
+        "mirana",
+        "windranger"
+      ],
+      "tags": [
+        "射程",
+        "击退",
+        "必中",
+        "远程",
+        "攻击力",
+        "魔法",
+        "ballista",
+        "弩炮",
+        "成就古董"
+      ]
+    },
+    {
+      "id": "devils_will",
+      "name": "魔鬼意志",
+      "enName": "Devil's Will",
+      "image": "./assets/equipment/item_dc_devils_will.webp",
+      "rarity": "Legendary",
+      "stage": "Final",
+      "countsForAchievement": true,
+      "totalCost": 8500,
+      "recipeCost": 1100,
+      "requiresRecipeScroll": true,
+      "stats": [
+        "全属性 11",
+        "生命值 250",
+        "魔法值 475",
+        "伤害 900",
+        "施法距离 210"
+      ],
+      "effects": [
+        {
+          "name": "主动 / 特效",
+          "type": "Active",
+          "description": "主动对目标造成 900 点魔法伤害。被击中的队长若在 3 秒内死亡，会永久积累升级进度。每级增加伤害和施法距离，后续等级所需队长击杀数递增。"
+        }
+      ],
+      "components": [
+        "dagon_5"
+      ],
+      "recipes": [
+        {
+          "ingredients": [
+            "dagon_5"
+          ],
+          "scrollCost": 1100
+        }
+      ],
+      "eligibleHeroIds": [
+        "bex_and_bogg",
+        "crystal_maiden",
+        "invoker",
+        "keeper_of_the_light",
+        "lina",
+        "oracle",
+        "techies",
+        "timbersaw",
+        "void_spirit"
+      ],
+      "poolBias": "列入 9 名英雄的专属古董池",
+      "recommendedFor": [
+        "lina",
+        "invoker",
+        "oracle",
+        "void_spirit",
+        "techies"
+      ],
+      "tags": [
+        "爆发",
+        "魔法",
+        "红杖",
+        "成长",
+        "施法距离",
+        "队长",
+        "devils will",
+        "魔鬼意志",
+        "devil's will",
+        "成就古董"
+      ]
+    },
+    {
+      "id": "elven_tunic",
+      "name": "精灵外衣",
+      "enName": "Elven Tunic",
+      "image": "./assets/equipment/item_dc_elven_tunic.webp",
+      "rarity": "Epic",
+      "stage": "Final",
+      "countsForAchievement": true,
+      "totalCost": 5500,
+      "recipeCost": 500,
+      "requiresRecipeScroll": true,
+      "stats": [
+        "护甲 6",
+        "移动速度 30",
+        "闪避（%） 30",
+        "攻击速度 60"
+      ],
+      "effects": [
+        {
+          "name": "古董特效",
+          "type": "Passive",
+          "description": "护甲 6；移动速度 30；闪避（%） 30；攻击速度 60"
+        }
+      ],
+      "components": [
+        "pelt_of_the_old_wolf",
+        "hyperstone",
+        "talisman_of_evasion"
+      ],
+      "recipes": [
+        {
+          "ingredients": [
+            "pelt_of_the_old_wolf",
+            "hyperstone",
+            "talisman_of_evasion"
+          ],
+          "scrollCost": 500
+        }
+      ],
+      "eligibleHeroIds": [
+        "axe",
+        "dawnbreaker",
+        "gyrocopter",
+        "kez",
+        "legion_commander",
+        "lina",
+        "marci",
+        "mars",
+        "mirana",
+        "sniper",
+        "spirit_breaker",
+        "troll_warlord",
+        "ursa",
+        "void_spirit",
+        "windranger"
+      ],
+      "poolBias": "列入 15 名英雄的专属古董池",
+      "recommendedFor": [
+        "troll_warlord",
+        "ursa",
+        "kez",
+        "windranger",
+        "sniper",
+        "marci"
+      ],
+      "tags": [
+        "闪避",
+        "攻速",
+        "护甲",
+        "移速",
+        "敏捷",
+        "elven tunic",
+        "精灵外衣",
+        "成就古董"
+      ]
+    },
+    {
+      "id": "enchanted_quiver",
+      "name": "魔力箭袋",
+      "enName": "Enchanted Quiver",
+      "image": "./assets/equipment/item_dc_enchanted_quiver.webp",
+      "rarity": "Uncommon",
+      "stage": "Intermediate",
+      "countsForAchievement": false,
+      "totalCost": 2700,
+      "recipeCost": 700,
+      "requiresRecipeScroll": true,
+      "stats": [
+        "攻击力 16",
+        "智力 12",
+        "攻击距离（仅远程） 85"
+      ],
+      "effects": [
+        {
+          "name": "古董特效",
+          "type": "Passive",
+          "description": "被动：必然打击\n下次攻击造成275点额外魔法伤害并且拥有克敌机先。远程攻击者攻击时还将获得+385 攻击距离。"
+        }
+      ],
+      "components": [
+        "broadsword",
+        "staff_of_wizardry"
+      ],
+      "recipes": [
+        {
+          "ingredients": [
+            "broadsword",
+            "staff_of_wizardry"
+          ],
+          "scrollCost": 700
+        }
+      ],
+      "eligibleHeroIds": [],
+      "poolBias": "过渡古董（可由基础散件直接合成并继续进阶）",
+      "recommendedFor": [
+        "sniper",
+        "gyrocopter",
+        "hoodwink",
+        "muerta",
+        "lina",
+        "mirana"
+      ],
+      "tags": [
+        "远程",
+        "射程",
+        "魔法",
+        "过渡",
+        "enchanted quiver",
+        "魔力箭袋",
+        "额外古董"
+      ]
+    },
+    {
+      "id": "fairys_trinket",
+      "name": "仙灵饰品",
+      "enName": "Fairy's Trinket",
+      "image": "./assets/equipment/item_dc_fairy_trinket.webp",
+      "rarity": "Uncommon",
+      "stage": "Intermediate",
+      "countsForAchievement": false,
+      "totalCost": 850,
+      "recipeCost": 460,
+      "requiresRecipeScroll": true,
+      "stats": [
+        "生命值 175",
+        "智力 5",
+        "技能增强（%） 5",
+        "魔法消耗降低（%） 5"
+      ],
+      "effects": [
+        {
+          "name": "古董特效",
+          "type": "Passive",
+          "description": "生命值 175；智力 5；技能增强（%） 5；魔法消耗降低（%） 5"
+        }
+      ],
+      "components": [
+        "fluffy_hat",
+        "mantle_of_intelligence"
+      ],
+      "recipes": [
+        {
+          "ingredients": [
+            "fluffy_hat",
+            "mantle_of_intelligence"
+          ],
+          "scrollCost": 460
+        }
+      ],
+      "eligibleHeroIds": [],
+      "poolBias": "过渡古董（可由基础散件直接合成并继续进阶）",
+      "recommendedFor": [
+        "lina",
+        "venomancer",
+        "void_spirit",
+        "techies",
+        "invoker"
+      ],
+      "tags": [
+        "技能增强",
+        "智力",
+        "前期",
+        "过渡",
+        "fairys trinket",
+        "仙灵饰品",
+        "fairy's trinket",
+        "额外古董"
+      ]
+    },
+    {
+      "id": "force_boots",
+      "name": "原力鞋",
+      "enName": "Force Boots",
+      "image": "./assets/equipment/item_dc_force_boots.webp",
+      "rarity": "Epic",
+      "stage": "Final",
+      "countsForAchievement": true,
+      "totalCost": 4800,
+      "recipeCost": "无需卷轴",
+      "requiresRecipeScroll": false,
+      "stats": [
+        "移动速度 115",
+        "生命恢复 30",
+        "生命值 175",
+        "智力 10",
+        "魔法值 300",
+        "魔法恢复 2.5"
+      ],
+      "effects": [
+        {
+          "name": "主动 / 特效",
+          "type": "Active",
+          "description": "主动：原力\n将目标向面朝的方向推行750距离。如果对友军施放还会进行驱散。\n\n被动：以太\n使你的技能和物品的施法距离提升200。"
+        }
+      ],
+      "components": [
+        "boots_of_speed",
+        "force_staff",
+        "aether_lens"
+      ],
+      "recipes": [
+        {
+          "ingredients": [
+            "boots_of_speed",
+            "force_staff",
+            "aether_lens"
+          ],
+          "scrollCost": 0
+        }
+      ],
+      "eligibleHeroIds": [
+        "arc_warden",
+        "bex_and_bogg",
+        "crystal_maiden",
+        "dark_seer",
+        "dazzle",
+        "hoodwink",
+        "invoker",
+        "keeper_of_the_light",
+        "largo",
+        "lina",
+        "mirana",
+        "oracle",
+        "snapfire",
+        "techies",
+        "timbersaw",
+        "venomancer"
+      ],
+      "poolBias": "列入 16 名英雄的专属古董池",
+      "recommendedFor": [
+        "largo",
+        "techies",
+        "mirana",
+        "crystal_maiden",
+        "dazzle",
+        "oracle",
+        "keeper_of_the_light"
+      ],
+      "tags": [
+        "位移",
+        "鞋子",
+        "驱散",
+        "施法距离",
+        "回血",
+        "推推",
+        "force boots",
+        "原力鞋",
+        "成就古董"
+      ]
+    },
+    {
+      "id": "giants_ring",
+      "name": "巨人之戒",
+      "enName": "Giant's Ring",
+      "image": "./assets/equipment/item_dc_giants_ring.webp",
+      "rarity": "Legendary",
+      "stage": "Final",
+      "countsForAchievement": true,
+      "totalCost": 5700,
+      "recipeCost": 1200,
+      "requiresRecipeScroll": true,
+      "stats": [
+        "力量 40",
+        "生命恢复 5",
+        "模型大小（%） 70"
+      ],
+      "effects": [
+        {
+          "name": "古董特效",
+          "type": "Passive",
+          "description": "被动：巨人之足\n体型变大，并可以从单位身上走过。每秒对你脚下的敌人造成相当于自身100%力量值的魔法伤害。"
+        }
+      ],
+      "components": [
+        "ring_of_health",
+        "reaver",
+        "ogre_axe"
+      ],
+      "recipes": [
+        {
+          "ingredients": [
+            "ring_of_health",
+            "reaver",
+            "ogre_axe"
+          ],
+          "scrollCost": 1200
+        }
+      ],
+      "eligibleHeroIds": [
+        "axe",
+        "dark_seer",
+        "dawnbreaker",
+        "kunkka",
+        "largo",
+        "legion_commander",
+        "marci",
+        "mars",
+        "snapfire",
+        "spirit_breaker",
+        "techies",
+        "timbersaw",
+        "troll_warlord",
+        "ursa",
+        "venomancer"
+      ],
+      "poolBias": "列入 15 名英雄的专属古董池",
+      "recommendedFor": [
+        "axe",
+        "timbersaw",
+        "kunkka",
+        "mars",
+        "dawnbreaker",
+        "spirit_breaker"
+      ],
+      "tags": [
+        "力量",
+        "坦克",
+        "范围伤害",
+        "无视地形",
+        "生命",
+        "魔法",
+        "giants ring",
+        "巨人之戒",
+        "giant's ring",
+        "成就古董"
+      ]
+    },
+    {
+      "id": "grove_bow",
+      "name": "林野长弓",
+      "enName": "Grove Bow",
+      "image": "./assets/equipment/item_dc_grove_bow.webp",
+      "rarity": "Uncommon",
+      "stage": "Additional",
+      "countsForAchievement": false,
+      "totalCost": 2000,
+      "recipeCost": 375,
+      "requiresRecipeScroll": true,
+      "stats": [
+        "攻击速度 55",
+        "攻击距离（仅远程） 75",
+        "敏捷 6",
+        "魔法恢复 0.7"
+      ],
+      "effects": [
+        {
+          "name": "古董特效",
+          "type": "Passive",
+          "description": "被动：魔力增强\n攻击会降低目标20%魔法抗性，持续6秒。"
+        }
+      ],
+      "components": [
+        "blitz_knuckles",
+        "band_of_elvenskin",
+        "sages_mask"
+      ],
+      "recipes": [
+        {
+          "ingredients": [
+            "blitz_knuckles",
+            "band_of_elvenskin",
+            "sages_mask"
+          ],
+          "scrollCost": 375
+        }
+      ],
+      "eligibleHeroIds": [],
+      "poolBias": "池外隐藏配方（集齐散件与卷轴即可合成）",
+      "recommendedFor": [],
+      "tags": [
+        "林野长弓",
+        "grove bow",
+        "额外古董"
+      ]
+    },
+    {
+      "id": "havoc_hammer",
+      "name": "浩劫巨锤",
+      "enName": "Havoc Hammer",
+      "image": "./assets/equipment/item_dc_havoc_hammer.webp",
+      "rarity": "Epic",
+      "stage": "Final",
+      "countsForAchievement": true,
+      "totalCost": 5300,
+      "recipeCost": "无需卷轴",
+      "requiresRecipeScroll": false,
+      "stats": [
+        "攻击力 35",
+        "力量 35",
+        "作用范围 60"
+      ],
+      "effects": [
+        {
+          "name": "主动 / 特效",
+          "type": "Active",
+          "description": "主动：浩劫\n牵引自己身边400范围内的敌人，造成55%减速，持续3秒，并造成195 + 1.65 x 自身力量值的魔法伤害。"
+        }
+      ],
+      "components": [
+        "reaver",
+        "chasm_stone",
+        "mithril_hammer"
+      ],
+      "recipes": [
+        {
+          "ingredients": [
+            "reaver",
+            "chasm_stone",
+            "mithril_hammer"
+          ],
+          "scrollCost": 0
+        }
+      ],
+      "eligibleHeroIds": [
+        "axe",
+        "bex_and_bogg",
+        "dark_seer",
+        "dawnbreaker",
+        "kunkka",
+        "largo",
+        "legion_commander",
+        "mars",
+        "snapfire",
+        "spirit_breaker",
+        "techies",
+        "timbersaw"
+      ],
+      "poolBias": "列入 12 名英雄的专属古董池",
+      "recommendedFor": [
+        "axe",
+        "mars",
+        "kunkka",
+        "timbersaw",
+        "dawnbreaker",
+        "spirit_breaker"
+      ],
+      "tags": [
+        "力量",
+        "聚怪",
+        "减速",
+        "范围",
+        "控制",
+        "坦克",
+        "havoc hammer",
+        "浩劫巨锤",
+        "成就古董"
+      ]
+    },
+    {
+      "id": "imp_claw",
+      "name": "魔童之爪",
+      "enName": "Imp Claw",
+      "image": "./assets/equipment/item_dc_imp_claw.webp",
+      "rarity": "Uncommon",
+      "stage": "Additional",
+      "countsForAchievement": false,
+      "totalCost": 2300,
+      "recipeCost": 500,
+      "requiresRecipeScroll": true,
+      "stats": [
+        "攻击力 45"
+      ],
+      "effects": [
+        {
+          "name": "古董特效",
+          "type": "Passive",
+          "description": "被动：致命一击\n使下一次攻击必定暴击，造成185%伤害。"
+        }
+      ],
+      "components": [
+        "claymore",
+        "blades_of_attack"
+      ],
+      "recipes": [
+        {
+          "ingredients": [
+            "claymore",
+            "blades_of_attack"
+          ],
+          "scrollCost": 500
+        }
+      ],
+      "eligibleHeroIds": [],
+      "poolBias": "池外隐藏配方（集齐散件与卷轴即可合成）",
+      "recommendedFor": [],
+      "tags": [
+        "魔童之爪",
+        "imp claw",
+        "额外古董"
+      ]
+    },
+    {
+      "id": "keen_optic",
+      "name": "基恩镜片",
+      "enName": "Keen Optic",
+      "image": "./assets/equipment/item_dc_keen_optic.webp",
+      "rarity": "Uncommon",
+      "stage": "Intermediate",
+      "countsForAchievement": false,
+      "totalCost": 600,
+      "recipeCost": 200,
+      "requiresRecipeScroll": true,
+      "stats": [
+        "魔法恢复 1.4",
+        "智力 5",
+        "施法距离 85"
+      ],
+      "effects": [
+        {
+          "name": "主动 / 特效",
+          "type": "Active",
+          "description": "提升指向性技能的施法距离。"
+        }
+      ],
+      "components": [
+        "sages_mask",
+        "mantle_of_intelligence"
+      ],
+      "recipes": [
+        {
+          "ingredients": [
+            "sages_mask",
+            "mantle_of_intelligence"
+          ],
+          "scrollCost": 200
+        }
+      ],
+      "eligibleHeroIds": [],
+      "poolBias": "过渡古董（可由基础散件直接合成并继续进阶）",
+      "recommendedFor": [
+        "largo",
+        "techies",
+        "crystal_maiden",
+        "keeper_of_the_light",
+        "oracle"
+      ],
+      "tags": [
+        "施法距离",
+        "回蓝",
+        "辅助",
+        "过渡",
+        "keen optic",
+        "基恩镜片",
+        "额外古董"
+      ]
+    },
+    {
+      "id": "khanda",
+      "name": "绝刃",
+      "enName": "Khanda",
+      "image": "./assets/equipment/item_dc_khanda.webp",
+      "rarity": "Epic",
+      "stage": "Final",
+      "countsForAchievement": true,
+      "isNew": true,
+      "totalCost": 4600,
+      "recipeCost": "无需卷轴",
+      "requiresRecipeScroll": false,
+      "stats": [
+        "全属性 6",
+        "生命恢复 5.5",
+        "魔法恢复 2.25",
+        "攻击力 32"
+      ],
+      "effects": [
+        {
+          "name": "古董特效",
+          "type": "Passive",
+          "description": "被动：法术强化\n单体目标技能额外造成150 + 60%攻击力的魔法伤害。攻击力部分有30%的几率暴击，造成200%伤害。"
+        }
+      ],
+      "components": [
+        "phylactery",
+        "crystalys"
+      ],
+      "recipes": [
+        {
+          "ingredients": [
+            "phylactery",
+            "crystalys"
+          ],
+          "scrollCost": 0
+        }
+      ],
+      "eligibleHeroIds": [
+        "arc_warden",
+        "hoodwink",
+        "largo",
+        "lina",
+        "oracle",
+        "sniper"
+      ],
+      "poolBias": "列入 6 名英雄的专属古董池",
+      "recommendedFor": [
+        "arc_warden",
+        "hoodwink",
+        "largo",
+        "lina",
+        "oracle",
+        "sniper"
+      ],
+      "tags": [
+        "绝刃",
+        "khanda",
+        "成就古董"
+      ]
+    },
+    {
+      "id": "minotaur_horn",
+      "name": "恶牛角",
+      "enName": "Minotaur Horn",
+      "image": "./assets/equipment/item_dc_minotaur_horn.webp",
+      "rarity": "Epic",
+      "stage": "Final",
+      "countsForAchievement": true,
+      "totalCost": 3925,
+      "recipeCost": "无需卷轴",
+      "requiresRecipeScroll": false,
+      "stats": [
+        "力量 20",
+        "减速抗性（%） 25",
+        "生命值 350",
+        "生命恢复 6",
+        "移动速度 25"
+      ],
+      "effects": [
+        {
+          "name": "主动 / 特效",
+          "type": "Active",
+          "description": "主动：奔袭冲撞\n以900的移动速度加成向一个敌方单位冲刺，到达时使其眩晕1.5秒。冲刺时经过的敌人会被重击击退，并受到等同于25%移动速度的魔法伤害。冲刺期间和结束后3秒内，自身处于减益效果免疫状态。"
+        }
+      ],
+      "components": [
+        "sange",
+        "vanguard",
+        "wind_lace"
+      ],
+      "recipes": [
+        {
+          "ingredients": [
+            "sange",
+            "vanguard",
+            "wind_lace"
+          ],
+          "scrollCost": 0
+        }
+      ],
+      "eligibleHeroIds": [
+        "axe",
+        "dark_seer",
+        "dawnbreaker",
+        "kunkka",
+        "legion_commander",
+        "marci",
+        "mars",
+        "spirit_breaker",
+        "timbersaw"
+      ],
+      "poolBias": "列入 9 名英雄的专属古董池",
+      "recommendedFor": [
+        "legion_commander",
+        "axe",
+        "mars",
+        "spirit_breaker",
+        "ursa",
+        "dawnbreaker"
+      ],
+      "tags": [
+        "减益免疫",
+        "魔免",
+        "BKB",
+        "眩晕",
+        "冲锋",
+        "力量",
+        "坦克",
+        "minotaur horn",
+        "恶牛角",
+        "成就古董"
+      ]
+    },
+    {
+      "id": "paladin_sword",
+      "name": "骑士剑",
+      "enName": "Paladin Sword",
+      "image": "./assets/equipment/item_dc_paladin_sword.webp",
+      "rarity": "Epic",
+      "stage": "Final",
+      "countsForAchievement": true,
+      "totalCost": 4950,
+      "recipeCost": 1000,
+      "requiresRecipeScroll": true,
+      "stats": [
+        "攻击力 45",
+        "力量 20",
+        "减速抗性（%） 30",
+        "生命回复（%） 15",
+        "吸血（%） 20",
+        "技能吸血（%） 10"
+      ],
+      "effects": [
+        {
+          "name": "古董特效",
+          "type": "Passive",
+          "description": "攻击力 45；力量 20；减速抗性（%） 30；生命回复（%） 15；吸血（%） 20；技能吸血（%） 10"
+        }
+      ],
+      "components": [
+        "sange",
+        "vampire_fangs"
+      ],
+      "recipes": [
+        {
+          "ingredients": [
+            "sange",
+            "vampire_fangs"
+          ],
+          "scrollCost": 1000
+        }
+      ],
+      "eligibleHeroIds": [
+        "arc_warden",
+        "axe",
+        "bex_and_bogg",
+        "crystal_maiden",
+        "dark_seer",
+        "dawnbreaker",
+        "gyrocopter",
+        "invoker",
+        "keeper_of_the_light",
+        "kez",
+        "kunkka",
+        "largo",
+        "legion_commander",
+        "lina",
+        "marci",
+        "mars",
+        "mirana",
+        "muerta",
+        "oracle",
+        "snapfire",
+        "sniper",
+        "spirit_breaker",
+        "timbersaw",
+        "troll_warlord",
+        "ursa",
+        "venomancer",
+        "void_spirit",
+        "windranger"
+      ],
+      "poolBias": "列入 28 名英雄的专属古董池",
+      "recommendedFor": [
+        "legion_commander",
+        "marci",
+        "troll_warlord",
+        "ursa",
+        "lina",
+        "kez",
+        "dawnbreaker"
+      ],
+      "tags": [
+        "吸血",
+        "技能吸血",
+        "治疗",
+        "续航",
+        "力量",
+        "攻击力",
+        "paladin sword",
+        "骑士剑",
+        "成就古董"
+      ]
+    },
+    {
+      "id": "penta_edged_sword",
+      "name": "五锋长剑",
+      "enName": "Penta-Edged Sword",
+      "image": "./assets/equipment/item_dc_penta_edged_sword.webp",
+      "rarity": "Legendary",
+      "stage": "Final",
+      "countsForAchievement": true,
+      "totalCost": 6500,
+      "recipeCost": 1500,
+      "requiresRecipeScroll": true,
+      "stats": [
+        "攻击力 87",
+        "护甲 7",
+        "攻击距离（仅近战） 100"
+      ],
+      "effects": [
+        {
+          "name": "古董特效",
+          "type": "Passive",
+          "description": "被动：残废打击\n强化下一次攻击，使其成为致命一击，造成185%伤害，并使目标被减缓40%移动速度并降低60攻击速度，持续3秒。"
+        }
+      ],
+      "components": [
+        "broom_handle",
+        "broadsword",
+        "sacred_relic"
+      ],
+      "recipes": [
+        {
+          "ingredients": [
+            "broom_handle",
+            "broadsword",
+            "sacred_relic"
+          ],
+          "scrollCost": 1500
+        }
+      ],
+      "eligibleHeroIds": [
+        "axe",
+        "dawnbreaker",
+        "kez",
+        "kunkka",
+        "legion_commander",
+        "marci",
+        "mars",
+        "troll_warlord",
+        "ursa"
+      ],
+      "poolBias": "列入 9 名英雄的专属古董池",
+      "recommendedFor": [
+        "kunkka",
+        "legion_commander",
+        "troll_warlord",
+        "ursa",
+        "kez",
+        "marci"
+      ],
+      "tags": [
+        "暴击",
+        "攻击力",
+        "近战",
+        "护甲",
+        "减速",
+        "攻击距离",
+        "penta edged sword",
+        "五锋长剑",
+        "penta-edged sword",
+        "成就古董"
+      ]
+    },
+    {
+      "id": "princes_knife",
+      "name": "亲王短刀",
+      "enName": "Prince's Knife",
+      "image": "./assets/equipment/item_dc_princes_knife.webp",
+      "rarity": "Epic",
+      "stage": "Final",
+      "countsForAchievement": true,
+      "totalCost": 4700,
+      "recipeCost": 750,
+      "requiresRecipeScroll": true,
+      "stats": [
+        "生命值 200",
+        "魔法抗性（%） 18",
+        "生命恢复 5.5",
+        "魔法恢复 4.3",
+        "攻击力 26"
+      ],
+      "effects": [
+        {
+          "name": "古董特效",
+          "type": "Passive",
+          "description": "下一次攻击妖术目标 1.5 秒。若攻击同时命中多个敌人，则全部受到妖术。无法被控制的敌人改受 200 点魔法伤害。普攻还会造成持续灼烧。"
+        }
+      ],
+      "components": [
+        "falcon_blade",
+        "mage_slayer"
+      ],
+      "recipes": [
+        {
+          "ingredients": [
+            "falcon_blade",
+            "mage_slayer"
+          ],
+          "scrollCost": 750
+        }
+      ],
+      "eligibleHeroIds": [
+        "arc_warden",
+        "gyrocopter",
+        "hoodwink",
+        "kez",
+        "marci",
+        "muerta",
+        "spirit_breaker",
+        "void_spirit",
+        "windranger"
+      ],
+      "poolBias": "列入 9 名英雄的专属古董池",
+      "recommendedFor": [
+        "gyrocopter",
+        "muerta",
+        "hoodwink",
+        "sniper",
+        "snapfire",
+        "windranger"
+      ],
+      "tags": [
+        "妖术",
+        "变羊",
+        "控制",
+        "魔抗",
+        "多目标",
+        "灼烧",
+        "princes knife",
+        "亲王短刀",
+        "prince's knife",
+        "成就古董"
+      ]
+    },
+    {
+      "id": "quickening_charm",
+      "name": "加速护符",
+      "enName": "Quickening Charm",
+      "image": "./assets/equipment/item_dc_quickening_charm.webp",
+      "rarity": "Uncommon",
+      "stage": "Intermediate",
+      "countsForAchievement": false,
+      "totalCost": 2000,
+      "recipeCost": 600,
+      "requiresRecipeScroll": true,
+      "stats": [
+        "冷却时间减少（%） 12",
+        "生命恢复 7.5",
+        "魔法恢复 2.75"
+      ],
+      "effects": [
+        {
+          "name": "古董特效",
+          "type": "Passive",
+          "description": "被动：冷却时间减少\n降低所有技能和物品的冷却时间。"
+        }
+      ],
+      "components": [
+        "perseverance"
+      ],
+      "recipes": [
+        {
+          "ingredients": [
+            "perseverance"
+          ],
+          "scrollCost": 600
+        }
+      ],
+      "eligibleHeroIds": [],
+      "poolBias": "过渡古董（可由基础散件直接合成并继续进阶）",
+      "recommendedFor": [
+        "largo",
+        "timbersaw",
+        "hoodwink",
+        "void_spirit",
+        "invoker",
+        "dazzle"
+      ],
+      "tags": [
+        "冷却",
+        "减CD",
+        "回复",
+        "过渡",
+        "quickening charm",
+        "加速护符",
+        "额外古董"
+      ]
+    },
+    {
+      "id": "spell_prism",
+      "name": "法术棱镜",
+      "enName": "Spell Prism",
+      "image": "./assets/equipment/item_dc_spell_prism.webp",
+      "rarity": "Legendary",
+      "stage": "Final",
+      "countsForAchievement": true,
+      "totalCost": 5400,
+      "recipeCost": 600,
+      "requiresRecipeScroll": true,
+      "stats": [
+        "全属性 15",
+        "冷却时间减少（%） 20",
+        "生命恢复 8",
+        "魔法恢复 4"
+      ],
+      "effects": [
+        {
+          "name": "古董特效",
+          "type": "Passive",
+          "description": "被动：冷却时间减少\n降低所有技能和物品的冷却时间。与玲珑心叠加。"
+        }
+      ],
+      "components": [
+        "quickening_charm",
+        "ultimate_orb"
+      ],
+      "recipes": [
+        {
+          "ingredients": [
+            "quickening_charm",
+            "ultimate_orb"
+          ],
+          "scrollCost": 600
+        }
+      ],
+      "eligibleHeroIds": [
+        "arc_warden",
+        "axe",
+        "bex_and_bogg",
+        "crystal_maiden",
+        "dark_seer",
+        "dawnbreaker",
+        "dazzle",
+        "gyrocopter",
+        "hoodwink",
+        "invoker",
+        "keeper_of_the_light",
+        "kez",
+        "kunkka",
+        "largo",
+        "legion_commander",
+        "lina",
+        "marci",
+        "mars",
+        "mirana",
+        "muerta",
+        "oracle",
+        "snapfire",
+        "sniper",
+        "spirit_breaker",
+        "techies",
+        "timbersaw",
+        "troll_warlord",
+        "ursa",
+        "venomancer",
+        "void_spirit",
+        "windranger"
+      ],
+      "poolBias": "全 31 名英雄古董池通用",
+      "recommendedFor": [
+        "largo",
+        "timbersaw",
+        "hoodwink",
+        "lina",
+        "void_spirit",
+        "techies",
+        "invoker",
+        "bex_and_bogg",
+        "dazzle",
+        "oracle"
+      ],
+      "tags": [
+        "冷却",
+        "减CD",
+        "法师",
+        "玲珑心",
+        "全属性",
+        "法核",
+        "spell prism",
+        "法术棱镜",
+        "成就古董"
+      ]
+    },
+    {
+      "id": "telescope",
+      "name": "望远镜",
+      "enName": "Telescope",
+      "image": "./assets/equipment/item_dc_telescope.webp",
+      "rarity": "Epic",
+      "stage": "Final",
+      "countsForAchievement": true,
+      "totalCost": 5675,
+      "recipeCost": "无需卷轴",
+      "requiresRecipeScroll": false,
+      "stats": [
+        "魔法值 325",
+        "魔法恢复 4",
+        "智力 20",
+        "敏捷 15",
+        "力量 15",
+        "施法距离 150",
+        "光环的攻击距离加成（仅远程） 150",
+        "光环的施法距离加成 150"
+      ],
+      "effects": [
+        {
+          "name": "光环 / 特效",
+          "type": "Aura",
+          "description": "被动：预知光环\n提升1200范围内友军的攻击距离（仅远程）和施法距离。"
+        }
+      ],
+      "components": [
+        "keen_optic",
+        "aether_lens",
+        "ultimate_orb"
+      ],
+      "recipes": [
+        {
+          "ingredients": [
+            "keen_optic",
+            "aether_lens",
+            "ultimate_orb"
+          ],
+          "scrollCost": 0
+        }
+      ],
+      "eligibleHeroIds": [
+        "crystal_maiden",
+        "dazzle",
+        "hoodwink",
+        "invoker",
+        "keeper_of_the_light",
+        "largo",
+        "lina",
+        "muerta",
+        "oracle",
+        "snapfire",
+        "sniper",
+        "techies",
+        "venomancer"
+      ],
+      "poolBias": "列入 13 名英雄的专属古董池",
+      "recommendedFor": [
+        "largo",
+        "techies",
+        "lina",
+        "mirana",
+        "crystal_maiden",
+        "keeper_of_the_light",
+        "oracle"
+      ],
+      "tags": [
+        "光环",
+        "施法距离",
+        "攻击距离",
+        "辅助",
+        "远程",
+        "telescope",
+        "望远镜",
+        "成就古董"
+      ]
+    },
+    {
+      "id": "timeless_relic",
+      "name": "永恒遗物",
+      "enName": "Timeless Relic",
+      "image": "./assets/equipment/item_dc_timeless_relic.webp",
+      "rarity": "Epic",
+      "stage": "Final",
+      "countsForAchievement": true,
+      "totalCost": 4650,
+      "recipeCost": 1000,
+      "requiresRecipeScroll": true,
+      "stats": [
+        "生命值 225",
+        "智力 35",
+        "技能增强（%） 15",
+        "负面状态持续时间（%） 15",
+        "魔法消耗降低（%） 5"
+      ],
+      "effects": [
+        {
+          "name": "古董特效",
+          "type": "Passive",
+          "description": "提升技能伤害和负面状态的持续时间。"
+        }
+      ],
+      "components": [
+        "fairys_trinket",
+        "mystic_staff"
+      ],
+      "recipes": [
+        {
+          "ingredients": [
+            "fairys_trinket",
+            "mystic_staff"
+          ],
+          "scrollCost": 1000
+        }
+      ],
+      "eligibleHeroIds": [
+        "arc_warden",
+        "axe",
+        "bex_and_bogg",
+        "crystal_maiden",
+        "dark_seer",
+        "dawnbreaker",
+        "dazzle",
+        "gyrocopter",
+        "hoodwink",
+        "invoker",
+        "keeper_of_the_light",
+        "kunkka",
+        "largo",
+        "lina",
+        "mars",
+        "mirana",
+        "muerta",
+        "oracle",
+        "snapfire",
+        "sniper",
+        "spirit_breaker",
+        "techies",
+        "timbersaw",
+        "venomancer",
+        "void_spirit"
+      ],
+      "poolBias": "列入 25 名英雄的专属古董池",
+      "recommendedFor": [
+        "lina",
+        "venomancer",
+        "void_spirit",
+        "techies",
+        "mirana",
+        "invoker",
+        "bex_and_bogg",
+        "crystal_maiden"
+      ],
+      "tags": [
+        "技能增强",
+        "法强",
+        "魔法",
+        "智力",
+        "法师",
+        "timeless relic",
+        "永恒遗物",
+        "成就古董"
+      ]
+    },
+    {
+      "id": "trickster_cape",
+      "name": "欺诈师斗篷",
+      "enName": "Trickster Cloak",
+      "image": "./assets/equipment/item_dc_trickster_cloak.webp",
+      "rarity": "Epic",
+      "stage": "Final",
+      "countsForAchievement": true,
+      "totalCost": 5925,
+      "recipeCost": 1200,
+      "requiresRecipeScroll": true,
+      "stats": [
+        "护甲 10",
+        "移动速度 35",
+        "魔法抗性（%） 25",
+        "生命值 225",
+        "魔法值 225",
+        "持续时间 7"
+      ],
+      "effects": [
+        {
+          "name": "主动 / 特效",
+          "type": "Active",
+          "description": "主动：闪耀纹章\n使目标友方单位和自身获得5.5点护甲、60攻击速度、25%移动速度，还有持续7秒的护盾，该护盾最多可吸收550点任意类型的伤害。\n\n0.5秒延迟后作用下的单位还会进入隐身状态，并在隐身期间获得20移动速度。\n\n可在持续施法期间施放。"
+        }
+      ],
+      "components": [
+        "solar_crest",
+        "glimmer_cape"
+      ],
+      "recipes": [
+        {
+          "ingredients": [
+            "solar_crest",
+            "glimmer_cape"
+          ],
+          "scrollCost": 1200
+        }
+      ],
+      "eligibleHeroIds": [
+        "bex_and_bogg",
+        "crystal_maiden",
+        "dark_seer",
+        "dazzle",
+        "hoodwink",
+        "keeper_of_the_light",
+        "largo",
+        "mirana",
+        "oracle",
+        "snapfire",
+        "spirit_breaker",
+        "techies",
+        "timbersaw",
+        "venomancer",
+        "windranger"
+      ],
+      "poolBias": "列入 15 名英雄的专属古董池",
+      "recommendedFor": [
+        "largo",
+        "dazzle",
+        "oracle",
+        "dark_seer",
+        "crystal_maiden"
+      ],
+      "tags": [
+        "辅助",
+        "护盾",
+        "隐身",
+        "救人",
+        "魔抗",
+        "护甲",
+        "trickster cape",
+        "欺诈师斗篷",
+        "trickster cloak",
+        "成就古董"
+      ]
+    },
+    {
+      "id": "trident",
+      "name": "三叉戟",
+      "enName": "Trident",
+      "image": "./assets/equipment/item_dc_trident.webp",
+      "rarity": "Legendary",
+      "stage": "Final",
+      "countsForAchievement": true,
+      "isNew": true,
+      "totalCost": 7000,
+      "recipeCost": 1000,
+      "requiresRecipeScroll": true,
+      "stats": [
+        "力量 30",
+        "敏捷 30",
+        "智力 30",
+        "攻击力 30",
+        "状态抗性（%） 30",
+        "减速抗性（%） 30",
+        "生命回复（%） 30",
+        "攻击速度 30",
+        "移动速度（%） 15",
+        "技能增强（%） 15",
+        "魔法恢复增强（%） 30",
+        "魔法消耗/魔法损失降低（%） 0",
+        "施法速度加成（%） 30"
+      ],
+      "effects": [
+        {
+          "name": "古董特效",
+          "type": "Passive",
+          "description": "由散华，夜叉和慧光一起合成。"
+        }
+      ],
+      "components": [
+        "kaya",
+        "sange",
+        "yasha"
+      ],
+      "recipes": [
+        {
+          "ingredients": [
+            "kaya",
+            "sange",
+            "yasha"
+          ],
+          "scrollCost": 1000
+        },
+        {
+          "ingredients": [
+            "kaya_and_sange",
+            "yasha"
+          ],
+          "scrollCost": 1000
+        },
+        {
+          "ingredients": [
+            "sange_and_yasha",
+            "kaya"
+          ],
+          "scrollCost": 1000
+        },
+        {
+          "ingredients": [
+            "yasha_and_kaya",
+            "sange"
+          ],
+          "scrollCost": 1000
+        }
+      ],
+      "eligibleHeroIds": [
+        "arc_warden",
+        "bex_and_bogg",
+        "dazzle",
+        "invoker",
+        "keeper_of_the_light",
+        "kez",
+        "mirana",
+        "oracle",
+        "spirit_breaker",
+        "techies",
+        "venomancer",
+        "void_spirit",
+        "windranger"
+      ],
+      "poolBias": "列入 13 名英雄的专属古董池",
+      "recommendedFor": [
+        "void_spirit",
+        "marci",
+        "mirana",
+        "snapfire",
+        "invoker",
+        "windranger"
+      ],
+      "tags": [
+        "状态抗性",
+        "全才",
+        "混伤",
+        "新增",
+        "散华",
+        "夜叉",
+        "慧光",
+        "trident",
+        "三叉戟",
+        "成就古董"
+      ]
+    },
+    {
+      "id": "vambrace",
+      "name": "臂甲",
+      "enName": "Vambrace",
+      "image": "./assets/equipment/item_dc_vambrace.webp",
+      "rarity": "Rare",
+      "stage": "Intermediate",
+      "countsForAchievement": true,
+      "totalCost": 2000,
+      "recipeCost": 990,
+      "requiresRecipeScroll": true,
+      "stats": [
+        "所选属性 15",
+        "全属性 10"
+      ],
+      "effects": [
+        {
+          "name": "主动 / 特效",
+          "type": "Active",
+          "description": "主动：切换属性\n激活后可在力量、敏捷和智力之间切换当前生效的属性。臂甲提供+15点选定属性，并提供+10点其他两种属性。\n\n力量：+175点生命，+3点/秒生命恢复。\n敏捷：+6点护甲，+20攻击速度。\n智力：+10%最大魔法值，+3点/秒魔法恢复。"
+        }
+      ],
+      "components": [
+        "bracer",
+        "bracer"
+      ],
+      "recipes": [
+        {
+          "ingredients": [
+            "bracer",
+            "bracer"
+          ],
+          "scrollCost": 990
+        },
+        {
+          "ingredients": [
+            "null_talisman",
+            "null_talisman"
+          ],
+          "scrollCost": 990
+        },
+        {
+          "ingredients": [
+            "wraith_band",
+            "wraith_band"
+          ],
+          "scrollCost": 990
+        }
+      ],
+      "eligibleHeroIds": [],
+      "poolBias": "过渡古董（可由基础散件直接合成并继续进阶）",
+      "recommendedFor": [
+        "gyrocopter",
+        "muerta",
+        "void_spirit",
+        "arc_warden",
+        "snapfire"
+      ],
+      "tags": [
+        "属性",
+        "过渡",
+        "切换",
+        "前期",
+        "vambrace",
+        "臂甲",
+        "成就古董"
+      ]
+    },
+    {
+      "id": "vermillion_robe",
+      "name": "朱红长袍",
+      "enName": "Vermillion Robe",
+      "image": "./assets/equipment/item_dc_vermillion_robe.webp",
+      "rarity": "Legendary",
+      "stage": "Final",
+      "countsForAchievement": true,
+      "isNew": true,
+      "totalCost": 9425,
+      "recipeCost": 1000,
+      "requiresRecipeScroll": true,
+      "stats": [
+        "持续时间 7"
+      ],
+      "effects": [
+        {
+          "name": "主动 / 特效",
+          "type": "Active",
+          "description": "主动给附近友方英雄、建筑施加格挡，每次格挡量随施法者最大生命增加，同时爆发一次按生命上限成长的范围魔法伤害。被动灼烧邻近敌人，为持有者格挡普攻，并为友军提供护甲光环。"
+        }
+      ],
+      "components": [
+        "radiance",
+        "crimson_guard"
+      ],
+      "recipes": [
+        {
+          "ingredients": [
+            "radiance",
+            "crimson_guard"
+          ],
+          "scrollCost": 1000
+        }
+      ],
+      "eligibleHeroIds": [
+        "axe",
+        "dawnbreaker",
+        "kunkka",
+        "largo",
+        "legion_commander",
+        "marci",
+        "mars",
+        "spirit_breaker",
+        "timbersaw",
+        "venomancer"
+      ],
+      "poolBias": "列入 10 名英雄的专属古董池",
+      "recommendedFor": [
+        "axe",
+        "dawnbreaker",
+        "kunkka",
+        "largo",
+        "legion_commander",
+        "marci"
+      ],
+      "tags": [
+        "朱红长袍",
+        "vermillion robe",
+        "成就古董"
+      ]
+    },
+    {
+      "id": "vindicators_axe",
+      "name": "正义之斧",
+      "enName": "Vindicator's Axe",
+      "image": "./assets/equipment/item_dc_vindicators_axe.webp",
+      "rarity": "Legendary",
+      "stage": "Final",
+      "countsForAchievement": true,
+      "isNew": true,
+      "totalCost": 6250,
+      "recipeCost": 250,
+      "requiresRecipeScroll": true,
+      "stats": [
+        "攻击速度 30"
+      ],
+      "effects": [
+        {
+          "name": "主动 / 特效",
+          "type": "Active",
+          "description": "主动使自身沉默并提升攻击速度、移动速度和减速抗性。自己沉默时获得额外攻击力，眩晕时获得额外护甲。被动提供物理吸血。"
+        }
+      ],
+      "components": [
+        "mask_of_madness",
+        "demon_edge",
+        "yasha"
+      ],
+      "recipes": [
+        {
+          "ingredients": [
+            "mask_of_madness",
+            "demon_edge",
+            "yasha"
+          ],
+          "scrollCost": 250
+        }
+      ],
+      "eligibleHeroIds": [
+        "dawnbreaker",
+        "gyrocopter",
+        "kez",
+        "legion_commander",
+        "lina",
+        "marci",
+        "mirana",
+        "muerta",
+        "snapfire",
+        "sniper",
+        "spirit_breaker",
+        "troll_warlord",
+        "ursa",
+        "venomancer",
+        "void_spirit",
+        "windranger"
+      ],
+      "poolBias": "列入 16 名英雄的专属古董池",
+      "recommendedFor": [
+        "dawnbreaker",
+        "gyrocopter",
+        "kez",
+        "legion_commander",
+        "lina",
+        "marci"
+      ],
+      "tags": [
+        "正义之斧",
+        "vindicator's axe",
+        "成就古董"
+      ]
+    },
+    {
+      "id": "necronomicon_1",
+      "name": "死灵书（1级）",
+      "enName": "Necronomicon Lv.1",
+      "image": "./assets/equipment/item_necronomicon.webp",
+      "rarity": "Rare",
+      "stage": "Intermediate",
+      "countsForAchievement": false,
+      "totalCost": 2700,
+      "recipeCost": 1250,
+      "requiresRecipeScroll": true,
+      "stats": [
+        "力量 8/14/20",
+        "智力 16/22/28"
+      ],
+      "effects": [
+        {
+          "name": "主动 / 特效",
+          "type": "Active",
+          "description": "主动：召唤死灵\n召唤一个死灵战士和死灵射手为你作战，持续60秒。\n\n战士：\n每次攻击燃烧魔法，并且对将其击杀的单位造成魔法伤害。3级时获得真实视域。\n生命值：800/1200/1600\n攻击力：25/45/65\n法力损毁伤害：30/40/50\n遗愿伤害：600/700/800\n\n射手：\n拥有提升移动速度与攻击速度的被动光环。3级时拥有主动施放的净化技能。\n生命值：800/1200/1600\n攻击力：37/57/75\n光环移动速度：5/7/9\n光环作用范围：1200"
+        }
+      ],
+      "components": [
+        "staff_of_wizardry",
+        "belt_of_strength"
+      ],
+      "recipes": [
+        {
+          "ingredients": [
+            "staff_of_wizardry",
+            "belt_of_strength"
+          ],
+          "scrollCost": 1250
+        }
+      ],
+      "eligibleHeroIds": [],
+      "poolBias": "过渡古董（可由基础散件直接合成并继续进阶）",
+      "recommendedFor": [],
+      "tags": [
+        "死灵书",
+        "necronomicon",
+        "额外古董",
+        "necronomicon lv.1"
+      ]
+    },
+    {
+      "id": "necronomicon_2",
+      "name": "死灵书（2级）",
+      "enName": "Necronomicon Lv.2",
+      "image": "./assets/equipment/item_necronomicon_2.webp",
+      "rarity": "Rare",
+      "stage": "Intermediate",
+      "countsForAchievement": false,
+      "totalCost": 3950,
+      "recipeCost": 1250,
+      "requiresRecipeScroll": true,
+      "stats": [
+        "力量 8/14/20",
+        "智力 16/22/28"
+      ],
+      "effects": [
+        {
+          "name": "主动 / 特效",
+          "type": "Active",
+          "description": "主动：召唤死灵\n召唤一个死灵战士和死灵射手为你作战，持续60秒。\n\n战士：\n每次攻击燃烧魔法，并且对将其击杀的单位造成魔法伤害。3级时获得真实视域。\n生命值：800/1200/1600\n攻击力：25/45/65\n法力损毁伤害：30/40/50\n遗愿伤害：600/700/800\n\n射手：\n拥有提升移动速度与攻击速度的被动光环。3级时拥有主动施放的净化技能。\n生命值：800/1200/1600\n攻击力：37/57/75\n光环移动速度：5/7/9\n光环作用范围：1200"
+        }
+      ],
+      "components": [
+        "necronomicon_1"
+      ],
+      "recipes": [
+        {
+          "ingredients": [
+            "necronomicon_1"
+          ],
+          "scrollCost": 1250
+        }
+      ],
+      "eligibleHeroIds": [],
+      "poolBias": "过渡古董（可由基础散件直接合成并继续进阶）",
+      "recommendedFor": [],
+      "tags": [
+        "死灵书",
+        "necronomicon",
+        "额外古董",
+        "necronomicon lv.2"
+      ]
+    },
+    {
+      "id": "necronomicon_3",
+      "name": "死灵书（3级）",
+      "enName": "Necronomicon Lv.3",
+      "image": "./assets/equipment/item_necronomicon_3.webp",
+      "rarity": "Rare",
+      "stage": "Intermediate",
+      "countsForAchievement": false,
+      "totalCost": 5200,
+      "recipeCost": 1250,
+      "requiresRecipeScroll": true,
+      "stats": [
+        "力量 8/14/20",
+        "智力 16/22/28"
+      ],
+      "effects": [
+        {
+          "name": "主动 / 特效",
+          "type": "Active",
+          "description": "主动：召唤死灵\n召唤一个死灵战士和死灵射手为你作战，持续60秒。\n\n战士：\n每次攻击燃烧魔法，并且对将其击杀的单位造成魔法伤害。3级时获得真实视域。\n生命值：800/1200/1600\n攻击力：25/45/65\n法力损毁伤害：30/40/50\n遗愿伤害：600/700/800\n\n射手：\n拥有提升移动速度与攻击速度的被动光环。3级时拥有主动施放的净化技能。\n生命值：800/1200/1600\n攻击力：37/57/75\n光环移动速度：5/7/9\n光环作用范围：1200"
+        }
+      ],
+      "components": [
+        "necronomicon_2"
+      ],
+      "recipes": [
+        {
+          "ingredients": [
+            "necronomicon_2"
+          ],
+          "scrollCost": 1250
+        }
+      ],
+      "eligibleHeroIds": [],
+      "poolBias": "过渡古董（可由基础散件直接合成并继续进阶）",
+      "recommendedFor": [],
+      "tags": [
+        "死灵书",
+        "necronomicon",
+        "额外古董",
+        "necronomicon lv.3"
+      ]
+    },
+    {
+      "id": "book_of_the_dead",
+      "name": "冥灵书",
+      "enName": "Book of the Dead",
+      "image": "./assets/equipment/item_necronomicon_4.webp",
+      "rarity": "Legendary",
+      "stage": "Final",
+      "countsForAchievement": true,
+      "totalCost": 6450,
+      "recipeCost": 1250,
+      "requiresRecipeScroll": true,
+      "stats": [
+        "力量 35",
+        "智力 45"
+      ],
+      "effects": [
+        {
+          "name": "主动 / 特效",
+          "type": "Active",
+          "description": "召唤 2 个战士和 2 个射手作战 65 秒。战士攻击燃烧魔法，对击杀自己的敌人造成魔法伤害。射手具备弱驱散、减速和移动速度光环。"
+        }
+      ],
+      "components": [
+        "necronomicon_3"
+      ],
+      "recipes": [
+        {
+          "ingredients": [
+            "necronomicon_3"
+          ],
+          "scrollCost": 1250
+        }
+      ],
+      "eligibleHeroIds": [
+        "arc_warden",
+        "bex_and_bogg",
+        "crystal_maiden",
+        "dark_seer",
+        "dazzle",
+        "hoodwink",
+        "invoker",
+        "keeper_of_the_light",
+        "largo",
+        "lina",
+        "muerta",
+        "oracle",
+        "snapfire",
+        "techies",
+        "timbersaw",
+        "venomancer",
+        "void_spirit"
+      ],
+      "poolBias": "列入 17 名英雄的专属古董池",
+      "recommendedFor": [
+        "venomancer",
+        "arc_warden",
+        "bex_and_bogg",
+        "keeper_of_the_light"
+      ],
+      "tags": [
+        "召唤",
+        "驱散",
+        "削蓝",
+        "光环",
+        "智力",
+        "力量",
+        "book of the dead",
+        "冥灵书",
+        "成就古董"
+      ]
+    },
+    {
+      "id": "pelt_of_the_old_wolf",
+      "name": "暮狼毛皮",
+      "enName": "Pelt of the Old Wolf",
+      "image": "./assets/equipment/item_pelt_of_the_old_wolf.webp",
+      "rarity": "Uncommon",
+      "stage": "Intermediate",
+      "countsForAchievement": false,
+      "totalCost": 1700,
+      "recipeCost": "无需卷轴",
+      "requiresRecipeScroll": false,
+      "stats": [
+        "护甲 4",
+        "移动速度 25",
+        "闪避（%） 16"
+      ],
+      "effects": [
+        {
+          "name": "古董特效",
+          "type": "Passive",
+          "description": "护甲 4；移动速度 25；闪避（%） 16"
+        }
+      ],
+      "components": [
+        "wind_lace",
+        "ring_of_protection",
+        "talisman_of_evasion"
+      ],
+      "recipes": [
+        {
+          "ingredients": [
+            "wind_lace",
+            "ring_of_protection",
+            "talisman_of_evasion"
+          ],
+          "scrollCost": 0
+        }
+      ],
+      "eligibleHeroIds": [],
+      "poolBias": "过渡古董（可由基础散件直接合成并继续进阶）",
+      "recommendedFor": [
+        "troll_warlord",
+        "ursa",
+        "kez",
+        "windranger",
+        "marci"
+      ],
+      "tags": [
+        "闪避",
+        "护甲",
+        "移速",
+        "过渡",
+        "pelt of the old wolf",
+        "暮狼毛皮",
+        "额外古董"
+      ]
+    },
+    {
+      "id": "slippers_of_the_abyss",
+      "name": "深渊便鞋",
+      "enName": "Slippers of the Abyss",
+      "image": "./assets/equipment/item_slippers_of_the_abyss.webp",
+      "rarity": "Legendary",
+      "stage": "Final",
+      "countsForAchievement": true,
+      "totalCost": 5800,
+      "recipeCost": 1150,
+      "requiresRecipeScroll": true,
+      "stats": [
+        "移动速度 65",
+        "攻击力（近战） 50",
+        "攻击力（远程） 25",
+        "护甲 6",
+        "吸血（%） 25",
+        "闪避（%） 20"
+      ],
+      "effects": [
+        {
+          "name": "主动 / 特效",
+          "type": "Active",
+          "description": "主动：水行冲锋\n相位状态穿过单位，获得30%移动速度加成，110攻击速度和30%减速抗性，持续4.0秒。远程英雄则是获得15%移动速度加成和15%减速抗性。"
+        }
+      ],
+      "components": [
+        "phase_boots",
+        "mask_of_madness",
+        "talisman_of_evasion"
+      ],
+      "recipes": [
+        {
+          "ingredients": [
+            "phase_boots",
+            "mask_of_madness",
+            "talisman_of_evasion"
+          ],
+          "scrollCost": 1150
+        }
+      ],
+      "eligibleHeroIds": [
+        "gyrocopter",
+        "kez",
+        "kunkka",
+        "legion_commander",
+        "lina",
+        "marci",
+        "mirana",
+        "muerta",
+        "snapfire",
+        "sniper",
+        "spirit_breaker",
+        "troll_warlord",
+        "ursa",
+        "venomancer",
+        "void_spirit"
+      ],
+      "poolBias": "列入 15 名英雄的专属古董池",
+      "recommendedFor": [
+        "sniper",
+        "troll_warlord",
+        "ursa",
+        "legion_commander",
+        "marci",
+        "kez"
+      ],
+      "tags": [
+        "鞋子",
+        "吸血",
+        "攻速",
+        "闪避",
+        "护甲",
+        "相位",
+        "slippers of the abyss",
+        "深渊便鞋",
+        "成就古董"
+      ]
+    },
+    {
+      "id": "treads_of_ermacor",
+      "name": "艾莫克之鞋",
+      "enName": "Treads of Ermacor",
+      "image": "./assets/equipment/item_treads_of_ermacor.webp",
+      "rarity": "Epic",
+      "stage": "Final",
+      "countsForAchievement": true,
+      "totalCost": 5400,
+      "recipeCost": 2000,
+      "requiresRecipeScroll": true,
+      "stats": [
+        "移动速度 70",
+        "攻击速度 30",
+        "全属性 12",
+        "所选属性 30"
+      ],
+      "effects": [
+        {
+          "name": "主动 / 特效",
+          "type": "Active",
+          "description": "主动：切换属性\n在+30点力量、+30点敏捷或+30点智力之间切换。获得+12点其他属性。\n多个鞋类物品提供的移动速度加成不叠加。\n\n力量：+275点生命和+5点/秒生命恢复。\n敏捷：+8点护甲和+40攻击速度。\n智力：+12%最大魔法值和+5点/秒魔法恢复。"
+        }
+      ],
+      "components": [
+        "power_treads",
+        "vambrace"
+      ],
+      "recipes": [
+        {
+          "ingredients": [
+            "power_treads",
+            "vambrace"
+          ],
+          "scrollCost": 2000
+        }
+      ],
+      "eligibleHeroIds": [
+        "arc_warden",
+        "axe",
+        "bex_and_bogg",
+        "dark_seer",
+        "dawnbreaker",
+        "dazzle",
+        "gyrocopter",
+        "hoodwink",
+        "invoker",
+        "kez",
+        "kunkka",
+        "legion_commander",
+        "lina",
+        "marci",
+        "mars",
+        "mirana",
+        "muerta",
+        "snapfire",
+        "sniper",
+        "troll_warlord",
+        "ursa",
+        "void_spirit",
+        "windranger"
+      ],
+      "poolBias": "列入 23 名英雄的专属古董池",
+      "recommendedFor": [
+        "muerta",
+        "gyrocopter",
+        "void_spirit",
+        "arc_warden",
+        "snapfire",
+        "windranger"
+      ],
+      "tags": [
+        "鞋子",
+        "假腿",
+        "属性",
+        "攻速",
+        "全才",
+        "切换",
+        "treads of ermacor",
+        "艾莫克之鞋",
+        "成就古董"
+      ]
+    },
+    {
+      "id": "vampire_fangs",
+      "name": "吸血鬼獠牙",
+      "enName": "Vampire Fangs",
+      "image": "./assets/equipment/item_vampire_fangs.webp",
+      "rarity": "Rare",
+      "stage": "Intermediate",
+      "countsForAchievement": false,
+      "totalCost": 1850,
+      "recipeCost": 300,
+      "requiresRecipeScroll": true,
+      "stats": [
+        "吸血（%） 16",
+        "技能吸血（%） 12"
+      ],
+      "effects": [
+        {
+          "name": "古董特效",
+          "type": "Passive",
+          "description": "吸血（%） 16；技能吸血（%） 12"
+        }
+      ],
+      "components": [
+        "morbid_mask",
+        "voodoo_mask"
+      ],
+      "recipes": [
+        {
+          "ingredients": [
+            "morbid_mask",
+            "voodoo_mask"
+          ],
+          "scrollCost": 300
+        }
+      ],
+      "eligibleHeroIds": [],
+      "poolBias": "过渡古董（可由基础散件直接合成并继续进阶）",
+      "recommendedFor": [
+        "legion_commander",
+        "marci",
+        "troll_warlord",
+        "ursa",
+        "kez"
+      ],
+      "tags": [
+        "吸血",
+        "技能吸血",
+        "续航",
+        "过渡",
+        "vampire fangs",
+        "吸血鬼獠牙",
+        "额外古董"
+      ]
+    },
+    {
+      "id": "wand_of_brine",
+      "name": "苍洋魔杖",
+      "enName": "Wand of the Brine",
+      "image": "./assets/equipment/item_wand_of_the_brine.webp",
+      "rarity": "Legendary",
+      "stage": "Final",
+      "countsForAchievement": true,
+      "totalCost": 5500,
+      "recipeCost": 600,
+      "requiresRecipeScroll": true,
+      "stats": [
+        "智力 50",
+        "技能增强（%） 10",
+        "魔法恢复增强（%） 20"
+      ],
+      "effects": [
+        {
+          "name": "主动 / 特效",
+          "type": "Active",
+          "description": "主动：苍洋泡沫\n 使一个友方单位进入具有防护效果的疗伤泡泡，持续3.0秒，变为无敌，每1.0秒治疗130点生命。"
+        }
+      ],
+      "components": [
+        "mystic_staff",
+        "kaya"
+      ],
+      "recipes": [
+        {
+          "ingredients": [
+            "mystic_staff",
+            "kaya"
+          ],
+          "scrollCost": 600
+        }
+      ],
+      "eligibleHeroIds": [
+        "bex_and_bogg",
+        "crystal_maiden",
+        "dark_seer",
+        "dazzle",
+        "hoodwink",
+        "keeper_of_the_light",
+        "largo",
+        "lina",
+        "muerta",
+        "oracle",
+        "snapfire",
+        "techies",
+        "venomancer",
+        "void_spirit"
+      ],
+      "poolBias": "列入 14 名英雄的专属古董池",
+      "recommendedFor": [
+        "void_spirit",
+        "largo",
+        "oracle",
+        "dazzle",
+        "invoker",
+        "crystal_maiden",
+        "bex_and_bogg"
+      ],
+      "tags": [
+        "无敌",
+        "治疗",
+        "救人",
+        "泡泡",
+        "智力",
+        "法强",
+        "wand of brine",
+        "苍洋魔杖",
+        "wand of the brine",
+        "成就古董"
+      ]
+    },
+    {
+      "id": "watchers_gaze",
+      "name": "守卫之眼",
+      "enName": "Watcher's Gaze",
+      "image": "./assets/equipment/item_watchers_gaze.webp",
+      "rarity": "Legendary",
+      "stage": "Final",
+      "countsForAchievement": true,
+      "totalCost": 5975,
+      "recipeCost": 1500,
+      "requiresRecipeScroll": true,
+      "stats": [
+        "攻击力 80",
+        "护甲 8",
+        "生命恢复 8",
+        "范围 800"
+      ],
+      "effects": [
+        {
+          "name": "主动 / 特效",
+          "type": "Active",
+          "description": "主动：石化凝视\n你前方锥形范围内的敌人会被石化，并在4.0秒内额外受到25%物理伤害。\n\n被动：毁蚀\n攻击将降低目标-8点护甲，持续7.0秒。\n\n被动：灵魂窃取\n每当有敌方英雄在毁蚀效果下死亡，守卫之眼就会+2点攻击力，最高为35点。"
+        }
+      ],
+      "components": [
+        "desolator",
+        "helm_of_iron_will"
+      ],
+      "recipes": [
+        {
+          "ingredients": [
+            "desolator",
+            "helm_of_iron_will"
+          ],
+          "scrollCost": 1500
+        }
+      ],
+      "eligibleHeroIds": [
+        "arc_warden",
+        "dazzle",
+        "hoodwink",
+        "kez",
+        "kunkka",
+        "legion_commander",
+        "snapfire",
+        "sniper",
+        "troll_warlord",
+        "ursa",
+        "windranger"
+      ],
+      "poolBias": "列入 11 名英雄的专属古董池",
+      "recommendedFor": [
+        "legion_commander",
+        "sniper",
+        "hoodwink",
+        "snapfire",
+        "ursa",
+        "troll_warlord",
+        "windranger"
+      ],
+      "tags": [
+        "护甲",
+        "减甲",
+        "物理",
+        "石化",
+        "攻击力",
+        "首领",
+        "黯灭",
+        "watchers gaze",
+        "守卫之眼",
+        "watcher's gaze",
+        "成就古董"
+      ]
+    },
+    {
+      "id": "wraith_pact",
+      "name": "怨灵之契",
+      "enName": "Wraith Pact",
+      "image": "./assets/equipment/item_wraith_pact.webp",
+      "rarity": "Rare",
+      "stage": "Additional",
+      "countsForAchievement": false,
+      "totalCost": 3800,
+      "recipeCost": 400,
+      "requiresRecipeScroll": true,
+      "stats": [
+        "生命值 275",
+        "魔法值 275"
+      ],
+      "effects": [
+        {
+          "name": "主动 / 特效",
+          "type": "Active",
+          "description": "主动：怨灵报复\n在目标位置召唤一个可移动的图腾，持续15秒，使900范围内敌人造成的物理伤害降低16%，并对他们造成每秒50点伤害。\n\n图腾会向周围散发弗拉迪米尔光环。图腾受到4次英雄攻击或8次非英雄单位攻击会被摧毁。\n\n被动：弗拉迪米尔光环\n给予附近友军26%吸血，20%基础攻击力加成和2.25点/秒魔法恢复。\n\n作用范围：1200"
+        }
+      ],
+      "components": [
+        "vladmirs_offering",
+        "point_booster"
+      ],
+      "recipes": [
+        {
+          "ingredients": [
+            "vladmirs_offering",
+            "point_booster"
+          ],
+          "scrollCost": 400
+        }
+      ],
+      "eligibleHeroIds": [],
+      "poolBias": "池外隐藏配方（集齐散件与卷轴即可合成）",
+      "recommendedFor": [],
+      "tags": [
+        "怨灵之契",
+        "wraith pact",
+        "额外古董"
+      ]
+    }
+  ]
+}

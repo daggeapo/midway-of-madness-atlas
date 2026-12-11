@@ -1,0 +1,521 @@
+[
+  {
+    "id": "play_the_mode",
+    "gameId": 1,
+    "name": "游玩 迷乱奇境",
+    "enName": "Play Midway of Madness",
+    "category": "里程碑",
+    "summary": "游玩 迷乱奇境",
+    "tip": "完成一局后检查模式的成就面板。",
+    "requirements": [
+      "游玩 迷乱奇境"
+    ],
+    "minDifficultyId": null,
+    "chapterGate": false,
+    "target": 1,
+    "antiqueIds": []
+  },
+  {
+    "id": "upgrade_points_1",
+    "gameId": 12,
+    "name": "获得一点升级点数",
+    "enName": "Earn an upgrade point",
+    "category": "收集与养成",
+    "summary": "获得一点升级点数",
+    "tip": "在升级点数界面检查累计点数，达到目标后领取进度。",
+    "requirements": [
+      "获得一点升级点数"
+    ],
+    "minDifficultyId": null,
+    "chapterGate": false,
+    "target": 1,
+    "antiqueIds": []
+  },
+  {
+    "id": "unlock_a_hero",
+    "gameId": 10,
+    "name": "解锁一名英雄",
+    "enName": "Unlock a hero",
+    "category": "收集与养成",
+    "summary": "解锁一名英雄",
+    "tip": "在英雄解锁界面使用活动资源解锁一名英雄。",
+    "requirements": [
+      "解锁一名英雄"
+    ],
+    "minDifficultyId": null,
+    "chapterGate": false,
+    "target": 1,
+    "antiqueIds": []
+  },
+  {
+    "id": "beat_ascension_0",
+    "gameId": 2,
+    "name": "在小丑难度下击败科里奥克奇",
+    "enName": "Defeat Cogliacci on Clown Difficulty",
+    "category": "难度通关",
+    "summary": "在小丑难度下击败科里奥克奇",
+    "tip": "选择 D1 小丑完成最终首领战，在结算界面检查通关进度。",
+    "requirements": [
+      "在小丑难度下击败科里奥克奇",
+      "配置最低难度为 D1 小丑。"
+    ],
+    "minDifficultyId": "clown",
+    "chapterGate": false,
+    "target": null,
+    "antiqueIds": []
+  },
+  {
+    "id": "beat_ascension_1",
+    "gameId": 3,
+    "name": "在王牌小丑难度下击败科里奥克奇",
+    "enName": "Defeat Cogliacci on Joker Difficulty",
+    "category": "难度通关",
+    "summary": "在王牌小丑难度下击败科里奥克奇",
+    "tip": "选择 D2 王牌小丑完成最终首领战，在结算界面检查通关进度。",
+    "requirements": [
+      "在王牌小丑难度下击败科里奥克奇",
+      "配置最低难度为 D2 王牌小丑。"
+    ],
+    "minDifficultyId": "joker",
+    "chapterGate": false,
+    "target": null,
+    "antiqueIds": []
+  },
+  {
+    "id": "beat_ascension_2",
+    "gameId": 4,
+    "name": "在宫廷小丑难度下击败科里奥克奇",
+    "enName": "Defeat Cogliacci on Jester Difficulty",
+    "category": "难度通关",
+    "summary": "在宫廷小丑难度下击败科里奥克奇",
+    "tip": "选择 D3 宫廷小丑完成最终首领战，在结算界面检查通关进度。",
+    "requirements": [
+      "在宫廷小丑难度下击败科里奥克奇",
+      "配置最低难度为 D3 宫廷小丑。"
+    ],
+    "minDifficultyId": "jester",
+    "chapterGate": false,
+    "target": null,
+    "antiqueIds": []
+  },
+  {
+    "id": "beat_ascension_3",
+    "gameId": 5,
+    "name": "在花衣小丑难度下击败科里奥克奇",
+    "enName": "Defeat Cogliacci on Harlequin Difficulty",
+    "category": "难度通关",
+    "summary": "在花衣小丑难度下击败科里奥克奇",
+    "tip": "选择 D4 花衣小丑完成最终首领战，在结算界面检查通关进度。",
+    "requirements": [
+      "在花衣小丑难度下击败科里奥克奇",
+      "配置最低难度为 D4 花衣小丑。",
+      "此成就属于第二幕第二章解锁的内容。"
+    ],
+    "minDifficultyId": "harlequin",
+    "chapterGate": true,
+    "target": null,
+    "antiqueIds": []
+  },
+  {
+    "id": "beat_ascension_4",
+    "gameId": 6,
+    "name": "在木偶王难度下击败科里奥克奇",
+    "enName": "Defeat Cogliacci on Puppet King Difficulty",
+    "category": "难度通关",
+    "summary": "在木偶王难度下击败科里奥克奇",
+    "tip": "选择 D5 木偶王完成最终首领战，在结算界面检查通关进度。",
+    "requirements": [
+      "在木偶王难度下击败科里奥克奇",
+      "配置最低难度为 D5 木偶王。",
+      "此成就属于第二幕第二章解锁的内容。"
+    ],
+    "minDifficultyId": "puppet_king",
+    "chapterGate": true,
+    "target": null,
+    "antiqueIds": []
+  },
+  {
+    "id": "beat_ascension_5",
+    "gameId": 7,
+    "name": "在疯魔难度下击败科里奥克奇",
+    "enName": "Defeat Cogliacci on Insanity Difficulty",
+    "category": "难度通关",
+    "summary": "在疯魔难度下击败科里奥克奇",
+    "tip": "选择 D6 疯魔完成最终首领战，在结算界面检查通关进度。",
+    "requirements": [
+      "在疯魔难度下击败科里奥克奇",
+      "配置最低难度为 D6 疯魔。",
+      "此成就属于第二幕第二章解锁的内容。"
+    ],
+    "minDifficultyId": "insanity",
+    "chapterGate": true,
+    "target": null,
+    "antiqueIds": []
+  },
+  {
+    "id": "reach_aghanim",
+    "gameId": 28,
+    "name": "抵达巅峰法师阿哈利姆",
+    "enName": "Reach The Apex Mage",
+    "category": "难度通关",
+    "summary": "抵达巅峰法师阿哈利姆",
+    "tip": "记录抵达阿哈利姆房间的对局；抵达与击败是两个成就。 拉比克的后台排程要求 D6 并已满足隐藏关条件；配置在第 1 轮作 25% 出现判定，回访间隔为 12 轮。触发隐藏关条件的完整操作顺序仍待实战复核。",
+    "requirements": [
+      "抵达巅峰法师阿哈利姆",
+      "此成就属于第二幕第二章解锁的内容。"
+    ],
+    "minDifficultyId": null,
+    "chapterGate": true,
+    "target": null,
+    "antiqueIds": []
+  },
+  {
+    "id": "beat_aghanim",
+    "gameId": 29,
+    "name": "击败巅峰法师阿哈利姆",
+    "enName": "Defeat The Apex Mage",
+    "category": "难度通关",
+    "summary": "击败巅峰法师阿哈利姆",
+    "tip": "预留位移与持续输出给最后的水晶、长矛和光束阶段。 拉比克的后台排程要求 D6 并已满足隐藏关条件；配置在第 1 轮作 25% 出现判定，回访间隔为 12 轮。触发隐藏关条件的完整操作顺序仍待实战复核。",
+    "requirements": [
+      "击败巅峰法师阿哈利姆",
+      "此成就属于第二幕第二章解锁的内容。"
+    ],
+    "minDifficultyId": null,
+    "chapterGate": true,
+    "target": null,
+    "antiqueIds": []
+  },
+  {
+    "id": "beat_ascension_3_all_heroes",
+    "gameId": 8,
+    "name": "使用每一名英雄在木偶王或更高难度下击败科里奥克奇",
+    "enName": "Defeat Cogliacci on Puppet King Difficulty or higher with every hero",
+    "category": "难度通关",
+    "summary": "使用每一名英雄在木偶王或更高难度下击败科里奥克奇",
+    "tip": "在车队档案按英雄勾选木偶王或疯魔通关，以免漏刷。更低难度的胜场不会满足此门槛。",
+    "requirements": [
+      "使用每一名英雄在木偶王或更高难度下击败科里奥克奇",
+      "配置最低难度为 D5 木偶王。",
+      "此成就属于第二幕第二章解锁的内容。"
+    ],
+    "minDifficultyId": "puppet_king",
+    "chapterGate": true,
+    "target": null,
+    "antiqueIds": []
+  },
+  {
+    "id": "upgrade_points_40",
+    "gameId": 13,
+    "name": "获得40点升级点数",
+    "enName": "Earn 40 upgrade points",
+    "category": "收集与养成",
+    "summary": "获得40点升级点数",
+    "tip": "在升级点数界面检查累计点数，达到目标后领取进度。",
+    "requirements": [
+      "获得40点升级点数"
+    ],
+    "minDifficultyId": null,
+    "chapterGate": false,
+    "target": 40,
+    "antiqueIds": []
+  },
+  {
+    "id": "upgrade_points_80",
+    "gameId": 14,
+    "name": "获得80点升级点数",
+    "enName": "Earn 80 upgrade points",
+    "category": "收集与养成",
+    "summary": "获得80点升级点数",
+    "tip": "在升级点数界面检查累计点数，达到目标后领取进度。",
+    "requirements": [
+      "获得80点升级点数"
+    ],
+    "minDifficultyId": null,
+    "chapterGate": false,
+    "target": 80,
+    "antiqueIds": []
+  },
+  {
+    "id": "discover_an_antique",
+    "gameId": 15,
+    "name": "打造一件古董",
+    "enName": "Build an antique",
+    "category": "收集与养成",
+    "summary": "打造一件古董",
+    "tip": "在英雄物品池里选定一件古董，按配方收集组件和卷轴。",
+    "requirements": [
+      "打造一件古董"
+    ],
+    "minDifficultyId": null,
+    "chapterGate": false,
+    "target": 1,
+    "antiqueIds": [
+      "apex",
+      "arcanists_armor",
+      "ballista",
+      "devils_will",
+      "elven_tunic",
+      "force_boots",
+      "giants_ring",
+      "havoc_hammer",
+      "khanda",
+      "minotaur_horn",
+      "paladin_sword",
+      "penta_edged_sword",
+      "princes_knife",
+      "spell_prism",
+      "telescope",
+      "timeless_relic",
+      "trickster_cape",
+      "trident",
+      "vambrace",
+      "vermillion_robe",
+      "vindicators_axe",
+      "book_of_the_dead",
+      "slippers_of_the_abyss",
+      "treads_of_ermacor",
+      "wand_of_brine",
+      "watchers_gaze"
+    ]
+  },
+  {
+    "id": "beat_ascension_3_no_lives",
+    "gameId": 18,
+    "name": "在宫廷小丑或更高难度下击败科里奥克奇且未购买生命",
+    "enName": "Defeat Cogliacci on Jester Difficulty or higher without buying any lives",
+    "category": "难度通关",
+    "summary": "在宫廷小丑或更高难度下击败科里奥克奇且未购买生命",
+    "tip": "从宫廷小丑难度起，整局避免购买生命，最后击败科里奥克奇。",
+    "requirements": [
+      "在宫廷小丑或更高难度下击败科里奥克奇且未购买生命",
+      "配置最低难度为 D3 宫廷小丑。"
+    ],
+    "minDifficultyId": "jester",
+    "chapterGate": false,
+    "target": null,
+    "antiqueIds": []
+  },
+  {
+    "id": "million_damage",
+    "gameId": 19,
+    "name": "在单次游戏中造成1 000 000点伤害并击败科里奥克奇",
+    "enName": "Deal 1,000,000 damage in a run and defeat Cogliacci",
+    "category": "战斗挑战",
+    "summary": "在单次游戏中造成1 000 000点伤害并击败科里奥克奇",
+    "tip": "统计取自单局获胜记录。确保达到伤害门槛的那一局也击败了科里奥克奇。",
+    "requirements": [
+      "在单次游戏中造成1 000 000点伤害并击败科里奥克奇",
+      "伤害与击败首领必须发生在同一局。"
+    ],
+    "minDifficultyId": null,
+    "chapterGate": false,
+    "target": 1000000,
+    "antiqueIds": []
+  },
+  {
+    "id": "three_stars_all_rooms",
+    "gameId": 20,
+    "name": "在单次游戏中每个房间都获得3星并击败科里奥克奇",
+    "enName": "Earn 3 stars in every room of a run and defeat Cogliacci",
+    "category": "战斗挑战",
+    "summary": "在单次游戏中每个房间都获得3星并击败科里奥克奇",
+    "tip": "每间房结算都检查星数，并在同一局击败最终首领。",
+    "requirements": [
+      "在单次游戏中每个房间都获得3星并击败科里奥克奇"
+    ],
+    "minDifficultyId": null,
+    "chapterGate": false,
+    "target": null,
+    "antiqueIds": []
+  },
+  {
+    "id": "kill_10000_enemies",
+    "gameId": 21,
+    "name": "击杀10 000个敌人",
+    "enName": "Kill 10,000 enemies",
+    "category": "战斗挑战",
+    "summary": "击杀10 000个敌人",
+    "tip": "模式按累计击杀数记录，可跨局完成。",
+    "requirements": [
+      "击杀10 000个敌人"
+    ],
+    "minDifficultyId": null,
+    "chapterGate": false,
+    "target": 10000,
+    "antiqueIds": []
+  },
+  {
+    "id": "ability_level_8",
+    "gameId": 22,
+    "name": "基础技能或终极技能升至8级",
+    "enName": "Raise a basic ability or ultimate to level 8",
+    "category": "收集与养成",
+    "summary": "基础技能或终极技能升至8级",
+    "tip": "把升级集中在同一项基础技能或终极技能上。",
+    "requirements": [
+      "基础技能或终极技能升至8级"
+    ],
+    "minDifficultyId": null,
+    "chapterGate": false,
+    "target": null,
+    "antiqueIds": []
+  },
+  {
+    "id": "heal_1000000",
+    "gameId": 24,
+    "name": "治疗1 000 000点生命",
+    "enName": "Heal 1,000,000 health",
+    "category": "战斗挑战",
+    "summary": "治疗1 000 000点生命",
+    "tip": "模式按累计治疗量记录，可跨局完成。",
+    "requirements": [
+      "治疗1 000 000点生命"
+    ],
+    "minDifficultyId": null,
+    "chapterGate": false,
+    "target": 1000000,
+    "antiqueIds": []
+  },
+  {
+    "id": "earn_1000000_gold",
+    "gameId": 25,
+    "name": "获得1 000 000金钱",
+    "enName": "Earn 1,000,000 gold",
+    "category": "战斗挑战",
+    "summary": "获得1 000 000金钱",
+    "tip": "模式按累计获得金钱记录，可跨局完成。",
+    "requirements": [
+      "获得1 000 000金钱"
+    ],
+    "minDifficultyId": null,
+    "chapterGate": false,
+    "target": 1000000,
+    "antiqueIds": []
+  },
+  {
+    "id": "egg_keeper_double_or_nothing",
+    "gameId": 26,
+    "name": "赢得了蛋叔的翻倍或零蛋",
+    "enName": "Win Double or Nothing with Eggmund",
+    "category": "事件挑战",
+    "summary": "赢得了蛋叔的翻倍或零蛋",
+    "tip": "在后台遇到蛋叔时参与翻倍或零蛋，记录获胜结果。",
+    "requirements": [
+      "赢得了蛋叔的翻倍或零蛋"
+    ],
+    "minDifficultyId": null,
+    "chapterGate": false,
+    "target": null,
+    "antiqueIds": []
+  },
+  {
+    "id": "big_top_brawl_last_standing",
+    "gameId": 27,
+    "name": "在马戏团大乱斗中存活到最后",
+    "enName": "Be the last one standing in Big Top Brawl",
+    "category": "事件挑战",
+    "summary": "在马戏团大乱斗中存活到最后",
+    "tip": "在第二次杂耍遇到大乱斗时，保留位移或防御技能争取成为最后存活者。",
+    "requirements": [
+      "在马戏团大乱斗中存活到最后"
+    ],
+    "minDifficultyId": null,
+    "chapterGate": false,
+    "target": null,
+    "antiqueIds": []
+  },
+  {
+    "id": "unlock_all_heroes",
+    "gameId": 11,
+    "name": "解锁所有英雄",
+    "enName": "Unlock every hero",
+    "category": "收集与养成",
+    "summary": "解锁所有英雄",
+    "tip": "把尚处于锁定状态的英雄列作下次解锁目标。",
+    "requirements": [
+      "解锁所有英雄",
+      "此成就属于第二幕第二章解锁的内容。"
+    ],
+    "minDifficultyId": null,
+    "chapterGate": true,
+    "target": null,
+    "antiqueIds": []
+  },
+  {
+    "id": "discover_all_antiques",
+    "gameId": 16,
+    "name": "打造 22 种不同的古董",
+    "enName": "Build 22 different antiques",
+    "category": "收集与养成",
+    "summary": "打造 22 种不同的古董",
+    "tip": "成就配置列出 26 个可计数物品 ID，完成其中 22 种即可。同一件重复合成不会增加种类。",
+    "requirements": [
+      "打造 22 种不同的古董"
+    ],
+    "minDifficultyId": null,
+    "chapterGate": false,
+    "target": 22,
+    "antiqueIds": [
+      "apex",
+      "arcanists_armor",
+      "ballista",
+      "devils_will",
+      "elven_tunic",
+      "force_boots",
+      "giants_ring",
+      "havoc_hammer",
+      "khanda",
+      "minotaur_horn",
+      "paladin_sword",
+      "penta_edged_sword",
+      "princes_knife",
+      "spell_prism",
+      "telescope",
+      "timeless_relic",
+      "trickster_cape",
+      "trident",
+      "vambrace",
+      "vermillion_robe",
+      "vindicators_axe",
+      "book_of_the_dead",
+      "slippers_of_the_abyss",
+      "treads_of_ermacor",
+      "wand_of_brine",
+      "watchers_gaze"
+    ]
+  },
+  {
+    "id": "win_with_all_souvenirs",
+    "gameId": 17,
+    "name": "收集每种纪念品，持有该纪念品的对局至少击败第一位首领",
+    "enName": "Collect every souvenir (Requires defeating the first boss to count)",
+    "category": "收集与养成",
+    "summary": "收集每种纪念品，持有该纪念品的对局至少击败第一位首领",
+    "tip": "优先选择尚未登记的纪念品，并让该局至少通过第一位首领。",
+    "requirements": [
+      "收集每种纪念品，持有该纪念品的对局至少击败第一位首领",
+      "此成就属于第二幕第二章解锁的内容。"
+    ],
+    "minDifficultyId": null,
+    "chapterGate": true,
+    "target": null,
+    "antiqueIds": []
+  },
+  {
+    "id": "all_achievements",
+    "gameId": 23,
+    "name": "完成所有成就",
+    "enName": "Complete every achievement",
+    "category": "里程碑",
+    "summary": "完成所有成就",
+    "tip": "优先核对全英雄、古董、纪念品以及隐藏首领条目。",
+    "requirements": [
+      "完成所有成就"
+    ],
+    "minDifficultyId": null,
+    "chapterGate": false,
+    "target": null,
+    "antiqueIds": []
+  }
+]

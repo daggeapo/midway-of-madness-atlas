@@ -1,0 +1,12 @@
+# 依赖与构建产物
+node_modules/
+dist/
+*.local
+
+# 环境变量文件
+.env
+.env.*
+
+# 临时参考对比目录与系统隐藏文件
+.tmp-ref/
+.DS_Store

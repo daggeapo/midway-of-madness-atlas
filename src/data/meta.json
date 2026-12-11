@@ -1,0 +1,91 @@
+{
+  "patchVersion": "7.42b · 客户端 7023",
+  "clientVersion": "7023",
+  "gamePatch": "7.42b",
+  "versionDate": "Dec 09 2026",
+  "lastSyncedAt": "2026-12-10T17:07:57.778Z",
+  "sources": [
+    {
+      "name": "SteamDatabase/GameTracking-Dota2 (客户端 7023)",
+      "url": "https://github.com/SteamDatabase/GameTracking-Dota2",
+      "role": "官方第一手真源：难度倍率、英雄池、技能数值、古董配方、纪念品与强化 KV 定义",
+      "status": "verified (ClientVersion=7023, Dec 09 2026)"
+    },
+    {
+      "name": "lOOTc/midway-of-madness-atlas-zh",
+      "url": "https://github.com/lOOTc/midway-of-madness-atlas-zh",
+      "role": "社区中文客户端核验、OpenDota 统计与官方 .webp 图标资源",
+      "status": "verified"
+    },
+    {
+      "name": "迷乱奇境图鉴 (miluantujian.com)",
+      "url": "https://miluantujian.com/",
+      "role": "客户端简体中文 VPK 解包（全 184 纪念品与 238 纪念品强化中文词条）",
+      "status": "verified"
+    },
+    {
+      "name": "MidwayMadness 中文攻略全书 (midwaymadness.org/zh)",
+      "url": "https://midwaymadness.org/zh/",
+      "role": "版本战报实证阵容（难 4/5/6）、强化稀有度机制与英雄梯队交叉核验",
+      "status": "verified"
+    },
+    {
+      "name": "Dota2Aid (dota2aid.com)",
+      "url": "https://dota2aid.com/",
+      "role": "国际社区古董配方与英雄强度榜交叉核验",
+      "status": "verified"
+    }
+  ],
+  "counts": {
+    "difficulties": 6,
+    "heroes": 31,
+    "skills": 209,
+    "antiques": 39,
+    "achievementAntiques": 26,
+    "baseItems": 61,
+    "souvenirs": 184,
+    "exclusiveSouvenirs": 125,
+    "sharedSouvenirs": 59,
+    "souvenirAugments": 238,
+    "disabledSouvenirsExcluded": 2,
+    "comps": 13,
+    "achievements": 28,
+    "openDotaMatches": 67522,
+    "openDotaCombos": 13540
+  },
+  "souvenirMeta": {
+    "eldritchStartingDifficulty": "jester",
+    "eldritchStartingLevel": 3,
+    "augmentTierNames": [
+      "普通",
+      "罕见",
+      "稀有",
+      "传说"
+    ],
+    "augmentGoldCosts": [
+      250,
+      500,
+      800,
+      1200
+    ],
+    "rarityCostMapping": {
+      "Uncommon": "3600 金档（精良）",
+      "Rare": "4000 金档（稀有 / 英雄专属）",
+      "Epic": "4400 金档（史诗）",
+      "Legendary": "5200 金档（传说）"
+    },
+    "disabledExcludedIds": [
+      "monkeys_paw",
+      "riftshadow_crystal"
+    ]
+  },
+  "auditSummary": {
+    "difficultiesUpdated": 0,
+    "heroesAdded": 0,
+    "heroesUpdated": 0,
+    "antiquesUpdated": 0,
+    "souvenirsSynced": 184,
+    "souvenirAugmentsSynced": 238,
+    "compsAdded": 0
+  }
+}

@@ -1,0 +1,965 @@
+[
+  {
+    "id": "guide_comp_1",
+    "name": "双前排护狙",
+    "tier": "A",
+    "difficulties": [
+      "clown",
+      "joker",
+      "jester",
+      "harlequin"
+    ],
+    "winRate": "50.6%（实测 39 胜 / 77 场）",
+    "isZeroCog": false,
+    "heroes": [
+      {
+        "heroId": "legion_commander",
+        "roleInComp": "前排与驱散",
+        "keyAntiques": [
+          "watchers_gaze",
+          "paladin_sword",
+          "minotaur_horn"
+        ]
+      },
+      {
+        "heroId": "hoodwink",
+        "roleInComp": "弹射清杂",
+        "keyAntiques": [
+          "ballista",
+          "watchers_gaze",
+          "spell_prism"
+        ]
+      },
+      {
+        "heroId": "sniper",
+        "roleInComp": "远程持续输出",
+        "keyAntiques": [
+          "ballista",
+          "slippers_of_the_abyss",
+          "watchers_gaze"
+        ]
+      },
+      {
+        "heroId": "kunkka",
+        "roleInComp": "水刀与控场",
+        "keyAntiques": [
+          "havoc_hammer",
+          "giants_ring",
+          "penta_edged_sword"
+        ]
+      }
+    ],
+    "keyAntiques": [
+      "watchers_gaze",
+      "ballista",
+      "paladin_sword",
+      "minotaur_horn"
+    ],
+    "coreStrategy": "军团贴前接第一波，昆卡在怪群行进路线上接洪流。森海飞霞优先清理扑向后排的小怪，狙击手留在有人保护的射角打首领。",
+    "synergyNotes": [
+      "配合要点：依赖前排把两侧入口分开处理。狙击手必须预留移动空间，不能四人都在同一条直线上输出。",
+      "替换方案：森海飞霞 可换 矮人直升机（改由高射火炮接手范围清场。）"
+    ],
+    "bossTips": "遇到直线冲撞或水浪，狙击手横向移位；昆卡保留一轮控场，等追兵靠近后排时再用。",
+    "swapTip": {
+      "fromHeroId": "hoodwink",
+      "toHeroId": "gyrocopter",
+      "note": "改由高射火炮接手范围清场。"
+    },
+    "keySouvenirs": [
+      "pyrebrand",
+      "bandits_net",
+      "drum_magazine",
+      "captains_wheel"
+    ]
+  },
+  {
+    "id": "guide_comp_2",
+    "name": "双后排交替输出",
+    "tier": "A",
+    "difficulties": [
+      "clown",
+      "joker",
+      "jester",
+      "harlequin"
+    ],
+    "winRate": "56.6%（实测 30 胜 / 53 场）",
+    "isZeroCog": false,
+    "heroes": [
+      {
+        "heroId": "legion_commander",
+        "roleInComp": "前排与救援",
+        "keyAntiques": [
+          "watchers_gaze",
+          "paladin_sword",
+          "minotaur_horn"
+        ]
+      },
+      {
+        "heroId": "kunkka",
+        "roleInComp": "范围清怪",
+        "keyAntiques": [
+          "havoc_hammer",
+          "giants_ring",
+          "penta_edged_sword"
+        ]
+      },
+      {
+        "heroId": "muerta",
+        "roleInComp": "首领爆发",
+        "keyAntiques": [
+          "ballista",
+          "princes_knife",
+          "treads_of_ermacor"
+        ]
+      },
+      {
+        "heroId": "sniper",
+        "roleInComp": "远程持续输出",
+        "keyAntiques": [
+          "ballista",
+          "slippers_of_the_abyss",
+          "watchers_gaze"
+        ]
+      }
+    ],
+    "keyAntiques": [
+      "watchers_gaze",
+      "ballista",
+      "paladin_sword",
+      "minotaur_horn"
+    ],
+    "coreStrategy": "昆卡先把兵线聚到军团附近，两名远程输出分开占位。琼英碧灵选择可持续攻击的时段开大，狙击手在她转移位置时接续输出。",
+    "synergyNotes": [
+      "配合要点：两名后排都需要射界。至少一名前排要能看见两人的位置，才能在增援刷出时接怪。",
+      "替换方案：狙击手 可换 风行者（由风行者在移动间隙对单个目标持续输出。）"
+    ],
+    "bossTips": "场地封锁会同时压缩两个后排的空间。首领出现范围预警时先错开移动，避免互相堵住退路。",
+    "swapTip": {
+      "fromHeroId": "sniper",
+      "toHeroId": "windranger",
+      "note": "由风行者在移动间隙对单个目标持续输出。"
+    },
+    "keySouvenirs": [
+      "pyrebrand",
+      "captains_wheel",
+      "deadeye_flintlocks",
+      "drum_magazine"
+    ]
+  },
+  {
+    "id": "guide_comp_3",
+    "name": "低门槛清场队",
+    "tier": "A",
+    "difficulties": [
+      "clown",
+      "joker"
+    ],
+    "winRate": "45.0%（实测 49 胜 / 109 场）",
+    "isZeroCog": false,
+    "heroes": [
+      {
+        "heroId": "legion_commander",
+        "roleInComp": "接怪与驱散",
+        "keyAntiques": [
+          "watchers_gaze",
+          "paladin_sword",
+          "minotaur_horn"
+        ]
+      },
+      {
+        "heroId": "gyrocopter",
+        "roleInComp": "范围清场",
+        "keyAntiques": [
+          "ballista",
+          "princes_knife",
+          "treads_of_ermacor"
+        ]
+      },
+      {
+        "heroId": "sniper",
+        "roleInComp": "对单输出",
+        "keyAntiques": [
+          "ballista",
+          "slippers_of_the_abyss",
+          "watchers_gaze"
+        ]
+      },
+      {
+        "heroId": "kunkka",
+        "roleInComp": "控场与副前排",
+        "keyAntiques": [
+          "havoc_hammer",
+          "giants_ring",
+          "penta_edged_sword"
+        ]
+      }
+    ],
+    "keyAntiques": [
+      "watchers_gaze",
+      "ballista",
+      "paladin_sword",
+      "minotaur_horn"
+    ],
+    "coreStrategy": "昆卡和直升机轮流清两波敌人，军团站在狙击手与刷怪点之间。见到单只高威胁单位，先点标记，再由双远程集火。",
+    "synergyNotes": [
+      "配合要点：高射火炮处理分散小怪，昆卡负责怪群密集的时段。开第二个房间前检查技能冷却。",
+      "替换方案：昆卡 可换 森海飞霞（用弹射和范围束缚接手清场，军团承担主要前排。）"
+    ],
+    "bossTips": "两名清场手同时交技能后容易被后续刷怪拖住。首领战优先维持射程，避开地面预警。",
+    "swapTip": {
+      "fromHeroId": "kunkka",
+      "toHeroId": "hoodwink",
+      "note": "用弹射和范围束缚接手清场，军团承担主要前排。"
+    },
+    "keySouvenirs": [
+      "pyrebrand",
+      "aviators_radio",
+      "drum_magazine",
+      "captains_wheel"
+    ]
+  },
+  {
+    "id": "guide_comp_4",
+    "name": "毒阵护后排",
+    "tier": "S",
+    "difficulties": [
+      "joker",
+      "jester",
+      "harlequin",
+      "puppet_king"
+    ],
+    "winRate": "38.0%（实测 19 胜 / 50 场）",
+    "isZeroCog": false,
+    "heroes": [
+      {
+        "heroId": "legion_commander",
+        "roleInComp": "前排与救援",
+        "keyAntiques": [
+          "watchers_gaze",
+          "paladin_sword",
+          "minotaur_horn"
+        ]
+      },
+      {
+        "heroId": "venomancer",
+        "roleInComp": "守入口与减速",
+        "keyAntiques": [
+          "timeless_relic",
+          "book_of_the_dead",
+          "spell_prism"
+        ]
+      },
+      {
+        "heroId": "sniper",
+        "roleInComp": "首领持续输出",
+        "keyAntiques": [
+          "ballista",
+          "slippers_of_the_abyss",
+          "watchers_gaze"
+        ]
+      },
+      {
+        "heroId": "gyrocopter",
+        "roleInComp": "支援侧翼与清场",
+        "keyAntiques": [
+          "ballista",
+          "princes_knife",
+          "treads_of_ermacor"
+        ]
+      }
+    ],
+    "keyAntiques": [
+      "watchers_gaze",
+      "ballista",
+      "paladin_sword",
+      "minotaur_horn"
+    ],
+    "coreStrategy": "剧毒术士在交战区旁布置蛇棒，军团把敌人留在覆盖范围。直升机随刷怪方向换边，狙击手专注射程内最危险的目标。",
+    "synergyNotes": [
+      "配合要点：战斗区移动后要重新布防；不要为保住已放下的蛇棒而留在危险区域。",
+      "替换方案：狙击手 可换 琼英碧灵（用琼英碧灵补首领输出，保留手枪射界。）"
+    ],
+    "bossTips": "狭窄房间里远程队员容易挤成一团。面对持续追击或多条弹道时先散开，再围绕新位置布阵。",
+    "swapTip": {
+      "fromHeroId": "sniper",
+      "toHeroId": "muerta",
+      "note": "用琼英碧灵补首领输出，保留手枪射界。"
+    },
+    "keySouvenirs": [
+      "pyrebrand",
+      "nesting_urn",
+      "drum_magazine",
+      "aviators_radio"
+    ]
+  },
+  {
+    "id": "guide_comp_5",
+    "name": "法术清场与救援",
+    "tier": "S",
+    "difficulties": [
+      "jester",
+      "harlequin",
+      "puppet_king"
+    ],
+    "winRate": "实测样本较少（按难度机制推荐）",
+    "isZeroCog": false,
+    "isNewPatch": true,
+    "heroes": [
+      {
+        "heroId": "mars",
+        "roleInComp": "接怪与分割战场",
+        "keyAntiques": [
+          "minotaur_horn",
+          "havoc_hammer",
+          "giants_ring"
+        ]
+      },
+      {
+        "heroId": "lina",
+        "roleInComp": "法术清场",
+        "keyAntiques": [
+          "spell_prism",
+          "timeless_relic",
+          "devils_will"
+        ]
+      },
+      {
+        "heroId": "windranger",
+        "roleInComp": "首领持续输出",
+        "keyAntiques": [
+          "ballista",
+          "watchers_gaze",
+          "elven_tunic"
+        ]
+      },
+      {
+        "heroId": "oracle",
+        "roleInComp": "治疗与救援",
+        "keyAntiques": [
+          "force_boots",
+          "wand_of_brine",
+          "spell_prism"
+        ]
+      }
+    ],
+    "keyAntiques": [
+      "spell_prism",
+      "minotaur_horn",
+      "havoc_hammer",
+      "giants_ring"
+    ],
+    "coreStrategy": "玛尔斯把普通怪挡在射手侧前方，莉娜沿同一方向清理密集目标。神谕者留在后侧看队友血线，风行者等安全窗口再集中火力。",
+    "synergyNotes": [
+      "配合要点：神谕者与风行者要彼此保持施法距离。莉娜保留一组技能处理刷在侧后的新敌人。",
+      "替换方案：神谕者 可换 戴泽（用薄葬救援并及时补血，事先沟通施放顺序。）"
+    ],
+    "bossTips": "对最终首领，竞技场的价值主要在控制周围杂兵。队伍仍需躲开首领技能，不能指望用控制换一段站桩时间。",
+    "swapTip": {
+      "fromHeroId": "oracle",
+      "toHeroId": "dazzle",
+      "note": "用薄葬救援并及时补血，事先沟通施放顺序。"
+    },
+    "keySouvenirs": [
+      "colosseum",
+      "dancing_dragon",
+      "bladed_fletchettes",
+      "fatespinners_threads"
+    ]
+  },
+  {
+    "id": "guide_comp_6",
+    "name": "近战集火与续航",
+    "tier": "S",
+    "difficulties": [
+      "jester",
+      "harlequin",
+      "puppet_king",
+      "insanity"
+    ],
+    "winRate": "实测样本较少（按难度机制推荐）",
+    "isZeroCog": false,
+    "isNewPatch": true,
+    "heroes": [
+      {
+        "heroId": "mars",
+        "roleInComp": "前排与隔开杂兵",
+        "keyAntiques": [
+          "minotaur_horn",
+          "havoc_hammer",
+          "giants_ring"
+        ]
+      },
+      {
+        "heroId": "gyrocopter",
+        "roleInComp": "远程清场",
+        "keyAntiques": [
+          "ballista",
+          "princes_knife",
+          "treads_of_ermacor"
+        ]
+      },
+      {
+        "heroId": "ursa",
+        "roleInComp": "近战首领输出",
+        "keyAntiques": [
+          "slippers_of_the_abyss",
+          "paladin_sword",
+          "elven_tunic"
+        ]
+      },
+      {
+        "heroId": "largo",
+        "roleInComp": "续航与机动支援",
+        "keyAntiques": [
+          "spell_prism",
+          "wand_of_brine",
+          "force_boots"
+        ]
+      }
+    ],
+    "keyAntiques": [
+      "minotaur_horn",
+      "havoc_hammer",
+      "giants_ring",
+      "ballista"
+    ],
+    "coreStrategy": "玛尔斯先把普通怪与首领的近战区分开，直升机收侧面刷怪。熊战士只在安全窗口贴身，朗戈跟随攻击窗口为队友提供支援。",
+    "synergyNotes": [
+      "配合要点：需要近战核心愿意停手躲技能，队友给熊战士留出撤离路线。",
+      "替换方案：熊战士 可换 巨魔战将（改用巨魔战将承担持续输出，注意近远程站位切换。）"
+    ],
+    "bossTips": "首领的近身范围攻击会同时威胁玛尔斯与熊战士，两人分侧站位。攻速成长也无法抵消一次强制位移带来的输出中断。",
+    "swapTip": {
+      "fromHeroId": "ursa",
+      "toHeroId": "troll_warlord",
+      "note": "改用巨魔战将承担持续输出，注意近远程站位切换。"
+    },
+    "keySouvenirs": [
+      "colosseum",
+      "aviators_radio",
+      "rampage_paws",
+      "stomping_metronome"
+    ]
+  },
+  {
+    "id": "guide_comp_7",
+    "name": "机动远程与双重保护",
+    "tier": "S",
+    "difficulties": [
+      "harlequin",
+      "puppet_king",
+      "insanity"
+    ],
+    "winRate": "50.0%（实测 1 胜 / 2 场）",
+    "isZeroCog": false,
+    "isNewPatch": true,
+    "heroes": [
+      {
+        "heroId": "legion_commander",
+        "roleInComp": "前排与驱散",
+        "keyAntiques": [
+          "watchers_gaze",
+          "paladin_sword",
+          "minotaur_horn"
+        ]
+      },
+      {
+        "heroId": "timbersaw",
+        "roleInComp": "处理成群敌人",
+        "keyAntiques": [
+          "spell_prism",
+          "giants_ring",
+          "havoc_hammer"
+        ]
+      },
+      {
+        "heroId": "windranger",
+        "roleInComp": "单体持续输出",
+        "keyAntiques": [
+          "ballista",
+          "watchers_gaze",
+          "elven_tunic"
+        ]
+      },
+      {
+        "heroId": "oracle",
+        "roleInComp": "紧急保护与治疗",
+        "keyAntiques": [
+          "force_boots",
+          "wand_of_brine",
+          "spell_prism"
+        ]
+      }
+    ],
+    "keyAntiques": [
+      "watchers_gaze",
+      "spell_prism",
+      "paladin_sword",
+      "minotaur_horn"
+    ],
+    "coreStrategy": "军团守住后排，伐木机清理敌人密集的一侧。风行者攻击被点名的精英或首领，神谕者与军团事先分配救援顺序。",
+    "synergyNotes": [
+      "配合要点：依赖风行者能抓住输出窗口；如果她被迫躲技能，全队优先活下来，等待下一次机会。",
+      "替换方案：风行者 可换 狙击手（用狙击手保持对单火力，同时为站桩射击多留一个安全角。）"
+    ],
+    "bossTips": "救援技能同时交给一人会留下空窗。先约定第一救援者，出现第二个受威胁目标时再换人出手。",
+    "swapTip": {
+      "fromHeroId": "windranger",
+      "toHeroId": "sniper",
+      "note": "用狙击手保持对单火力，同时为站桩射击多留一个安全角。"
+    },
+    "keySouvenirs": [
+      "pyrebrand",
+      "barbed_plate",
+      "bladed_fletchettes",
+      "fatespinners_threads"
+    ]
+  },
+  {
+    "id": "guide_comp_8",
+    "name": "法系清群与远程收尾",
+    "tier": "S",
+    "difficulties": [
+      "harlequin",
+      "puppet_king",
+      "insanity"
+    ],
+    "winRate": "0.0%（实测 0 胜 / 3 场）",
+    "isZeroCog": false,
+    "isNewPatch": true,
+    "heroes": [
+      {
+        "heroId": "mars",
+        "roleInComp": "第一接触与控场",
+        "keyAntiques": [
+          "minotaur_horn",
+          "havoc_hammer",
+          "giants_ring"
+        ]
+      },
+      {
+        "heroId": "invoker",
+        "roleInComp": "法术清群",
+        "keyAntiques": [
+          "spell_prism",
+          "timeless_relic",
+          "devils_will"
+        ]
+      },
+      {
+        "heroId": "muerta",
+        "roleInComp": "首领火力",
+        "keyAntiques": [
+          "ballista",
+          "princes_knife",
+          "treads_of_ermacor"
+        ]
+      },
+      {
+        "heroId": "dazzle",
+        "roleInComp": "治疗与薄葬救援",
+        "keyAntiques": [
+          "spell_prism",
+          "force_boots",
+          "wand_of_brine"
+        ]
+      }
+    ],
+    "keyAntiques": [
+      "spell_prism",
+      "minotaur_horn",
+      "havoc_hammer",
+      "giants_ring"
+    ],
+    "coreStrategy": "玛尔斯先接怪，祈求者把范围法术留给暂停移动或被限制的群体。琼英碧灵负责连续集火，戴泽靠后，保持对两名后排的施法距离。",
+    "synergyNotes": [
+      "配合要点：施放范围弹道前要和玛尔斯约定怪群位置。戴泽同时承受压力时，由暂时安全的输出位协助处理追兵。",
+      "替换方案：祈求者 可换 莉娜（莉娜接管范围法术，减少多技能轮转负担。）"
+    ],
+    "bossTips": "积累多个精英时不宜分散攻击。先标记同一只，再决定怎样拉开与下一只的距离。",
+    "swapTip": {
+      "fromHeroId": "invoker",
+      "toHeroId": "lina",
+      "note": "莉娜接管范围法术，减少多技能轮转负担。"
+    },
+    "keySouvenirs": [
+      "colosseum",
+      "resounding_gong",
+      "deadeye_flintlocks",
+      "dezun_charm"
+    ]
+  },
+  {
+    "id": "guide_comp_9",
+    "name": "远距双核分线",
+    "tier": "S",
+    "difficulties": [
+      "harlequin",
+      "puppet_king",
+      "insanity"
+    ],
+    "winRate": "实测样本较少（按难度机制推荐）",
+    "isZeroCog": false,
+    "isNewPatch": true,
+    "heroes": [
+      {
+        "heroId": "legion_commander",
+        "roleInComp": "前排与驱散",
+        "keyAntiques": [
+          "watchers_gaze",
+          "paladin_sword",
+          "minotaur_horn"
+        ]
+      },
+      {
+        "heroId": "hoodwink",
+        "roleInComp": "守侧路与清群",
+        "keyAntiques": [
+          "ballista",
+          "watchers_gaze",
+          "spell_prism"
+        ]
+      },
+      {
+        "heroId": "arc_warden",
+        "roleInComp": "双线输出",
+        "keyAntiques": [
+          "treads_of_ermacor",
+          "ballista",
+          "book_of_the_dead"
+        ]
+      },
+      {
+        "heroId": "largo",
+        "roleInComp": "持续支援",
+        "keyAntiques": [
+          "spell_prism",
+          "wand_of_brine",
+          "force_boots"
+        ]
+      }
+    ],
+    "keyAntiques": [
+      "watchers_gaze",
+      "ballista",
+      "spell_prism",
+      "paladin_sword"
+    ],
+    "coreStrategy": "军团与朗戈维持主要交战区，森海飞霞清理侧面增援。天穹守望者为本体留安全位置，再指挥分身补需要的射角。",
+    "synergyNotes": [
+      "配合要点：对分身控制和站位要求较高。开打前明确谁负责救援、谁在首领移动时继续补伤害。",
+      "替换方案：天穹守望者 可换 琼英碧灵（由琼英碧灵集中火力，减少多单位操作。）"
+    ],
+    "bossTips": "大量地面预警会增加多单位操作负担。先移动本体，再调整分身，避免为了维持输出损失复活次数。",
+    "swapTip": {
+      "fromHeroId": "arc_warden",
+      "toHeroId": "muerta",
+      "note": "由琼英碧灵集中火力，减少多单位操作。"
+    },
+    "keySouvenirs": [
+      "pyrebrand",
+      "bandits_net",
+      "blastfire_wraith",
+      "stomping_metronome"
+    ]
+  },
+  {
+    "id": "guide_comp_10",
+    "name": "零齿轮全免费开荒队（含贝格至友）",
+    "tier": "A",
+    "difficulties": [
+      "clown",
+      "joker",
+      "jester",
+      "harlequin"
+    ],
+    "winRate": "7.42b 零齿轮全免费实证开荒阵（难 1–难 4 通用）",
+    "isZeroCog": true,
+    "isNewPatch": true,
+    "heroes": [
+      {
+        "heroId": "legion_commander",
+        "roleInComp": "前排主坦 / 驱散回血",
+        "keyAntiques": [
+          "arcanists_armor",
+          "vindicators_axe",
+          "paladin_sword"
+        ]
+      },
+      {
+        "heroId": "bex_and_bogg",
+        "roleInComp": "清波续航 / 团队吸血",
+        "keyAntiques": [
+          "timeless_relic",
+          "spell_prism",
+          "watchers_gaze"
+        ]
+      },
+      {
+        "heroId": "gyrocopter",
+        "roleInComp": "高射清群 / 首领物理输出",
+        "keyAntiques": [
+          "ballista",
+          "elven_tunic",
+          "trident"
+        ]
+      },
+      {
+        "heroId": "timbersaw",
+        "roleInComp": "副坦承伤 / 纯粹清场",
+        "keyAntiques": [
+          "arcanists_armor",
+          "giants_ring",
+          "vermillion_robe"
+        ]
+      }
+    ],
+    "keyAntiques": [
+      "arcanists_armor",
+      "ballista",
+      "timeless_relic",
+      "paladin_sword"
+    ],
+    "keySouvenirs": [
+      "curse_whistle",
+      "bloated_bilesac",
+      "aviators_radio",
+      "commanders_warhorn"
+    ],
+    "coreStrategy": "全部 4 名英雄均初始可用（0 齿轮解锁）。军团指挥官与伐木机组成双前排吃住第一波冲锋，贝格至友凭借专属纪念品「诅咒口哨」提供全队物理与法术吸血，矮人直升机兼顾高射清场与单点压制。",
+    "synergyNotes": [
+      "贝格至友前期优先找「诅咒口哨」与「胆囊肿胀」，可将团队续航与清怪能力直接提升一个档次。",
+      "军团的强攻驱散与伐木机的活性护甲极大降低难 3/4 邪异精英暴毙风险。",
+      "矮人直升机拿到「弩炮」或「三叉戟」后，对第二幕首领和科里奥克奇具备稳定收割能力。"
+    ],
+    "bossTips": "面对难 4 花衣小丑半血随机邪异词缀时，伐木机与军团交替拉仇恨，贝格至友保留尖啸覆盖团队血线，直升机在安全距离持续倾泻高射火炮。",
+    "swapTip": {
+      "fromHeroId": "timbersaw",
+      "toHeroId": "kunkka",
+      "note": "若更看重幽灵船团队减伤与聚怪控场，可用同为初始免费的昆卡替换伐木机。"
+    }
+  },
+  {
+    "id": "guide_comp_11",
+    "name": "花衣小丑 25.63 秒速杀队",
+    "tier": "S",
+    "difficulties": [
+      "harlequin",
+      "puppet_king"
+    ],
+    "winRate": "难 4 #1 实证速杀（25.63 秒击杀 · 战报 9131273673）",
+    "isZeroCog": false,
+    "isNewPatch": true,
+    "heroes": [
+      {
+        "heroId": "legion_commander",
+        "roleInComp": "前排承伤 / 决斗强攻",
+        "keyAntiques": [
+          "arcanists_armor",
+          "vindicators_axe",
+          "apex"
+        ]
+      },
+      {
+        "heroId": "dawnbreaker",
+        "roleInComp": "全图天光救场 / 副坦爆发",
+        "keyAntiques": [
+          "paladin_sword",
+          "giants_ring",
+          "vindicators_axe"
+        ]
+      },
+      {
+        "heroId": "sniper",
+        "roleInComp": "超远距首领物理主核",
+        "keyAntiques": [
+          "ballista",
+          "khanda",
+          "penta_edged_sword"
+        ]
+      },
+      {
+        "heroId": "muerta",
+        "roleInComp": "大招魔法爆发 / 清杂收割",
+        "keyAntiques": [
+          "trident",
+          "timeless_relic",
+          "devils_will"
+        ]
+      }
+    ],
+    "keyAntiques": [
+      "ballista",
+      "apex",
+      "arcanists_armor",
+      "trident"
+    ],
+    "keySouvenirs": [
+      "pulsar_explosion",
+      "gleaming_hammer",
+      "side_gunner",
+      "gorgons_gem"
+    ],
+    "coreStrategy": "围绕「双前排全图救场 + 双超远程极限融化」构筑：军团与破晓辰星稳住首领半血邪异词缀阶段，破晓辰星天光现世配合专属纪念品提供团控与高额抬血，狙击手与琼英碧灵同步开启峰值爆发瞬间压穿首领。",
+    "synergyNotes": [
+      "破晓辰星拿到「脉冲星爆发」或「闪光重锤」后，天光现世兼具清场、抬血与叠满破晓增益。",
+      "狙击手与琼英碧灵输出射程极远，可规避科里奥克奇变身安可战的大部分近身地板技能。",
+      "队伍兼具物理爆发与魔法穿透，不会因单一高护甲或高魔抗邪异词缀卡关。"
+    ],
+    "bossTips": "首领血线接近 50% 触发邪异词缀前先留爆发与天光现世，词缀生效瞬间由破晓辰星降落晕眩并抬血，双后排直接站桩融化。",
+    "swapTip": {
+      "fromHeroId": "muerta",
+      "toHeroId": "gyrocopter",
+      "note": "缺少魔法爆发件时，可改用矮人直升机与狙击手组成双物理远程压制。"
+    }
+  },
+  {
+    "id": "guide_comp_12",
+    "name": "木偶王 #1 冠军队（玛尔斯巨魔体系）",
+    "tier": "S",
+    "difficulties": [
+      "puppet_king",
+      "insanity"
+    ],
+    "winRate": "难 5 排行榜 #1 实证（1:27.07 击杀 · 战报 9131342335）",
+    "isZeroCog": false,
+    "isNewPatch": true,
+    "heroes": [
+      {
+        "heroId": "mars",
+        "roleInComp": "竞技场分割 / 核心控场主坦",
+        "keyAntiques": [
+          "arcanists_armor",
+          "giants_ring",
+          "vermillion_robe"
+        ]
+      },
+      {
+        "heroId": "troll_warlord",
+        "roleInComp": "绝对首领物理主核（84%+ 首领伤害）",
+        "keyAntiques": [
+          "paladin_sword",
+          "apex",
+          "vindicators_axe"
+        ]
+      },
+      {
+        "heroId": "sniper",
+        "roleInComp": "远程点杀队长与后排精英",
+        "keyAntiques": [
+          "ballista",
+          "khanda",
+          "elven_tunic"
+        ]
+      },
+      {
+        "heroId": "bex_and_bogg",
+        "roleInComp": "清波滚雪球 / 全队吸血功能位",
+        "keyAntiques": [
+          "timeless_relic",
+          "spell_prism",
+          "wraith_pact"
+        ]
+      }
+    ],
+    "keyAntiques": [
+      "arcanists_armor",
+      "paladin_sword",
+      "apex",
+      "ballista"
+    ],
+    "keySouvenirs": [
+      "curse_whistle",
+      "engorgers_orb",
+      "colosseum",
+      "admirals_cutlass"
+    ],
+    "coreStrategy": "针对难 5 木偶王「双倍邪异精英」环境的最优解：玛尔斯热血竞技场将精英群与首领物理分割并吃掉远程投射物，贝格至友负责高密度清波与团队吸血，狙击手优先拔除危险邪异队长，巨魔战将叠满热血战魂正面终结首领。",
+    "synergyNotes": [
+      "巨魔战将单点首领输出断层领先，搭配贝格至友「诅咒口哨」的吸血与玛尔斯护盾几乎可以站撸木偶王。",
+      "玛尔斯装备神杖后竞技场击杀队长还能为全队回血回蓝并叠加攻击力，契合双倍精英词条。",
+      "狙击手远距离处理棘手的施法者与反伤队长，避免近战核心被控死。"
+    ],
+    "bossTips": "开战先由玛尔斯框住刷新的邪异增援，狙击手点杀召唤物与队长，巨魔战将紧盯木偶王本体输出并在高压期开启战斗专注硬吃伤害。",
+    "swapTip": {
+      "fromHeroId": "mars",
+      "toHeroId": "legion_commander",
+      "note": "若未解锁玛尔斯，可用军团指挥官替代主坦位（即下方难 6 疯魔实证通关阵）。"
+    }
+  },
+  {
+    "id": "guide_comp_13",
+    "name": "疯魔无尽实证通关队",
+    "tier": "S",
+    "difficulties": [
+      "puppet_king",
+      "insanity"
+    ],
+    "winRate": "难 6 疯魔实证通关（36 分 07 秒 · 战报 9131491515）",
+    "isZeroCog": false,
+    "isNewPatch": true,
+    "heroes": [
+      {
+        "heroId": "legion_commander",
+        "roleInComp": "抗线主坦 / 驱散保人",
+        "keyAntiques": [
+          "arcanists_armor",
+          "vindicators_axe",
+          "wraith_pact"
+        ]
+      },
+      {
+        "heroId": "troll_warlord",
+        "roleInComp": "首领物理融化核心",
+        "keyAntiques": [
+          "paladin_sword",
+          "apex",
+          "vindicators_axe"
+        ]
+      },
+      {
+        "heroId": "sniper",
+        "roleInComp": "超远距安全压制与收割",
+        "keyAntiques": [
+          "ballista",
+          "elven_tunic",
+          "khanda"
+        ]
+      },
+      {
+        "heroId": "bex_and_bogg",
+        "roleInComp": "清场滚雪球 / 诅咒口哨续航",
+        "keyAntiques": [
+          "timeless_relic",
+          "spell_prism",
+          "watchers_gaze"
+        ]
+      }
+    ],
+    "keyAntiques": [
+      "arcanists_armor",
+      "paladin_sword",
+      "ballista",
+      "timeless_relic"
+    ],
+    "keySouvenirs": [
+      "curse_whistle",
+      "bloated_bilesac",
+      "side_gunner",
+      "admirals_cutlass"
+    ],
+    "coreStrategy": "面向难 6 疯魔无尽递增环境的稳健四核：集合当前高难胜率最高的四位主力，通过军团前排强攻驱散、贝格至友清波吸血、狙击手远程控场与巨魔战将单体物理融化，在首领血量与攻击双递增的压力下保持极高容错率。",
+    "synergyNotes": [
+      "军团的强攻可随时驱散巨魔战将身上的致命减速或缴械，保障主核输出不断档。",
+      "军团与贝格至友均为初始免费，仅狙击手与巨魔战将各需 100 齿轮解锁（无需第二幕第二章前置），成型曲线平滑。",
+      "进入高层疯魔后全队应优先凑齐「秘术师铠甲」「怨灵之契」等团队减伤光环。"
+    ],
+    "bossTips": "高层疯魔首领同样享受递增血攻加成，切忌全员抱团吃地板技；军团与巨魔错开正面角度，狙击手与贝格至友保持最大施法距离稳定输出与续命。",
+    "swapTip": {
+      "fromHeroId": "legion_commander",
+      "toHeroId": "mars",
+      "note": "高阶冲层若更需要地形隔断双倍精英，可将主坦切换为玛尔斯。"
+    }
+  }
+]

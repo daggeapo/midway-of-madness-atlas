@@ -1,0 +1,8 @@
+{
+  "_readme": "手动覆盖配置文件：运行 npm run sync-data 时会自动按 id 深度合并此处的自定义修改（如自定义英雄强度评级、新增实战阵容或补充备注），确保每次同步官方客户端补丁都不会覆盖你的手动调整。",
+  "difficulties": {},
+  "heroes": {},
+  "antiques": {},
+  "souvenirs": {},
+  "comps": []
+}
