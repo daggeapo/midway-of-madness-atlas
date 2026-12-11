@@ -102,11 +102,13 @@ const VALVE_TO_CODEX_ANTIQUE_ID = Object.fromEntries(
   Object.entries(CODEX_TO_VALVE_ANTIQUE_ID).map(([k, v]) => [v, k])
 );
 
-/** 补齐客户端少量英文键名在社区解包中未自动译出的中文属性名 */
+/** 补齐客户端少量英文键名在社区解包中未自动译出或最新热更新增的中文属性名 */
 const AUGMENT_LABEL_ZH_FALLBACK = {
   movespeed_bonus_burst: '爆发移动速度加成',
   illusion_damage_out_pct: '幻象造成伤害',
   tether_mana_amp: '羁绊魔法共享',
+  hammer_count: '上界重锤数量',
+  cleave_attacks: '分裂攻击次数',
   min_target_distance: '锯齿轮旋最小投掷距离',
   max_target_distance: '锯齿轮旋最大投掷距离',
   max_throw_duration: '锯齿轮旋飞行时长（秒）',
@@ -120,6 +122,55 @@ const AUGMENT_LABEL_ZH_FALLBACK = {
   heal_amount: '治疗量',
   lifesteal_pct: '吸血比例',
 };
+
+/** 常见 Dota 2 KV 参数词根映射，用于在 Valve 热更新增未知词条时生成可读中文标签而非阻断自动更新 */
+const KV_TOKEN_ZH = {
+  hammer: '重锤',
+  cleave: '分裂',
+  count: '数量',
+  attacks: '攻击次数',
+  attack: '攻击',
+  damage: '伤害',
+  duration: '持续时间',
+  radius: '范围',
+  distance: '距离',
+  range: '施法距离',
+  width: '宽度',
+  cooldown: '冷却',
+  mana: '魔法',
+  health: '生命',
+  heal: '治疗',
+  shield: '护盾',
+  armor: '护甲',
+  speed: '速度',
+  movespeed: '移速',
+  attackspeed: '攻速',
+  chance: '几率',
+  crit: '暴击',
+  slow: '减速',
+  stun: '眩晕',
+  stacks: '层数',
+  charges: '充能',
+  bonus: '加成',
+  max: '最大',
+  min: '最小',
+  pct: '百分比',
+  lifesteal: '吸血',
+};
+
+function fallbackZhLabelForKey(rawKey, valveRelicId, engTokens) {
+  const parts = rawKey
+    .toLowerCase()
+    .split('_')
+    .filter(Boolean);
+  const mapped = parts.map((p) => KV_TOKEN_ZH[p]).filter(Boolean);
+  if (mapped.length >= 2 && mapped.length === parts.length) {
+    return mapped.join('');
+  }
+  const tip = engTokens?.[`dota_tooltip_ability_${valveRelicId}_${rawKey.toLowerCase()}`];
+  const cleanTip = tip ? stripHtmlToText(tip).replace(/^%|:$/g, '').trim() : '';
+  return cleanTip ? `新增参数（${cleanTip}）` : `新增参数（${rawKey}）`;
+}
 
 /** 属于百分比类型的参数键后缀/关键词 */
 const PCT_KEY_PATTERN = /(pct|percent|amp|chance|lifesteal|crit|cleave|reduction|resist|movespeed_bonus_burst)/i;
@@ -1192,7 +1243,7 @@ async function main() {
           .split(/\s+/)
           .filter(Boolean);
 
-        // 优先取中文标签；若为英文键名则用核实词典补齐
+        // 优先取中文标签；若为英文键名则先查核实词典，再兜底生成可读中文标签以兼容未来客户端热更
         const rawKeyName = fieldKey.includes(':')
           ? fieldKey.split(':').pop()
           : fieldKey;
@@ -1201,8 +1252,7 @@ async function main() {
           label =
             AUGMENT_LABEL_ZH_FALLBACK[fieldKey] ||
             AUGMENT_LABEL_ZH_FALLBACK[rawKeyName] ||
-            label ||
-            rawKeyName;
+            fallbackZhLabelForKey(rawKeyName, valveId, engTokens);
         }
 
         const rawTiers =
