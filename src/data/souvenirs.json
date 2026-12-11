@@ -395,7 +395,7 @@
   {
     "id": "fertile_wraps",
     "valveId": "item_dark_carnival_relic_fertile_wraps",
-    "name": "丰饶裹布",
+    "name": "丰饶外衣",
     "enName": "Fertile Wraps",
     "image": "./assets/souvenirs/item_dark_carnival_relic_fertile_wraps.webp",
     "cdnImage": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/file://{images}/spellicons/bex_eldritch_grasp.png.png",
@@ -414,10 +414,10 @@
     "isActivatable": false,
     "excludeFromDoorPrize": false,
     "restriction": null,
-    "description": "在邪异之握作用下死亡的敌人有50%几率生成一个寰宇魔物。需要已学会寰宇魔物。",
+    "description": "在邪异之握效果下阵亡的敌人有50%几率产生寰宇魔物。需要学习寰宇魔物。",
     "stats": [
       {
-        "label": "寰宇魔物生成几率",
+        "label": "寰宇魔物产生几率",
         "value": "50%"
       }
     ],
@@ -425,12 +425,12 @@
     "augments": [
       {
         "id": "item_dark_carnival_affix_relic_fertile_wraps_spawn_chance",
-        "name": "寰宇魔物生成几率强化",
+        "name": "寰宇魔物产生几率强化",
         "enName": "Fertile Wraps",
         "rows": [
           {
             "key": "spawn_chance",
-            "label": "寰宇魔物生成几率",
+            "label": "寰宇魔物产生几率",
             "tiers": [
               "0",
               "0",
@@ -1528,7 +1528,7 @@
     "isActivatable": false,
     "excludeFromDoorPrize": false,
     "restriction": null,
-    "description": "风行现在是全图光环，影响所有友方英雄。\n\n只要风行者或拥有风行效果的友军闪避了攻击，她就会向攻击者回敬一支箭，造成70%攻击伤害并施加攻击特效。",
+    "description": "风行现在是全地图光环，影响所有友方英雄。\n\n只要风行者或拥有风行效果的友军闪避了攻击，她就会向攻击者回敬一支箭，造成70%攻击伤害并施加攻击特效。",
     "stats": [
       {
         "label": "攻击伤害",
@@ -5618,7 +5618,7 @@
     "isActivatable": false,
     "excludeFromDoorPrize": false,
     "restriction": null,
-    "description": "到达目标后，只要裂魂人有足够的魔法，暗影冲刺会自动对至少2000距离外的一个随机有效敌人再次施放（没有这么远的敌人时，改为最远的有效敌人）。每次重新施放都会消耗暗影冲刺的魔法，最多可额外冲刺2次。每次额外冲刺会使裂魂人的移动速度提升25，直到连锁结束。",
+    "description": "到达目标后，只要裂魂人有足够的魔法，暗影冲刺会自动对至少2000距离外的一个随机有效敌人再次施放（如果该距离之外没有敌人，则对最远的有效敌人施放）。每次重新施放都会消耗暗影冲刺的魔法，最多可额外冲刺2次。每次额外冲刺会使裂魂人的移动速度提升25，直到连锁结束。",
     "stats": [
       {
         "label": "每次冲刺额外移速",
@@ -5855,7 +5855,7 @@
     "augments": [
       {
         "id": "item_dark_carnival_affix_relic_colosseum_ring_count",
-        "name": "盾墙数量 / 竞技场额外持续时间强化",
+        "name": "盾墙数量 / 额外竞技场持续时间强化",
         "enName": "Colosseum",
         "rows": [
           {
@@ -5871,7 +5871,7 @@
           },
           {
             "key": "bonus_duration",
-            "label": "竞技场额外持续时间",
+            "label": "额外竞技场持续时间",
             "tiers": [
               "0",
               "0",
@@ -5921,7 +5921,7 @@
     "isActivatable": false,
     "excludeFromDoorPrize": false,
     "restriction": null,
-    "description": "护身甲盾生效期间，4名无敌的士兵会与玛尔斯组成阵型一同移动。每次激活护身甲盾时，阵型会在一字排开、将其围住以及位于其身后的V字形之间循环；护身甲盾生效期间施放战神迅矛或神之谴戒也会切换阵型。每名士兵每秒攻击一次面前的所有敌人，造成玛尔斯的攻击力 + 75点伤害，将其击退325距离，并使其减速30%，持续1秒。每轮攻击中同一个敌人只会被一名士兵击中。士兵的攻击不会暴击、分裂、吸血，也不会触发攻击特效。",
+    "description": "护身甲盾生效期间，4名无敌的士兵会与玛尔斯组成阵型一同移动。每次激活护身甲盾时，阵型会在两侧一字排开、将其围住的方形以及位于其身后的V字形之间循环。护身甲盾生效期间玛尔斯施放战神迅矛或神之谴戒时，阵型同样会循环切换。每名士兵每秒会对其面前的所有敌人发动一次攻击，造成玛尔斯的攻击力 + 75点伤害，将其击退325距离，并使其减速30%，持续1秒。每次攻击中，每个敌人只会被一名士兵命中。士兵的攻击无法暴击、分裂、吸血或触发击中效果。",
     "stats": [
       {
         "label": "士兵数量",
@@ -6009,7 +6009,7 @@
     "isActivatable": false,
     "excludeFromDoorPrize": false,
     "restriction": null,
-    "description": "战神迅矛到达行进的终点时会爆炸，造成150%的战神迅矛伤害，并击退600范围内的敌人。敌人会被击退200距离。刺中的敌人会被随机抛向任意方向。战神迅矛刺中的队长达到上限后，再被击中的队长会各自单独爆炸。每支战神迅矛只会让同一个敌人吃到一次爆炸。",
+    "description": "战神迅矛到达行进的终点时会爆炸，造成150%战神迅矛伤害，并击退600范围内的敌人。敌人会被击退200距离。刺中的敌人会被随机抛向任意方向。战神迅矛刺中最大数量的队长后，之后击中的队长会各自单独爆炸。每个敌人每次战神迅矛只会被一次爆炸击中。",
     "stats": [
       {
         "label": "爆炸范围",
@@ -6754,7 +6754,7 @@
   {
     "id": "pulsar_explosion",
     "valveId": "item_dark_carnival_relic_pulsar_explosion",
-    "name": "脉冲星爆发",
+    "name": "脉冲星爆炸",
     "enName": "Pulsar Explosion",
     "image": "./assets/souvenirs/item_dark_carnival_relic_pulsar_explosion.webp",
     "cdnImage": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/file://{images}/spellicons/dawnbreaker_solar_guardian.png.png",
@@ -6773,14 +6773,14 @@
     "isActivatable": false,
     "excludeFromDoorPrize": false,
     "restriction": null,
-    "description": "天光现世在1级就能学习，最高等级+1。\n\n破晓辰星用天光现世落地时，会向四面八方掷出8把上界重锤。每把重锤在地面停留1秒后飞回破晓辰星，沿途留下燃烧的轨迹。落地还会让辰星破晓叠满层数，并保持8秒。",
+    "description": "天光现世可在1级时学习，且最高等级+1。\n\n破晓辰星使用天光现世降落时，会向所有方向发射8把上界重锤。每把重锤会在地面停留1秒，然后返回至破晓辰星，并留下炽烈之径。降落时还会将辰星破晓的叠加层数补充到最高，并保持8秒。",
     "stats": [
       {
         "label": "重锤数量",
         "value": "8"
       },
       {
-        "label": "重锤落地停留时间",
+        "label": "重锤停留时间",
         "value": "1"
       },
       {
@@ -6792,9 +6792,20 @@
     "augments": [
       {
         "id": "item_dark_carnival_affix_relic_pulsar_explosion_break_of_dawn_duration",
-        "name": "辰星破晓保持时间强化",
+        "name": "上界重锤数量 / 辰星破晓保持时间强化",
         "enName": "Pulsar Explosion",
         "rows": [
+          {
+            "key": "hammer_count",
+            "label": "上界重锤数量",
+            "tiers": [
+              "0",
+              "0",
+              "2",
+              "4"
+            ],
+            "minActiveTier": "Rare"
+          },
           {
             "key": "break_of_dawn_duration",
             "label": "辰星破晓保持时间",
@@ -6817,7 +6828,8 @@
     ],
     "tags": [
       "英雄专属",
-      "破晓辰星"
+      "破晓辰星",
+      "范围清怪"
     ],
     "searchAliases": [
       "Pulsar Explosion",
@@ -6847,18 +6859,18 @@
     "isActivatable": false,
     "excludeFromDoorPrize": false,
     "restriction": null,
-    "description": "天光现世在1级就能学习。\n\n上界重锤会在地面停留10秒，或直到破晓辰星用会合将其召回。停在地面时，它会散发天光现世光环，范围为天光现世的50%，每次脉冲造成天光现世40%的伤害和治疗。",
+    "description": "天光现世可在1级时学习。\n\n上界重锤会在地面上停留10秒，或直到破晓辰星使用会合将其召回。停留期间，它会散发天光现世光环，范围为50%天光现世范围，脉冲效果为40%天光现世的伤害和治疗量。",
     "stats": [
       {
-        "label": "天光现世效果",
+        "label": "天光现世威力",
         "value": "40%"
       },
       {
-        "label": "天光现世范围",
+        "label": "天光现世作用范围",
         "value": "50%"
       },
       {
-        "label": "战锤停留时间",
+        "label": "重锤持续时间",
         "value": "10"
       }
     ],
@@ -6866,12 +6878,12 @@
     "augments": [
       {
         "id": "item_dark_carnival_affix_relic_gleaming_hammer_solar_guardian_pct",
-        "name": "天光现世效果强化",
+        "name": "天光现世威力强化",
         "enName": "Gleaming Hammer",
         "rows": [
           {
             "key": "solar_guardian_pct",
-            "label": "天光现世效果",
+            "label": "天光现世威力",
             "tiers": [
               "0",
               "0",
@@ -6995,7 +7007,7 @@
   {
     "id": "sunward_armor",
     "valveId": "item_dark_carnival_relic_sunward_armor",
-    "name": "向阳战甲",
+    "name": "向阳铠甲",
     "enName": "Sunward Armor",
     "image": "./assets/souvenirs/item_dark_carnival_relic_sunward_armor.webp",
     "cdnImage": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/file://{images}/spellicons/dawnbreaker_fire_wreath.png.png",
@@ -7014,7 +7026,7 @@
     "isActivatable": false,
     "excludeFromDoorPrize": false,
     "restriction": null,
-    "description": "受到攻击，或受到超过100点技能伤害时，破晓辰星有17%几率用星破天惊的挥击反击。熠熠生辉的强化攻击变为星破天惊的撞击。",
+    "description": "被攻击，或受到超过100点技能伤害，破晓辰星都会有17%几率以星破天惊的挥击进行反击。熠熠生辉的强力攻击变成星破天惊的撞击。",
     "stats": [
       {
         "label": "反击几率",
@@ -7080,18 +7092,18 @@
     "isActivatable": false,
     "excludeFromDoorPrize": false,
     "restriction": null,
-    "description": "超震声波会向所有方向发出。敌人不再被缴械，而是陷入迷惑，持续时间为缴械时间的150%。被迷惑的敌人变为远程攻击，获得100攻击速度和25%额外伤害，并攻击离自己最近的友军；附近没有友军时攻击自己。",
+    "description": "超震声波会向所有方向发射。敌人不会被缴械,而是陷入混乱，混乱的持续时间为150%缴械持续时间。混乱的敌人会变为远程，获得100攻击速度和25%额外伤害，并攻击离自己最近的友军，若没有友军则攻击自己。",
     "stats": [
       {
-        "label": "迷惑持续时间",
+        "label": "混乱持续时间",
         "value": "150%"
       },
       {
-        "label": "迷惑额外伤害",
+        "label": "混乱额外伤害",
         "value": "25%"
       },
       {
-        "label": "迷惑攻击速度",
+        "label": "混乱攻击速度",
         "value": "100"
       }
     ],
@@ -7099,12 +7111,12 @@
     "augments": [
       {
         "id": "item_dark_carnival_affix_relic_resounding_gong_duration_attack_speed_damage",
-        "name": "迷惑持续时间 / 迷惑攻击速度强化",
+        "name": "混乱持续时间 / 混乱攻击速度强化",
         "enName": "Buluphont's Aureal Halo",
         "rows": [
           {
             "key": "confusion_duration_pct",
-            "label": "迷惑持续时间",
+            "label": "混乱持续时间",
             "tiers": [
               "0",
               "0",
@@ -7115,7 +7127,7 @@
           },
           {
             "key": "confusion_attack_speed",
-            "label": "迷惑攻击速度",
+            "label": "混乱攻击速度",
             "tiers": [
               "0",
               "0",
@@ -7126,7 +7138,7 @@
           },
           {
             "key": "confusion_damage_pct",
-            "label": "迷惑额外伤害",
+            "label": "混乱额外伤害",
             "tiers": [
               "0",
               "0",
@@ -7179,7 +7191,7 @@
     "isActivatable": false,
     "excludeFromDoorPrize": false,
     "restriction": null,
-    "description": "灵动迅捷的持续时间延长3秒，并且攻击会变成火球。火球击中目标后会继续飞行700距离，对途经的每个敌人造成100%原攻击伤害，并使其灼烧3秒，每秒受到阳炎冲击20%的伤害。",
+    "description": "灵动迅捷的持续时间延长3秒，并使攻击变为火球。火球击中目标后会继续飞行700距离，对每个敌人造成100%原攻击伤害，并且烧灼他们，每秒伤害为20%阳炎冲击伤害，持续3秒。",
     "stats": [
       {
         "label": "火球距离",
@@ -7275,7 +7287,7 @@
     "isActivatable": false,
     "excludeFromDoorPrize": false,
     "restriction": null,
-    "description": "急速冷却会让冰锥从目标身上飞出，对穿过的敌人造成100%冻结伤害，并施加寒冰之墙50%的伤害和减速。如果目标阵亡，急速冷却会弹跳到500范围内最近的敌人身上。",
+    "description": "急速冷却会使冰锥从目标身上飞出，对穿过的敌人造成100%冻结伤害并施加寒冰之墙的50%伤害和减速效果。如果目标死亡，急速冷却会弹跳至500范围内最近的敌人。",
     "stats": [
       {
         "label": "每根冰锥冻结伤害",
@@ -7445,14 +7457,14 @@
     "isActivatable": false,
     "excludeFromDoorPrize": false,
     "restriction": null,
-    "description": "阳炎冲击获得2次充能、200额外作用范围，并在0.5秒后落下。施放阳炎冲击时，会在祈求者的位置同时触发一次阳炎冲击。落地时，每个阳炎冲击范围内的所有单位都会被传送到另一个阳炎冲击的位置。所有被击中的敌人受到混沌陨石75%的伤害，并灼烧3秒。",
+    "description": "阳炎冲击获得2点能量点数，200作用范围，并且在0.5秒后落下。施放阳炎冲击还会在祈求者所在位置触发一次。落下后，阳炎冲击内所有单位都会传送到另一个阳炎冲击所在位置。所有被击中的敌人都会受到75%混沌陨石伤害和烧灼效果，持续3秒。",
     "stats": [
       {
-        "label": "陨石灼烧伤害",
+        "label": "陨石烧灼伤害",
         "value": "100%"
       },
       {
-        "label": "阳炎冲击作用范围",
+        "label": "阳炎冲击范围",
         "value": "200"
       }
     ],
@@ -7460,12 +7472,12 @@
     "augments": [
       {
         "id": "item_dark_carnival_affix_relic_solar_mirror_chill_damage_duration",
-        "name": "阳炎冲击作用范围 / 陨石灼烧伤害强化",
+        "name": "阳炎冲击范围 / 陨石烧灼伤害强化",
         "enName": "Sol Apex Mirror",
         "rows": [
           {
             "key": "sun_strike_bonus_radius",
-            "label": "阳炎冲击作用范围",
+            "label": "阳炎冲击范围",
             "tiers": [
               "0",
               "0",
@@ -7476,7 +7488,7 @@
           },
           {
             "key": "meteor_burn_pct",
-            "label": "陨石灼烧伤害",
+            "label": "陨石烧灼伤害",
             "tiers": [
               "0",
               "0",
@@ -8291,7 +8303,7 @@
     "isActivatable": false,
     "excludeFromDoorPrize": false,
     "restriction": null,
-    "description": "虚妄之诺在1级就能学习。\n\n虚妄之诺在一名英雄身上结束后，或者每当友方英雄阵亡再复活，他们都会获得15%移动速度和20%伤害增强，持续到关卡结束，可以叠加。神谕者获得1.5倍加成效果。",
+    "description": "虚妄之诺可在1级时学习。\n\n虚妄之诺在一名英雄身上结束后，或者每当友方英雄阵亡再复活，他们都会获得15%移动速度和20%伤害增强，持续到关卡结束，可以叠加。神谕者获得1.5倍加成效果。",
     "stats": [
       {
         "label": "每层叠加移动速度",
@@ -8763,7 +8775,7 @@
     "isActivatable": false,
     "excludeFromDoorPrize": false,
     "restriction": null,
-    "description": "闪光幽魂变为被动技能。每攻击3次就会向离你的目标最近的敌人发射一个闪光幽魂，造成100%伤害。",
+    "description": "闪光幽魂变为被动技能。每攻击3次就会向距离你的目标最近的敌人发射一个造成100%伤害的闪光幽魂。",
     "stats": [
       {
         "label": "所需攻击次数",
@@ -8994,18 +9006,18 @@
     "isActivatable": false,
     "excludeFromDoorPrize": false,
     "restriction": null,
-    "description": "磁场拥有2点能量点数。磁场的攻击速度加成可以与自身叠加，并且每个磁场还会提供可叠加的+40攻击力和+40攻击距离。\n\n近战单位只获得25%的攻击距离加成。",
+    "description": "磁场拥有2点能量点数。磁场的攻击速度加成与自身叠加，而每个磁场还会提供可叠加的+40 攻击力和+40 攻击距离。\n\n近战单位获得25%攻击距离加成。",
     "stats": [
       {
         "label": "攻击次数",
         "value": "2"
       },
       {
-        "label": "额外攻击力",
+        "label": "额外攻击伤害",
         "value": "40"
       },
       {
-        "label": "额外攻击距离",
+        "label": "攻击距离加成",
         "value": "40"
       }
     ],
@@ -9013,12 +9025,12 @@
     "augments": [
       {
         "id": "item_dark_carnival_affix_relic_double_bubble_bonus_charges",
-        "name": "额外攻击力 / 额外攻击距离强化",
+        "name": "额外攻击伤害 / 攻击距离加成强化",
         "enName": "Double Bubble",
         "rows": [
           {
             "key": "bonus_damage",
-            "label": "额外攻击力",
+            "label": "额外攻击伤害",
             "tiers": [
               "0",
               "10",
@@ -9029,7 +9041,7 @@
           },
           {
             "key": "bonus_attack_range",
-            "label": "额外攻击距离",
+            "label": "攻击距离加成",
             "tiers": [
               "0",
               "10",
@@ -9494,6 +9506,17 @@
               "0",
               "100%",
               "150%"
+            ],
+            "minActiveTier": "Rare"
+          },
+          {
+            "key": "cleave_attacks",
+            "label": "分裂攻击次数",
+            "tiers": [
+              "0",
+              "0",
+              "1%",
+              "2%"
             ],
             "minActiveTier": "Rare"
           }
@@ -10556,7 +10579,6 @@
     "ownershipType": "shared",
     "eligibleHeroIds": [
       "axe",
-      "bex_and_bogg",
       "dark_seer",
       "dawnbreaker",
       "kez",
@@ -10577,7 +10599,6 @@
       "ursa"
     ],
     "flexPoolHeroIds": [
-      "bex_and_bogg",
       "dark_seer",
       "kez",
       "void_spirit"
@@ -10607,7 +10628,7 @@
         "value": "8"
       }
     ],
-    "unlockCondition": "初始可刷出；列入 11 名英雄的纪念品池/弹性纪念品池，通过门奖、炸毛怪或商店限时特惠获取（难 3 宫廷小丑起可附带邪异修正）。",
+    "unlockCondition": "初始可刷出；列入 10 名英雄的纪念品池/弹性纪念品池，通过门奖、炸毛怪或商店限时特惠获取（难 3 宫廷小丑起可附带邪异修正）。",
     "augments": [
       {
         "id": "item_dark_carnival_affix_relic_dark_rift_scythe_growth",
@@ -10803,6 +10824,7 @@
     "eligibleHeroIds": [
       "arc_warden",
       "axe",
+      "bex_and_bogg",
       "dawnbreaker",
       "dazzle",
       "gyrocopter",
@@ -10845,6 +10867,7 @@
       "void_spirit"
     ],
     "flexPoolHeroIds": [
+      "bex_and_bogg",
       "dazzle",
       "largo",
       "lina",
@@ -10875,7 +10898,7 @@
         "value": "4"
       }
     ],
-    "unlockCondition": "初始可刷出；列入 24 名英雄的纪念品池/弹性纪念品池，通过门奖、炸毛怪或商店限时特惠获取（难 3 宫廷小丑起可附带邪异修正）。",
+    "unlockCondition": "初始可刷出；列入 25 名英雄的纪念品池/弹性纪念品池，通过门奖、炸毛怪或商店限时特惠获取（难 3 宫廷小丑起可附带邪异修正）。",
     "augments": [
       {
         "id": "item_dark_carnival_affix_relic_old_pebble_defense",
@@ -11359,7 +11382,6 @@
     "ownershipType": "shared",
     "eligibleHeroIds": [
       "axe",
-      "bex_and_bogg",
       "dark_seer",
       "dawnbreaker",
       "hoodwink",
@@ -11377,7 +11399,6 @@
     ],
     "mainPoolHeroIds": [
       "axe",
-      "bex_and_bogg",
       "dark_seer",
       "dawnbreaker",
       "hoodwink",
@@ -11416,7 +11437,7 @@
         "value": "300"
       }
     ],
-    "unlockCondition": "初始可刷出；列入 16 名英雄的纪念品池/弹性纪念品池，通过门奖、炸毛怪或商店限时特惠获取（难 3 宫廷小丑起可附带邪异修正）。",
+    "unlockCondition": "初始可刷出；列入 15 名英雄的纪念品池/弹性纪念品池，通过门奖、炸毛怪或商店限时特惠获取（难 3 宫廷小丑起可附带邪异修正）。",
     "augments": [
       {
         "id": "item_dark_carnival_affix_relic_trample_hooves_damage",
@@ -11500,7 +11521,6 @@
     "ownershipType": "shared",
     "eligibleHeroIds": [
       "axe",
-      "bex_and_bogg",
       "dark_seer",
       "dawnbreaker",
       "kez",
@@ -11517,7 +11537,6 @@
     ],
     "flexPoolHeroIds": [
       "axe",
-      "bex_and_bogg",
       "dark_seer",
       "dawnbreaker",
       "legion_commander",
@@ -11534,7 +11553,7 @@
     "isActivatable": false,
     "excludeFromDoorPrize": false,
     "restriction": "近战限定",
-    "description": "下一次攻击造成35 + 150%力量值的额外伤害，并在长度为775，宽度为550的区域内造成150%分裂伤害。\n冷却时间：13秒",
+    "description": "下一次攻击造成35 + 150%自身力量值的额外伤害，并在长度为775，宽度为550的区域内造成150%分裂伤害。\n冷却时间：13秒",
     "stats": [
       {
         "label": "分裂宽度",
@@ -11557,7 +11576,7 @@
         "value": "150%"
       }
     ],
-    "unlockCondition": "初始可刷出；列入 12 名英雄的纪念品池/弹性纪念品池，通过门奖、炸毛怪或商店限时特惠获取（难 3 宫廷小丑起可附带邪异修正）。",
+    "unlockCondition": "初始可刷出；列入 11 名英雄的纪念品池/弹性纪念品池，通过门奖、炸毛怪或商店限时特惠获取（难 3 宫廷小丑起可附带邪异修正）。",
     "augments": [
       {
         "id": "item_dark_carnival_affix_relic_admirals_cutlass_damage_cleave",
@@ -12371,7 +12390,7 @@
     "isActivatable": false,
     "excludeFromDoorPrize": false,
     "restriction": null,
-    "description": "你周围300范围内的敌人每秒受到等同于你50%主属性的魔法伤害。\n\n传送或被友方法术或物品移动后会留下自身的残焰，持续60秒。右键点击残焰可以向其冲去，并在450范围内爆炸。冲刺经过和被爆炸波及的所有敌人受到等同于你500%主属性的魔法伤害。",
+    "description": "自身300范围内的敌人每秒受到50%主属性的魔法伤害。\n\n传送或者被友方技能或物品移动后，会留下一个自身的残焰，持续60秒。右键点击残焰会向其冲去，在450范围内发生爆炸。经过和爆炸波及的所有单位都会受到500%自身主属性的魔法伤害。",
     "stats": [
       {
         "label": "残阴持续时间",
@@ -12390,7 +12409,7 @@
         "value": "500%"
       },
       {
-        "label": "灼烧范围",
+        "label": "献祭范围",
         "value": "300"
       },
       {
@@ -13248,6 +13267,7 @@
       "void_spirit"
     ],
     "mainPoolHeroIds": [
+      "bex_and_bogg",
       "crystal_maiden",
       "dazzle",
       "hoodwink",
@@ -13271,7 +13291,6 @@
     ],
     "flexPoolHeroIds": [
       "arc_warden",
-      "bex_and_bogg",
       "dark_seer",
       "legion_commander",
       "marci",
@@ -13385,7 +13404,8 @@
     "mainPoolHeroIds": [
       "crystal_maiden",
       "invoker",
-      "oracle"
+      "oracle",
+      "snapfire"
     ],
     "flexPoolHeroIds": [
       "gyrocopter",
@@ -13394,7 +13414,6 @@
       "largo",
       "lina",
       "muerta",
-      "snapfire",
       "techies",
       "timbersaw",
       "windranger"
@@ -14131,7 +14150,7 @@
     "isActivatable": false,
     "excludeFromDoorPrize": false,
     "restriction": null,
-    "description": "350范围内的敌人减速10%，失去40攻击速度，受到的物理伤害增加10%。\n\n你的攻击有20%几率打出海象神拳，造成250%致命一击；有5%几率打出海象飞踢，造成150%致命一击。",
+    "description": "350范围内的敌人被减速10%，失去40攻击速度并且承受的物理伤害增加10%。\n\n你的攻击有20%几率触发海象神拳，造成250%致命一击，还有5%几率触发海象飞踢，造成150%致命一击。",
     "stats": [
       {
         "label": "范围",
@@ -14154,7 +14173,7 @@
         "value": "20%"
       },
       {
-        "label": "海象神拳致命一击",
+        "label": "海象神拳暴击伤害",
         "value": "250%"
       },
       {
@@ -14162,7 +14181,7 @@
         "value": "5%"
       },
       {
-        "label": "海象飞踢致命一击",
+        "label": "海象飞踢暴击伤害",
         "value": "150%"
       }
     ],
@@ -14170,7 +14189,7 @@
     "augments": [
       {
         "id": "item_dark_carnival_affix_relic_tag_team_slow",
-        "name": "移动速度减缓 / 海象飞踢致命一击强化",
+        "name": "移动速度减缓 / 海象飞踢暴击伤害强化",
         "enName": "Snowball from Cobalt",
         "rows": [
           {
@@ -14186,7 +14205,7 @@
           },
           {
             "key": "kick_crit_pct",
-            "label": "海象飞踢致命一击",
+            "label": "海象飞踢暴击伤害",
             "tiers": [
               "0",
               "0",
@@ -14609,6 +14628,7 @@
       "kez",
       "kunkka",
       "largo",
+      "snapfire",
       "sniper",
       "timbersaw",
       "troll_warlord",
@@ -14624,6 +14644,7 @@
       "kez",
       "kunkka",
       "largo",
+      "snapfire",
       "sniper",
       "timbersaw",
       "troll_warlord",
@@ -14658,7 +14679,7 @@
         "value": "25"
       }
     ],
-    "unlockCondition": "初始可刷出；列入 12 名英雄的弹性纪念品池，通过门奖、炸毛怪或商店限时特惠获取（难 3 宫廷小丑起可附带邪异修正）。",
+    "unlockCondition": "初始可刷出；列入 13 名英雄的弹性纪念品池，通过门奖、炸毛怪或商店限时特惠获取（难 3 宫廷小丑起可附带邪异修正）。",
     "augments": [
       {
         "id": "item_dark_carnival_affix_relic_bone_guard_warriors",
@@ -14981,6 +15002,7 @@
     "ownershipType": "shared",
     "eligibleHeroIds": [
       "arc_warden",
+      "bex_and_bogg",
       "crystal_maiden",
       "dazzle",
       "invoker",
@@ -14997,6 +15019,7 @@
       "windranger"
     ],
     "flexPoolHeroIds": [
+      "bex_and_bogg",
       "crystal_maiden",
       "dazzle",
       "keeper_of_the_light",
@@ -15020,7 +15043,7 @@
         "value": "15%"
       }
     ],
-    "unlockCondition": "初始可刷出；列入 9 名英雄的纪念品池/弹性纪念品池，通过门奖、炸毛怪或商店限时特惠获取（难 3 宫廷小丑起可附带邪异修正）。",
+    "unlockCondition": "初始可刷出；列入 10 名英雄的纪念品池/弹性纪念品池，通过门奖、炸毛怪或商店限时特惠获取（难 3 宫廷小丑起可附带邪异修正）。",
     "augments": [
       {
         "id": "item_dark_carnival_affix_relic_fatal_bonds_share",
@@ -15262,7 +15285,6 @@
       "dazzle",
       "mars",
       "oracle",
-      "snapfire",
       "techies",
       "venomancer"
     ],
@@ -15270,7 +15292,6 @@
       "crystal_maiden",
       "dazzle",
       "oracle",
-      "snapfire",
       "techies",
       "venomancer"
     ],
@@ -15304,7 +15325,7 @@
         "value": "40"
       }
     ],
-    "unlockCondition": "初始可刷出；列入 9 名英雄的纪念品池/弹性纪念品池，通过门奖、炸毛怪或商店限时特惠获取（难 3 宫廷小丑起可附带邪异修正）。",
+    "unlockCondition": "初始可刷出；列入 8 名英雄的纪念品池/弹性纪念品池，通过门奖、炸毛怪或商店限时特惠获取（难 3 宫廷小丑起可附带邪异修正）。",
     "augments": [
       {
         "id": "item_dark_carnival_affix_relic_froglings_damage",
@@ -15655,6 +15676,7 @@
     "ownershipType": "shared",
     "eligibleHeroIds": [
       "axe",
+      "bex_and_bogg",
       "dawnbreaker",
       "keeper_of_the_light",
       "kez",
@@ -15669,6 +15691,7 @@
     ],
     "flexPoolHeroIds": [
       "axe",
+      "bex_and_bogg",
       "dawnbreaker",
       "keeper_of_the_light",
       "kez",
@@ -15683,7 +15706,7 @@
     "isActivatable": false,
     "excludeFromDoorPrize": false,
     "restriction": null,
-    "description": "施放技能时，周围会旋转出极其锋利的刃片，对325范围内的敌人造成100 + 10倍护甲值的纯粹伤害并砍伐树木，每砍掉一棵树额外造成16点伤害。\n\n受到攻击时获得一层活性护甲，持续10秒，最多10层。每层提供1点护甲和0.5点生命恢复。",
+    "description": "施放技能会在周围旋转出极为锋利的刃片，对325范围内敌人造成100 + 10*自身护甲值的纯粹伤害，并砍倒树木，每棵砍倒的树木为16点额外伤害。\n\n被攻击会获得10秒的活性护甲叠加效果，最高为10层。每层叠加提供1点护甲和0.5点/秒生命恢复。",
     "stats": [
       {
         "label": "范围",
@@ -15702,11 +15725,11 @@
         "value": "10"
       },
       {
-        "label": "护甲最大层数",
+        "label": "最高护甲叠加层数",
         "value": "10"
       },
       {
-        "label": "每层护甲",
+        "label": "每层叠加护甲",
         "value": "1"
       },
       {
@@ -15714,7 +15737,7 @@
         "value": "0.5"
       }
     ],
-    "unlockCondition": "初始可刷出；列入 9 名英雄的纪念品池/弹性纪念品池，通过门奖、炸毛怪或商店限时特惠获取（难 3 宫廷小丑起可附带邪异修正）。",
+    "unlockCondition": "初始可刷出；列入 10 名英雄的纪念品池/弹性纪念品池，通过门奖、炸毛怪或商店限时特惠获取（难 3 宫廷小丑起可附带邪异修正）。",
     "augments": [
       {
         "id": "item_dark_carnival_affix_relic_whirling_death_damage",
@@ -15753,12 +15776,12 @@
       },
       {
         "id": "item_dark_carnival_affix_relic_whirling_death_attributes",
-        "name": "每层护甲 / 每层生命恢复强化",
+        "name": "每层叠加护甲 / 每层生命恢复强化",
         "enName": "Rizzrak's Saw",
         "rows": [
           {
             "key": "armor_per_stack",
-            "label": "每层护甲",
+            "label": "每层叠加护甲",
             "tiers": [
               "0",
               "0",
@@ -16524,7 +16547,6 @@
     "ownershipType": "universal",
     "eligibleHeroIds": [
       "axe",
-      "bex_and_bogg",
       "crystal_maiden",
       "dark_seer",
       "dawnbreaker",
@@ -16565,7 +16587,6 @@
       "troll_warlord"
     ],
     "flexPoolHeroIds": [
-      "bex_and_bogg",
       "crystal_maiden",
       "dark_seer",
       "dazzle",
@@ -16599,7 +16620,7 @@
         "value": "60%"
       }
     ],
-    "unlockCondition": "初始可刷出；列入 25 名英雄的纪念品池/弹性纪念品池，通过门奖、炸毛怪或商店限时特惠获取（难 3 宫廷小丑起可附带邪异修正）。",
+    "unlockCondition": "初始可刷出；列入 24 名英雄的纪念品池/弹性纪念品池，通过门奖、炸毛怪或商店限时特惠获取（难 3 宫廷小丑起可附带邪异修正）。",
     "augments": [
       {
         "id": "item_dark_carnival_affix_relic_wild_raptors_hawks",
@@ -16834,6 +16855,7 @@
     "eligibleHeroIds": [
       "arc_warden",
       "axe",
+      "bex_and_bogg",
       "dawnbreaker",
       "gyrocopter",
       "keeper_of_the_light",
@@ -16857,6 +16879,7 @@
     ],
     "flexPoolHeroIds": [
       "axe",
+      "bex_and_bogg",
       "dawnbreaker",
       "gyrocopter",
       "keeper_of_the_light",
@@ -16888,7 +16911,7 @@
         "value": "400"
       }
     ],
-    "unlockCondition": "初始可刷出；列入 15 名英雄的纪念品池/弹性纪念品池，通过门奖、炸毛怪或商店限时特惠获取（难 3 宫廷小丑起可附带邪异修正）。",
+    "unlockCondition": "初始可刷出；列入 16 名英雄的纪念品池/弹性纪念品池，通过门奖、炸毛怪或商店限时特惠获取（难 3 宫廷小丑起可附带邪异修正）。",
     "augments": [
       {
         "id": "item_dark_carnival_affix_relic_caustic_finale_damage",

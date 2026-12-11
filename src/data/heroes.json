@@ -2512,7 +2512,7 @@
       "vindicators_axe"
     ],
     "poolCounts": {
-      "items": 19,
+      "items": 20,
       "antiques": 10,
       "souvenirs": 16,
       "bonusSouvenirs": 18
@@ -2779,7 +2779,6 @@
       "engorgers_orb",
       "oyo_malt_draught",
       "stormcrafters_armor",
-      "trample_hooves",
       "chaotic_sacrifice",
       "frostbite_skull",
       "wisp_spirits",
@@ -2787,17 +2786,14 @@
       "veil_of_avernus",
       "proximity_mine",
       "deploy_turrets",
-      "shadow_wave",
       "death_ward",
+      "clasureme_cloak",
+      "shadow_wave",
       "shopkeepers_favor",
       "goblins_greed",
       "strygwyrs_tooth",
-      "admirals_cutlass",
-      "dark_rift_scythe",
-      "wild_raptors",
       "nishai_totem",
       "runic_infusion",
-      "clasureme_cloak",
       "gorgons_gem",
       "overload",
       "healing_ward",
@@ -2805,7 +2801,11 @@
       "unicycle",
       "holy_persuasion",
       "bone_guard",
-      "aggrons_lucky_tibia"
+      "aggrons_lucky_tibia",
+      "caustic_finale",
+      "old_pebble",
+      "whirling_death",
+      "fatal_bonds"
     ],
     "recommendedSouvenirs": [
       "bloated_bilesac",
@@ -5532,7 +5532,7 @@
       "vindicators_axe"
     ],
     "poolCounts": {
-      "items": 14,
+      "items": 15,
       "antiques": 13,
       "souvenirs": 16,
       "bonusSouvenirs": 20
@@ -6306,17 +6306,16 @@
       "autocannon",
       "dragon_shells",
       "wisp_spirits",
-      "froglings",
       "wild_raptors",
       "frostbite_skull",
       "whirling_death",
+      "curiosity",
       "shopkeepers_favor",
       "goblins_greed",
       "strygwyrs_tooth",
       "arcane_bolt",
       "aggrons_lucky_tibia",
       "supernova",
-      "curiosity",
       "gorgons_gem",
       "chaotic_sacrifice",
       "lightning_hands",
@@ -6325,7 +6324,8 @@
       "mark",
       "unicycle",
       "proximity_mine",
-      "deploy_turrets"
+      "deploy_turrets",
+      "bone_guard"
     ],
     "recommendedSouvenirs": [
       "sugarsnaps",
