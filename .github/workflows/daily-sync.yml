@@ -1,0 +1,133 @@
+# 每日北京时间 12:00（UTC 04:00）自动同步 Dota 2 客户端与社区最新数据，如有实质变更则提交并重新部署 GitHub Pages
+name: 每日自动同步数据与部署
+
+on:
+  schedule:
+    # 北京时间（Asia/Shanghai, UTC+8）每天中午 12:00
+    - cron: '0 4 * * *'
+  workflow_dispatch:
+    inputs:
+      force_deploy:
+        description: '即使无游戏数据变动也强制重新构建并部署'
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.diff_check.outputs.changed }}
+      patch_version: ${{ steps.diff_check.outputs.patch_version }}
+    steps:
+      - name: 检出仓库代码
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: 配置 Node.js 环境
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: 安装依赖
+        run: npm ci
+
+      - name: 运行全站数据同步流水线
+        run: npm run sync-data
+
+      - name: 校验全站数据完整性
+        run: npm run validate-data
+
+      - name: TypeScript 类型检查
+        run: npx tsc --noEmit
+
+      - name: 验证生产构建
+        run: npm run build
+
+      - name: 检测是否有实质游戏数据或版本变更
+        id: diff_check
+        run: |
+          # 检查核心数据与图标文件是否有实质差异（忽略仅 meta.json 时间戳变化导致的空提交）
+          CORE_DIFF=$(git status --porcelain -- \
+            src/data/difficulties.json \
+            src/data/heroes.json \
+            src/data/antiques.json \
+            src/data/souvenirs.json \
+            src/data/comps.json \
+            src/data/achievements.json \
+            src/data/teamStats.json \
+            public/assets/)
+
+          # 同时检测 meta.json 中 patchVersion / clientVersion / counts 是否有变化
+          META_MEANINGFUL=$(node -e '
+            const { execSync } = require("child_process");
+            const fs = require("fs");
+            const prev = JSON.parse(execSync("git show HEAD:src/data/meta.json", { encoding: "utf8" }));
+            const next = JSON.parse(fs.readFileSync("src/data/meta.json", "utf8"));
+            const changed =
+              prev.patchVersion !== next.patchVersion ||
+              prev.clientVersion !== next.clientVersion ||
+              JSON.stringify(prev.counts) !== JSON.stringify(next.counts);
+            console.log(changed ? "true" : "false");
+          ')
+
+          PATCH_VER=$(node -e 'const fs = require("fs"); const m = JSON.parse(fs.readFileSync("./src/data/meta.json", "utf8")); console.log(m.patchVersion || "latest");')
+          echo "patch_version=${PATCH_VER}" >> "$GITHUB_OUTPUT"
+
+          if [ -n "$CORE_DIFF" ] || [ "$META_MEANINGFUL" = "true" ]; then
+            echo "检测到实质数据更新，将自动提交并部署。"
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "核心游戏数据与版本无变化，跳过空提交。"
+            git checkout -- src/data/meta.json
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: 提交并推送最新数据至 main 分支
+        if: steps.diff_check.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/ public/assets/
+          git commit -m "chore(data): 每日自动同步迷乱奇境最新数据 (${{ steps.diff_check.outputs.patch_version }})"
+          git pull --rebase origin main
+          git push origin main
+
+      - name: 生成 404 回退页并上传 Pages 构建产物
+        if: steps.diff_check.outputs.changed == 'true' || inputs.force_deploy == true
+        run: |
+          cp dist/index.html dist/404.html
+          touch dist/.nojekyll
+
+      - name: 配置 GitHub Pages
+        if: steps.diff_check.outputs.changed == 'true' || inputs.force_deploy == true
+        uses: actions/configure-pages@v5
+
+      - name: 上传 Pages 构建产物
+        if: steps.diff_check.outputs.changed == 'true' || inputs.force_deploy == true
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./dist
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: sync
+    if: needs.sync.outputs.changed == 'true' || inputs.force_deploy == true
+    steps:
+      - name: 发布更新后的站点至 GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
