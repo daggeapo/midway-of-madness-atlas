@@ -1216,11 +1216,12 @@
       "trident",
       "vermillion_robe",
       "apex",
-      "vindicators_axe"
+      "vindicators_axe",
+      "princes_knife"
     ],
     "poolCounts": {
-      "items": 15,
-      "antiques": 15,
+      "items": 14,
+      "antiques": 16,
       "souvenirs": 16,
       "bonusSouvenirs": 17
     },
@@ -2288,9 +2289,9 @@
       "deploy_turrets",
       "shopkeepers_favor",
       "goblins_greed",
-      "shukuchi",
+      "gummy_vitamin",
       "tag_team",
-      "unicycle",
+      "froglings",
       "arcane_bolt",
       "veil_of_avernus",
       "clasureme_cloak",
@@ -2310,7 +2311,7 @@
       "double_bubble",
       "side_gunner",
       "tether",
-      "gatling_core"
+      "gummy_vitamin"
     ]
   },
   {
@@ -2509,11 +2510,12 @@
       "slippers_of_the_abyss",
       "princes_knife",
       "apex",
-      "vindicators_axe"
+      "vindicators_axe",
+      "watchers_gaze"
     ],
     "poolCounts": {
-      "items": 20,
-      "antiques": 10,
+      "items": 19,
+      "antiques": 11,
       "souvenirs": 16,
       "bonusSouvenirs": 18
     },
@@ -2738,11 +2740,12 @@
       "arcanists_armor",
       "treads_of_ermacor",
       "devils_will",
-      "trident"
+      "trident",
+      "vermillion_robe"
     ],
     "poolCounts": {
-      "items": 16,
-      "antiques": 13,
+      "items": 15,
+      "antiques": 14,
       "souvenirs": 16,
       "bonusSouvenirs": 17
     },
@@ -3810,11 +3813,12 @@
       "watchers_gaze",
       "ballista",
       "apex",
-      "vindicators_axe"
+      "vindicators_axe",
+      "princes_knife"
     ],
     "poolCounts": {
-      "items": 18,
-      "antiques": 11,
+      "items": 17,
+      "antiques": 12,
       "souvenirs": 16,
       "bonusSouvenirs": 19
     },
@@ -5529,13 +5533,14 @@
       "vermillion_robe",
       "apex",
       "arcanists_armor",
-      "vindicators_axe"
+      "vindicators_axe",
+      "watchers_gaze"
     ],
     "poolCounts": {
-      "items": 15,
-      "antiques": 13,
+      "items": 14,
+      "antiques": 14,
       "souvenirs": 16,
-      "bonusSouvenirs": 20
+      "bonusSouvenirs": 19
     },
     "tags": [
       "大锤",
@@ -5579,7 +5584,6 @@
       "goblins_greed",
       "strygwyrs_tooth",
       "admirals_cutlass",
-      "froglings",
       "proximity_mine",
       "deploy_turrets",
       "wisp_spirits",
@@ -6020,11 +6024,12 @@
       "elven_tunic",
       "watchers_gaze",
       "apex",
-      "vindicators_axe"
+      "vindicators_axe",
+      "princes_knife"
     ],
     "poolCounts": {
-      "items": 17,
-      "antiques": 10,
+      "items": 16,
+      "antiques": 11,
       "souvenirs": 16,
       "bonusSouvenirs": 18
     },

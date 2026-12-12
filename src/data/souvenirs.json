@@ -1380,7 +1380,7 @@
     "isActivatable": false,
     "excludeFromDoorPrize": false,
     "restriction": null,
-    "description": "伐木锯链能以友方英雄为目标。伐木机的锁链会连接到友军并将自己拉向他们，沿途对敌人造成伤害，然后该友军获得满层数的活性护甲增益，同时伐木机和友军都获得等同于100%伐木锯链伤害的护盾，持续10秒。",
+    "description": "施放伐木锯链时，伐木机获得等同于100%伐木锯链伤害的护盾，持续10秒。此外，伐木锯链能以友方英雄为目标，该友军也会获得护盾。",
     "stats": [
       {
         "label": "护盾强度",
@@ -1617,10 +1617,10 @@
             "key": "damage_per_marked_kill",
             "label": "每次击杀提升伤害",
             "tiers": [
-              "2",
-              "4",
-              "6",
-              "8"
+              "3",
+              "5",
+              "7",
+              "9"
             ],
             "minActiveTier": "Common"
           }
@@ -1666,7 +1666,7 @@
     "isActivatable": false,
     "excludeFromDoorPrize": false,
     "restriction": null,
-    "description": "束缚击每击中一个目标（包括主目标），风行者都会获得20%伤害增强，持续7秒。非英雄单位和树木提供10%加成效果。",
+    "description": "束缚击每击中一个目标（包括主目标），风行者都会获得20%伤害增强，持续8秒。非英雄单位和树木提供10%加成效果。",
     "stats": [
       {
         "label": "每个英雄伤害增强",
@@ -1678,7 +1678,7 @@
       },
       {
         "label": "效果持续时间",
-        "value": "7"
+        "value": "8"
       }
     ],
     "unlockCondition": "需先解锁英雄「风行者」（第二幕第二章开放，100 齿轮解锁）；局内通过门奖、炸毛怪、商店限时特惠或关底奖励刷出（难 3 宫廷小丑起可附带邪异修正）。",
@@ -3042,7 +3042,7 @@
     "isActivatable": false,
     "excludeFromDoorPrize": false,
     "restriction": null,
-    "description": "开启瞄准后，狙击手发动的每次攻击都会在剩余持续时间内获得一个可叠加的+5050攻击速度。",
+    "description": "开启瞄准后，狙击手发动的每次攻击都会在剩余持续时间内获得一个可叠加的+50攻击速度。",
     "stats": [
       {
         "label": "每次攻击攻击速度",
@@ -4699,8 +4699,8 @@
             "tiers": [
               "0",
               "0",
-              "2",
-              "3"
+              "1",
+              "2"
             ],
             "minActiveTier": "Rare"
           }
@@ -5855,20 +5855,9 @@
     "augments": [
       {
         "id": "item_dark_carnival_affix_relic_colosseum_ring_count",
-        "name": "盾墙数量 / 额外竞技场持续时间强化",
+        "name": "额外竞技场持续时间强化",
         "enName": "Colosseum",
         "rows": [
-          {
-            "key": "ring_count",
-            "label": "盾墙数量",
-            "tiers": [
-              "0",
-              "0",
-              "0",
-              "1"
-            ],
-            "minActiveTier": "Legendary"
-          },
           {
             "key": "bonus_duration",
             "label": "额外竞技场持续时间",
@@ -6773,7 +6762,7 @@
     "isActivatable": false,
     "excludeFromDoorPrize": false,
     "restriction": null,
-    "description": "天光现世可在1级时学习，且最高等级+1。\n\n破晓辰星使用天光现世降落时，会向所有方向发射8把上界重锤。每把重锤会在地面停留1秒，然后返回至破晓辰星，并留下炽烈之径。降落时还会将辰星破晓的叠加层数补充到最高，并保持8秒。",
+    "description": "天光现世可在1级时学习，且最高等级+1。\n\n破晓辰星使用天光现世降落时，会向所有方向发射8把上界重锤。每把重锤会在地面停留1秒，然后返回至破晓辰星，并留下炽烈之径。降落时还会使辰星破晓的最大叠加层数翻倍并补满，保持8秒。",
     "stats": [
       {
         "label": "重锤数量",
@@ -6792,12 +6781,12 @@
     "augments": [
       {
         "id": "item_dark_carnival_affix_relic_pulsar_explosion_break_of_dawn_duration",
-        "name": "上界重锤数量 / 辰星破晓保持时间强化",
+        "name": "重锤数量 / 辰星破晓保持时间强化",
         "enName": "Pulsar Explosion",
         "rows": [
           {
             "key": "hammer_count",
-            "label": "上界重锤数量",
+            "label": "重锤数量",
             "tiers": [
               "0",
               "0",
@@ -6859,7 +6848,7 @@
     "isActivatable": false,
     "excludeFromDoorPrize": false,
     "restriction": null,
-    "description": "天光现世可在1级时学习。\n\n上界重锤会在地面上停留10秒，或直到破晓辰星使用会合将其召回。停留期间，它会散发天光现世光环，范围为50%天光现世范围，脉冲效果为40%天光现世的伤害和治疗量。",
+    "description": "天光现世可在1级时学习。\n\n上界重锤会在地面上停留10秒，或直到破晓辰星使用会合将其召回。停留期间，它会散发天光现世光环，范围为50%天光现世范围，脉冲效果为40%天光现世的伤害和治疗量。重锤停留在地面期间也可以施放星破天惊。",
     "stats": [
       {
         "label": "天光现世威力",
@@ -6935,11 +6924,11 @@
     "isActivatable": false,
     "excludeFromDoorPrize": false,
     "restriction": null,
-    "description": "熠熠生辉可以主动施放，消耗75点魔法，冷却时间15秒。5秒内，破晓辰星获得100攻击速度，并且每次攻击都是强化的熠熠生辉攻击。",
+    "description": "熠熠生辉可以主动施放，消耗25点魔法，冷却时间15秒。5秒内，破晓辰星获得100攻击速度，并且每次攻击都是强化的熠熠生辉攻击。",
     "stats": [
       {
         "label": "魔法消耗",
-        "value": "75"
+        "value": "25"
       },
       {
         "label": "冷却时间",
@@ -8160,7 +8149,7 @@
     "isActivatable": false,
     "excludeFromDoorPrize": false,
     "restriction": null,
-    "description": "命运敕令减免的伤害也会以300%减免数值作为魔法伤害反弹给该友军700范围内所有敌人。涤罪之焰的伤害会以平常伤害减免量进行反弹，而不是全额伤害。",
+    "description": "命运敕令减免的伤害也会以300%减免数值作为魔法伤害反弹给该友军900范围内所有敌人。涤罪之焰的伤害会以平常伤害减免量进行反弹，而不是全额伤害。",
     "stats": [
       {
         "label": "反弹伤害",
@@ -8168,7 +8157,7 @@
       },
       {
         "label": "范围",
-        "value": "700"
+        "value": "900"
       }
     ],
     "unlockCondition": "需先解锁英雄「神谕者」（第二幕第二章开放，100 齿轮解锁）；局内通过门奖、炸毛怪、商店限时特惠或关底奖励刷出（难 3 宫廷小丑起可附带邪异修正）。",
@@ -8184,8 +8173,8 @@
             "tiers": [
               "0",
               "50%",
-              "75%",
-              "100%"
+              "100%",
+              "150%"
             ],
             "minActiveTier": "Uncommon"
           }
@@ -8232,11 +8221,11 @@
     "isActivatable": false,
     "excludeFromDoorPrize": false,
     "restriction": null,
-    "description": "气运之末拥有30%几率致命一击，对所有击中的敌人造成400%伤害。",
+    "description": "气运之末拥有35%几率致命一击，对所有击中的敌人造成400%伤害。",
     "stats": [
       {
         "label": "致命一击概率",
-        "value": "30%"
+        "value": "35%"
       },
       {
         "label": "致命一击伤害",
@@ -8255,9 +8244,9 @@
             "label": "致命一击伤害",
             "tiers": [
               "0",
-              "75%",
-              "125%",
-              "175%"
+              "100%",
+              "150%",
+              "200%"
             ],
             "minActiveTier": "Uncommon"
           }
@@ -8331,8 +8320,8 @@
             "tiers": [
               "0",
               "0",
-              "10%",
-              "15%"
+              "5%",
+              "10%"
             ],
             "minActiveTier": "Rare"
           }
@@ -8379,11 +8368,11 @@
     "isActivatable": false,
     "excludeFromDoorPrize": false,
     "restriction": null,
-    "description": "每当神谕者施放其他技能，还会施放75%威力的涤罪之焰。",
+    "description": "每当神谕者施放其他技能，还会施放90%威力的涤罪之焰。",
     "stats": [
       {
         "label": "涤罪之焰威力",
-        "value": "75%"
+        "value": "90%"
       }
     ],
     "unlockCondition": "需先解锁英雄「神谕者」（第二幕第二章开放，100 齿轮解锁）；局内通过门奖、炸毛怪、商店限时特惠或关底奖励刷出（难 3 宫廷小丑起可附带邪异修正）。",
@@ -8398,9 +8387,9 @@
             "label": "涤罪之焰威力",
             "tiers": [
               "0",
-              "15%",
-              "25%",
-              "35%"
+              "20%",
+              "30%",
+              "40%"
             ],
             "minActiveTier": "Uncommon"
           }
@@ -8845,11 +8834,11 @@
     "isActivatable": false,
     "excludeFromDoorPrize": false,
     "restriction": null,
-    "description": "风暴双雄可在1级时学习，且最高等级+1。\n\n风暴双雄不再有任何惩罚，持续时间延长3秒。",
+    "description": "风暴双雄可在1级时学习，且最高等级+1。\n\n风暴双雄不再有任何惩罚，持续时间延长6秒。",
     "stats": [
       {
         "label": "额外持续时间",
-        "value": "3"
+        "value": "6"
       }
     ],
     "unlockCondition": "需先解锁英雄「天穹守望者」（第二幕第二章开放，100 齿轮解锁）；局内通过门奖、炸毛怪、商店限时特惠或关底奖励刷出（难 3 宫廷小丑起可附带邪异修正）。",
@@ -8923,11 +8912,11 @@
     "isActivatable": false,
     "excludeFromDoorPrize": false,
     "restriction": null,
-    "description": "乱流对击退区域附近的所有敌人造成1.5倍伤害。乱流的击退范围提升75。",
+    "description": "乱流对击退区域附近的所有敌人造成2倍伤害。乱流的击退范围提升75。",
     "stats": [
       {
         "label": "伤害系数",
-        "value": "1.5"
+        "value": "2"
       },
       {
         "label": "额外击退范围",
@@ -8946,22 +8935,22 @@
             "label": "伤害系数",
             "tiers": [
               "0",
-              "0",
-              "0.75",
-              "1"
+              "0.5",
+              "1",
+              "1.5"
             ],
-            "minActiveTier": "Rare"
+            "minActiveTier": "Uncommon"
           },
           {
             "key": "bonus_knockback_radius",
             "label": "额外击退范围",
             "tiers": [
               "0",
-              "0",
-              "50",
-              "75"
+              "40",
+              "80",
+              "120"
             ],
-            "minActiveTier": "Rare"
+            "minActiveTier": "Uncommon"
           }
         ],
         "goldCosts": [
@@ -9006,7 +8995,7 @@
     "isActivatable": false,
     "excludeFromDoorPrize": false,
     "restriction": null,
-    "description": "磁场拥有2点能量点数。磁场的攻击速度加成与自身叠加，而每个磁场还会提供可叠加的+40 攻击力和+40 攻击距离。\n\n近战单位获得25%攻击距离加成。",
+    "description": "磁场拥有2点能量点数。磁场的攻击速度加成与自身叠加，而每个磁场还会提供可叠加的+50 攻击力和+50 攻击距离。\n\n近战单位获得25%攻击距离加成。",
     "stats": [
       {
         "label": "攻击次数",
@@ -9014,11 +9003,11 @@
       },
       {
         "label": "额外攻击伤害",
-        "value": "40"
+        "value": "50"
       },
       {
         "label": "攻击距离加成",
-        "value": "40"
+        "value": "50"
       }
     ],
     "unlockCondition": "需先解锁英雄「天穹守望者」（第二幕第二章开放，100 齿轮解锁）；局内通过门奖、炸毛怪、商店限时特惠或关底奖励刷出（难 3 宫廷小丑起可附带邪异修正）。",
@@ -9033,9 +9022,9 @@
             "label": "额外攻击伤害",
             "tiers": [
               "0",
-              "10",
-              "20",
-              "30"
+              "15",
+              "25",
+              "35"
             ],
             "minActiveTier": "Uncommon"
           },
@@ -9044,9 +9033,9 @@
             "label": "攻击距离加成",
             "tiers": [
               "0",
-              "10",
-              "20",
-              "30"
+              "15",
+              "25",
+              "35"
             ],
             "minActiveTier": "Uncommon"
           }
@@ -9465,7 +9454,7 @@
     "isActivatable": false,
     "excludeFromDoorPrize": false,
     "restriction": null,
-    "description": "太虚之径可在1级时学习，且最高等级+1。\n\n施放太虚之径后，虚无之灵的下次攻击会在他前方700距离内分裂。分裂范围的每个敌人会被太虚之径打击并标记。",
+    "description": "太虚之径可在1级时学习，且最高等级+1。\n\n施放太虚之径后，虚无之灵接下来的3次攻击会在他前方700距离内分裂。分裂范围的每个敌人会被太虚之径打击并标记。",
     "stats": [
       {
         "label": "分裂距离",
@@ -9478,6 +9467,10 @@
       {
         "label": "分裂末端宽度",
         "value": "500"
+      },
+      {
+        "label": "分裂攻击次数",
+        "value": "3"
       }
     ],
     "unlockCondition": "需先解锁英雄「虚无之灵」（100 齿轮解锁）；局内通过门奖、炸毛怪、商店限时特惠或关底奖励刷出（难 3 宫廷小丑起可附带邪异修正）。",
@@ -10296,6 +10289,7 @@
     "heroId": "通用",
     "ownershipType": "shared",
     "eligibleHeroIds": [
+      "arc_warden",
       "axe",
       "dawnbreaker",
       "gyrocopter",
@@ -10325,6 +10319,7 @@
       "venomancer"
     ],
     "flexPoolHeroIds": [
+      "arc_warden",
       "axe",
       "dawnbreaker",
       "gyrocopter",
@@ -10360,7 +10355,7 @@
         "value": "4"
       }
     ],
-    "unlockCondition": "初始可刷出；列入 17 名英雄的纪念品池/弹性纪念品池，通过门奖、炸毛怪或商店限时特惠获取（难 3 宫廷小丑起可附带邪异修正）。",
+    "unlockCondition": "初始可刷出；列入 18 名英雄的纪念品池/弹性纪念品池，通过门奖、炸毛怪或商店限时特惠获取（难 3 宫廷小丑起可附带邪异修正）。",
     "augments": [
       {
         "id": "item_dark_carnival_affix_relic_gummy_vitamin_zombies",
@@ -10545,8 +10540,8 @@
             "tiers": [
               "0",
               "0",
-              "10%",
-              "15%"
+              "7%",
+              "12%"
             ],
             "minActiveTier": "Rare"
           }
@@ -13537,7 +13532,6 @@
     "heroId": "通用",
     "ownershipType": "universal",
     "eligibleHeroIds": [
-      "arc_warden",
       "axe",
       "bex_and_bogg",
       "crystal_maiden",
@@ -13571,7 +13565,6 @@
     ],
     "mainPoolHeroIds": [],
     "flexPoolHeroIds": [
-      "arc_warden",
       "axe",
       "bex_and_bogg",
       "crystal_maiden",
@@ -13620,7 +13613,7 @@
         "value": "200"
       }
     ],
-    "unlockCondition": "初始可刷出；列入 31 名英雄的弹性纪念品池，通过门奖、炸毛怪或商店限时特惠获取（难 3 宫廷小丑起可附带邪异修正）。",
+    "unlockCondition": "初始可刷出；列入 30 名英雄的弹性纪念品池，通过门奖、炸毛怪或商店限时特惠获取（难 3 宫廷小丑起可附带邪异修正）。",
     "augments": [
       {
         "id": "item_dark_carnival_affix_relic_unicycle_damage",
@@ -15279,9 +15272,9 @@
     "heroId": "通用",
     "ownershipType": "shared",
     "eligibleHeroIds": [
+      "arc_warden",
       "axe",
       "crystal_maiden",
-      "dawnbreaker",
       "dazzle",
       "mars",
       "oracle",
@@ -15296,8 +15289,8 @@
       "venomancer"
     ],
     "flexPoolHeroIds": [
+      "arc_warden",
       "axe",
-      "dawnbreaker",
       "mars"
     ],
     "rarity": "Uncommon",
@@ -17288,11 +17281,11 @@
     "isActivatable": false,
     "excludeFromDoorPrize": false,
     "restriction": null,
-    "description": "你不再拥有魔法。你的技能消耗2倍魔法消耗的生命。获得等同于3%自身力量值的生命恢复。你的攻击会灼烧敌人，在8秒内每秒造成12点魔法伤害。每次攻击增加一层叠加效果。",
+    "description": "你不再拥有魔法。你的技能消耗1.5倍魔法消耗的生命。获得等同于4%自身力量值的生命恢复。你的攻击会灼烧敌人，在8秒内每秒造成12点魔法伤害。每次攻击增加一层叠加效果。",
     "stats": [
       {
         "label": "来自力量的生命恢复",
-        "value": "3%"
+        "value": "4%"
       },
       {
         "label": "每层叠加灼烧伤害",
@@ -17313,7 +17306,7 @@
               "0",
               "0",
               "9",
-              "12"
+              "18"
             ],
             "minActiveTier": "Rare"
           }
@@ -17336,8 +17329,8 @@
             "tiers": [
               "0",
               "0",
-              "2%",
-              "3%"
+              "3%",
+              "4%"
             ],
             "minActiveTier": "Rare"
           }
@@ -17916,7 +17909,6 @@
     "heroId": "通用",
     "ownershipType": "shared",
     "eligibleHeroIds": [
-      "arc_warden",
       "crystal_maiden",
       "dazzle",
       "gyrocopter",
@@ -17926,7 +17918,6 @@
     ],
     "mainPoolHeroIds": [],
     "flexPoolHeroIds": [
-      "arc_warden",
       "crystal_maiden",
       "dazzle",
       "gyrocopter",
@@ -17951,7 +17942,7 @@
         "value": "150"
       }
     ],
-    "unlockCondition": "初始可刷出；列入 7 名英雄的弹性纪念品池，通过门奖、炸毛怪或商店限时特惠获取（难 3 宫廷小丑起可附带邪异修正）。",
+    "unlockCondition": "初始可刷出；列入 6 名英雄的弹性纪念品池，通过门奖、炸毛怪或商店限时特惠获取（难 3 宫廷小丑起可附带邪异修正）。",
     "augments": [
       {
         "id": "item_dark_carnival_affix_relic_shukuchi_damage",

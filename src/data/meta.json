@@ -1,15 +1,15 @@
 {
-  "patchVersion": "7.42b · 客户端 7026",
-  "clientVersion": "7026",
+  "patchVersion": "7.42b · 客户端 7029",
+  "clientVersion": "7029",
   "gamePatch": "7.42b",
-  "versionDate": "Dec 10 2026",
-  "lastSyncedAt": "2026-12-11T06:15:27.318Z",
+  "versionDate": "Dec 11 2026",
+  "lastSyncedAt": "2026-12-12T04:37:11.625Z",
   "sources": [
     {
-      "name": "SteamDatabase/GameTracking-Dota2 (客户端 7026)",
+      "name": "SteamDatabase/GameTracking-Dota2 (客户端 7029)",
       "url": "https://github.com/SteamDatabase/GameTracking-Dota2",
       "role": "官方第一手真源：难度倍率、英雄池、技能数值、古董配方、纪念品与强化 KV 定义",
-      "status": "verified (ClientVersion=7026, Dec 10 2026)"
+      "status": "verified (ClientVersion=7029, Dec 11 2026)"
     },
     {
       "name": "lOOTc/midway-of-madness-atlas-zh",
@@ -82,8 +82,8 @@
   "auditSummary": {
     "difficultiesUpdated": 0,
     "heroesAdded": 0,
-    "heroesUpdated": 4,
-    "antiquesUpdated": 0,
+    "heroesUpdated": 7,
+    "antiquesUpdated": 3,
     "souvenirsSynced": 184,
     "souvenirAugmentsSynced": 238,
     "compsAdded": 0

@@ -1,5 +1,5 @@
 {
-  "patchVersion": "客户端 7026（7.42b · 暗黑狂欢第二幕）",
+  "patchVersion": "客户端 7029（7.42b · 暗黑狂欢第二幕）",
   "achievementTargetCount": 22,
   "achievementPoolCount": 26,
   "baseItems": [
@@ -1764,6 +1764,9 @@
         "marci",
         "muerta",
         "spirit_breaker",
+        "troll_warlord",
+        "ursa",
+        "venomancer",
         "void_spirit",
         "windranger"
       ],
@@ -2393,6 +2396,7 @@
       ],
       "eligibleHeroIds": [
         "axe",
+        "bex_and_bogg",
         "dawnbreaker",
         "kunkka",
         "largo",
@@ -3077,7 +3081,9 @@
       ],
       "eligibleHeroIds": [
         "arc_warden",
+        "dawnbreaker",
         "dazzle",
+        "gyrocopter",
         "hoodwink",
         "kez",
         "kunkka",
