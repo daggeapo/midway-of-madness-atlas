@@ -7528,7 +7528,7 @@
     "isActivatable": false,
     "excludeFromDoorPrize": false,
     "restriction": null,
-    "description": "当神枪在手触发时，主射击和副射击都会像弹无虚发的弹跳一样，从各自的目标处继续跳弹，对路径上的敌人造成25%的弹无虚发伤害。弹跳会在命中第一个英雄或队长时停止。会使神枪在手进入冷却时间，并且神枪在手处于冷却时无法触发。需要已学习弹无虚发。",
+    "description": "当神枪在手触发时，被命中的目标会射出一发弹无虚发，造成25%的弹无虚发伤害。",
     "stats": [
       {
         "label": "弹跳威力",
@@ -7564,8 +7564,7 @@
     ],
     "tags": [
       "英雄专属",
-      "琼英碧灵",
-      "法术爆发"
+      "琼英碧灵"
     ],
     "searchAliases": [
       "Deadeye Flintlocks",
