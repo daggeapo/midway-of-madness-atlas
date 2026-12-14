@@ -2770,9 +2770,9 @@
       "贝格至友"
     ],
     "exclusiveSouvenirIds": [
+      "engorgers_orb",
       "bloated_bilesac",
       "fertile_wraps",
-      "engorgers_orb",
       "curse_whistle"
     ],
     "souvenirPoolIds": [
@@ -2811,9 +2811,9 @@
       "fatal_bonds"
     ],
     "recommendedSouvenirs": [
+      "engorgers_orb",
       "bloated_bilesac",
       "fertile_wraps",
-      "engorgers_orb",
       "curse_whistle",
       "holy_persuasion",
       "supernova",
@@ -5558,8 +5558,8 @@
       "破晓辰星"
     ],
     "exclusiveSouvenirIds": [
-      "pulsar_explosion",
       "gleaming_hammer",
+      "pulsar_explosion",
       "solar_battery",
       "sunward_armor"
     ],
@@ -5601,8 +5601,8 @@
       "tag_team"
     ],
     "recommendedSouvenirs": [
-      "pulsar_explosion",
       "gleaming_hammer",
+      "pulsar_explosion",
       "solar_battery",
       "sunward_armor",
       "supernova",
