@@ -3058,7 +3058,7 @@
     "augments": [
       {
         "id": "item_dark_carnival_affix_relic_sawed_off_barrel_multiplier_distance",
-        "name": "减速倍数 / 距离强化",
+        "name": "减速倍数 / 新增参数（DAMAGE MULTIPLIER）强化",
         "enName": "Sawed-off Barrel",
         "rows": [
           {
@@ -3069,6 +3069,17 @@
               "0",
               "4",
               "6"
+            ],
+            "minActiveTier": "Rare"
+          },
+          {
+            "key": "headshot_damage_multiplier",
+            "label": "新增参数（DAMAGE MULTIPLIER）",
+            "tiers": [
+              "0",
+              "0",
+              "0.25",
+              "0.5"
             ],
             "minActiveTier": "Rare"
           },
@@ -4308,7 +4319,7 @@
     "augments": [
       {
         "id": "item_dark_carnival_affix_relic_resonant_uchigatana_width",
-        "name": "宽度加成强化",
+        "name": "宽度加成 / 新增参数（katana_strikes）强化",
         "enName": "Resonant Uchigatana",
         "rows": [
           {
@@ -4319,6 +4330,28 @@
               "0",
               "5",
               "10"
+            ],
+            "minActiveTier": "Rare"
+          },
+          {
+            "key": "katana_strikes",
+            "label": "新增参数（katana_strikes）",
+            "tiers": [
+              "0",
+              "0",
+              "1",
+              "2"
+            ],
+            "minActiveTier": "Rare"
+          },
+          {
+            "key": "strike_interval",
+            "label": "新增参数（strike_interval）",
+            "tiers": [
+              "0",
+              "0",
+              "10",
+              "20"
             ],
             "minActiveTier": "Rare"
           }
@@ -4774,6 +4807,17 @@
               "10"
             ],
             "minActiveTier": "Rare"
+          },
+          {
+            "key": "tidebringer_charges",
+            "label": "新增参数（TIDEBRINGER CHARGES）",
+            "tiers": [
+              "0",
+              "0",
+              "1",
+              "2"
+            ],
+            "minActiveTier": "Rare"
           }
         ],
         "goldCosts": [
@@ -5218,8 +5262,8 @@
             "tiers": [
               "0",
               "0",
-              "25%",
-              "50%"
+              "10%",
+              "20%"
             ],
             "minActiveTier": "Rare"
           }
@@ -5481,7 +5525,7 @@
     "augments": [
       {
         "id": "item_dark_carnival_affix_relic_heavy_dice_chance",
-        "name": "再次重击几率强化",
+        "name": "再次重击几率 / 新增参数（BASH LIFESTEAL）强化",
         "enName": "Heavy Dice",
         "rows": [
           {
@@ -5491,6 +5535,17 @@
               "0",
               "0",
               "15%",
+              "20%"
+            ],
+            "minActiveTier": "Rare"
+          },
+          {
+            "key": "bash_lifesteal_pct",
+            "label": "新增参数（BASH LIFESTEAL）",
+            "tiers": [
+              "0",
+              "0",
+              "10%",
               "20%"
             ],
             "minActiveTier": "Rare"
@@ -5706,9 +5761,20 @@
     "augments": [
       {
         "id": "item_dark_carnival_affix_relic_planeshifting_gauntlets_attack_speed",
-        "name": "攻击速度强化",
+        "name": "新增参数（ETHEREAL DURATION） / 攻击速度强化",
         "enName": "Planeshifting Gauntlets",
         "rows": [
+          {
+            "key": "ethereal_duration",
+            "label": "新增参数（ETHEREAL DURATION）",
+            "tiers": [
+              "0",
+              "0",
+              "0.5",
+              "1"
+            ],
+            "minActiveTier": "Rare"
+          },
           {
             "key": "bonus_attack_speed",
             "label": "攻击速度",
@@ -5717,6 +5783,17 @@
               "0",
               "30",
               "40"
+            ],
+            "minActiveTier": "Rare"
+          },
+          {
+            "key": "bonus_move_speed",
+            "label": "新增参数（MOVEMENT SPEED）",
+            "tiers": [
+              "0",
+              "0",
+              "50",
+              "75"
             ],
             "minActiveTier": "Rare"
           }
@@ -6908,12 +6985,12 @@
             "key": "counter_chance",
             "label": "新增参数（COUNTER CHANCE）",
             "tiers": [
-              "4%",
-              "8%",
-              "12%",
-              "16%"
+              "0",
+              "0",
+              "10%",
+              "20%"
             ],
-            "minActiveTier": "Common"
+            "minActiveTier": "Rare"
           }
         ],
         "goldCosts": [
@@ -11433,6 +11510,17 @@
               "150%"
             ],
             "minActiveTier": "Rare"
+          },
+          {
+            "key": "AbilityCooldown",
+            "label": "冷却时间降低",
+            "tiers": [
+              "0",
+              "0",
+              "10",
+              "20"
+            ],
+            "minActiveTier": "Rare"
           }
         ],
         "goldCosts": [
@@ -12055,7 +12143,6 @@
       "dazzle",
       "hoodwink",
       "keeper_of_the_light",
-      "largo",
       "lina",
       "muerta",
       "oracle",
@@ -12078,7 +12165,6 @@
     "flexPoolHeroIds": [
       "arc_warden",
       "keeper_of_the_light",
-      "largo",
       "lina",
       "muerta",
       "oracle",
@@ -12111,7 +12197,7 @@
         "value": "6"
       }
     ],
-    "unlockCondition": "初始可刷出；列入 16 名英雄的纪念品池/弹性纪念品池，通过门奖、炸毛怪或商店限时特惠获取（难 3 宫廷小丑起可附带邪异修正）。",
+    "unlockCondition": "初始可刷出；列入 15 名英雄的纪念品池/弹性纪念品池，通过门奖、炸毛怪或商店限时特惠获取（难 3 宫廷小丑起可附带邪异修正）。",
     "augments": [
       {
         "id": "item_dark_carnival_affix_relic_death_ward_damage",
@@ -15077,7 +15163,6 @@
       "axe",
       "crystal_maiden",
       "dazzle",
-      "mars",
       "oracle",
       "techies",
       "venomancer"
@@ -15091,8 +15176,7 @@
     ],
     "flexPoolHeroIds": [
       "arc_warden",
-      "axe",
-      "mars"
+      "axe"
     ],
     "rarity": "Uncommon",
     "cost": 3600,
@@ -15119,7 +15203,7 @@
         "value": "40"
       }
     ],
-    "unlockCondition": "初始可刷出；列入 8 名英雄的纪念品池/弹性纪念品池，通过门奖、炸毛怪或商店限时特惠获取（难 3 宫廷小丑起可附带邪异修正）。",
+    "unlockCondition": "初始可刷出；列入 7 名英雄的纪念品池/弹性纪念品池，通过门奖、炸毛怪或商店限时特惠获取（难 3 宫廷小丑起可附带邪异修正）。",
     "augments": [
       {
         "id": "item_dark_carnival_affix_relic_froglings_damage",

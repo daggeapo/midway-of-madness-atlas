@@ -4632,7 +4632,7 @@
       "items": 14,
       "antiques": 14,
       "souvenirs": 16,
-      "bonusSouvenirs": 18
+      "bonusSouvenirs": 17
     },
     "tags": [
       "奶爸",
@@ -4687,7 +4687,6 @@
       "bone_guard",
       "curiosity",
       "bristleback",
-      "death_ward",
       "sun_beam",
       "unicycle"
     ],
@@ -5094,7 +5093,7 @@
       "items": 12,
       "antiques": 12,
       "souvenirs": 16,
-      "bonusSouvenirs": 19
+      "bonusSouvenirs": 18
     },
     "tags": [
       "战神",
@@ -5139,7 +5138,6 @@
       "admirals_cutlass",
       "jaw_of_the_vile",
       "nishai_totem",
-      "froglings",
       "proximity_mine",
       "deploy_turrets",
       "wisp_spirits",
