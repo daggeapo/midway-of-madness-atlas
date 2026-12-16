@@ -7462,7 +7462,7 @@
     "flexPoolHeroIds": [],
     "rarity": "Rare",
     "cost": 4000,
-    "cooldown": 4,
+    "cooldown": 2,
     "isActivatable": false,
     "excludeFromDoorPrize": false,
     "restriction": null,
